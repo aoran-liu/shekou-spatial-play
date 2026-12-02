@@ -1,31 +1,54 @@
-import { A as e, C as t, K as n, M as r, a as i, c as a, g as o, ht as s, k as c, r as l, rt as u, s as d, t as f } from "./GLTFLoader-DkEyfoyr.js";
+import { A as e, C as t, J as n, M as r, V as i, c as a, g as o, i as s, k as c, l, n as u, o as d, st as f, t as p, yt as m } from "./characterMaterial-Gl8-UYc1.js";
 //#region src/modelPreview.js
-function p(p, m) {
-	let h = new i({ antialias: !0 });
-	h.setPixelRatio(Math.min(devicePixelRatio, 1.5)), h.setSize(p.clientWidth, p.clientHeight), h.toneMapping = 4, p.appendChild(h.domElement);
-	let g = new u();
-	g.background = new o("#e6e8e3");
-	let _ = new n(36, p.clientWidth / p.clientHeight, .01, 100);
-	_.position.set(1.8, 1.3, 2.2), _.lookAt(0, .4, 0), g.add(new r("#ffffff", "#777c72", 2.8));
-	let v = new t("#fff1da", 3);
-	v.position.set(3, 6, 4), g.add(v);
-	let y = new e();
-	g.add(y), g.add(new c(3, 12, "#a4aa9f", "#ced2ca"));
-	let b = new d(1);
-	g.add(b);
-	let x = () => h.render(g, _);
-	new f().load(l("/models/") + m, (t) => {
-		let n = t.scene;
-		n.updateMatrixWorld(!0);
-		let r = new a().setFromObject(n), i = r.getCenter(new s()), o = r.getSize(new s());
-		n.position.set(-i.x, -r.min.y, -i.z);
-		let c = new e();
-		c.add(n), c.scale.setScalar(1.2 / Math.max(o.x, o.y, o.z)), y.add(c), p.dataset.loaded = "true", x();
-	}), p.parentElement.querySelectorAll("[data-turn]").forEach((e) => e.addEventListener("click", () => {
-		y.rotation.y += Number(e.dataset.turn) * Math.PI / 2, x();
-	})), x();
+function h(h, g, { characterMode: _ = null } = {}) {
+	let v = new d({ antialias: !0 });
+	v.setPixelRatio(Math.min(devicePixelRatio, 1.5)), v.setSize(h.clientWidth, h.clientHeight), v.toneMapping = 4, h.appendChild(v.domElement);
+	let y = new f();
+	y.background = new o("#e6e8e3");
+	let b = new n(36, h.clientWidth / h.clientHeight, .01, 100);
+	b.position.set(1.8, 1.3, 2.2), b.lookAt(0, .4, 0), y.add(new r("#ffffff", "#777c72", _ ? .85 : 2.8));
+	let x = new t("#fff1da", _ ? 0 : 3);
+	x.position.set(3, 6, 4), y.add(x);
+	let S = new e();
+	y.add(S), y.add(new c(3, 12, "#a4aa9f", "#ced2ca"));
+	let C = new a(1);
+	y.add(C);
+	let w = () => v.render(y, b);
+	new u().load(s("/models/") + g, (t) => {
+		let n = t.scene, r = 0, a = 0;
+		n.traverse((e) => {
+			if (!e.isMesh) return;
+			let t = e.geometry, n = t.attributes.position, o = t.attributes.normal, s = t.index, c = new m(), l = new m(), u = new m(), d = new m(), f = new m();
+			for (let e = 0; e < (s ? s.count : n.count); e += 3) {
+				let t = [
+					0,
+					1,
+					2
+				].map((t) => s ? s.getX(e + t) : e + t);
+				if (c.fromBufferAttribute(n, t[0]), l.fromBufferAttribute(n, t[1]), u.fromBufferAttribute(n, t[2]), d.crossVectors(l.sub(c), u.sub(c)), !(d.lengthSq() < 1e-15)) {
+					f.set(0, 0, 0);
+					for (let e of t) f.add(new m().fromBufferAttribute(o, e));
+					r++, d.dot(f) < 0 && a++;
+				}
+			}
+			if (_ === "unlit") {
+				let t = e.material;
+				e.material = new i({
+					map: t.map,
+					side: t.side
+				});
+			}
+			if (_ === "balanced") for (let t of Array.isArray(e.material) ? e.material : [e.material]) p(t);
+		}), h.dataset.triangles = r, h.dataset.normalMismatches = a, n.updateMatrixWorld(!0);
+		let o = new l().setFromObject(n), s = o.getCenter(new m()), c = o.getSize(new m());
+		n.position.set(-s.x, -o.min.y, -s.z);
+		let u = new e();
+		u.add(n), u.scale.setScalar(1.2 / Math.max(c.x, c.y, c.z)), S.add(u), h.dataset.loaded = "true", w();
+	}), h.parentElement.querySelectorAll("[data-turn]").forEach((e) => e.addEventListener("click", () => {
+		S.rotation.y += Number(e.dataset.turn) * Math.PI / 2, w();
+	})), w();
 }
 //#endregion
-export { p as mountModelPreview };
+export { h as mountModelPreview };
 
 //# sourceMappingURL=model-preview.js.map

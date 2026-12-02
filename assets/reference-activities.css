@@ -1,0 +1,69 @@
+/* Interactive activity layouts measured against approved screens 08,12,14,23–28.
+   Only artwork is rasterized; controls and recorded answers remain live. */
+.campaign-game .reference-activity{background:#102e38a8;color:#253e38;font-family:'STKaiti','Kaiti SC','KaiTi','Songti SC',serif}
+.campaign-game .reference-activity .restore-dialog{width:min(908px,94vw);padding:24px 30px 22px;line-height:1.6;color:#263f38;background:#fae9c0 url('../images/reference-activities/paper-grain.png') center/360px 145px;border:3px double #b68a42;border-radius:9px;box-shadow:0 12px 34px #071e2870,inset 0 0 0 3px #fff1cb;max-height:calc(100svh - 44px)}
+.campaign-game .reference-activity .restore-dialog header{margin:0 0 8px;min-height:46px}
+.campaign-game .reference-activity .restore-dialog header>span{font-size:18px;letter-spacing:.09em}
+.campaign-game .reference-activity .restore-dialog h2{display:flex;align-items:center;gap:16px;font-size:32px;font-weight:700;line-height:1.4;margin:8px 0 10px;color:#203c36}
+.reference-activity .restore-heading-art{display:block;width:80px;height:70px;object-fit:contain;flex:none}
+.campaign-game .reference-activity .restore-dialog>p{font-size:18px;line-height:1.65;margin:9px 0 16px}
+.campaign-game .reference-activity .restore-dialog button{font-family:inherit;box-shadow:0 2px 3px #75522225;border:1px solid #9d753a;border-radius:5px;background:#fae7ba url('../images/reference-ui/button.png') center/100% 100%;color:#243c32;line-height:1.4}
+.campaign-game .reference-activity .restore-dialog header>button{padding:8px 15px;font-size:20px;flex:none;color:#3d2b14}
+.campaign-game .reference-activity .restore-dialog button:hover:not(:disabled){filter:brightness(1.06)}
+.campaign-game .reference-activity .restore-dialog button:disabled{opacity:.5}
+.campaign-game .reference-activity .restore-dialog footer{margin-top:20px;padding-top:17px;border-top:1px solid #ad844b;gap:25px}
+.campaign-game .reference-activity .restore-dialog .restore-primary{min-width:210px;min-height:49px;padding:7px 18px;border:4px double #d5a74b;background:linear-gradient(#586445,#273f32);color:#fff1bd;text-shadow:0 1px #1d2f21;font-size:22px;box-shadow:inset 0 0 0 1px #20352c,0 3px 3px #81582345}
+.campaign-game .reference-activity .restore-dialog .restore-text-button{border-color:transparent;border-radius:0;background:transparent;box-shadow:none;text-decoration:underline;text-underline-offset:4px;padding:5px 0;color:#24463f}
+.reference-activity .restore-source{border-color:#b58b4d!important;font-size:15px!important;margin-top:14px!important;padding-top:9px}
+.reference-activity .restore-source a{color:#315b5b}
+.reference-activity .restore-slots{gap:12px;margin:18px 0}
+.campaign-game .reference-activity .restore-drop{background:#fff9e44d!important;border:2px dashed #a0783c!important;box-shadow:none!important;border-radius:6px!important;padding:14px 10px!important;min-height:96px!important;font-size:23px;transition:background .15s}
+.campaign-game .reference-activity .restore-drop.ready{background:#f3d49090!important}
+.reference-activity .restore-drop span{font-size:18px;font-weight:400}
+.reference-activity .restore-tokens{gap:12px}
+.campaign-game .reference-activity .restore-tokens button{font-size:20px;padding:7px 14px;min-height:44px;display:flex;align-items:center;justify-content:center;gap:7px}
+.campaign-game .reference-activity .restore-tokens button.placed{background:#bdc496;border-color:#7f793e;box-shadow:inset 0 0 0 2px #e4dca9}
+.reference-activity .restore-token-art{display:block;width:38px;height:32px;object-fit:contain;pointer-events:none}
+.reference-activity .restore-slot-art{display:block;max-width:100%;width:94px;height:66px;object-fit:contain;pointer-events:none;grid-area:art}
+.reference-activity .restore-hint{font-size:16px;margin:13px 0 3px}
+.reference-activity.kind-shelter .restore-slots,.reference-activity.kind-newspaper .restore-slots{grid-template-columns:repeat(3,minmax(0,1fr))}
+.reference-activity.kind-shelter .restore-drop{display:grid;grid-template-columns:100px 1fr;grid-template-areas:'art title' 'art copy';gap:2px 7px;text-align:left;align-items:center;justify-items:start}
+.reference-activity.kind-shelter .restore-drop b{grid-area:title}.reference-activity.kind-shelter .restore-drop span{grid-area:copy}
+.reference-activity.kind-shelter .restore-tokens .restore-token-art{width:32px;height:29px}
+.reference-activity.kind-telegram .restore-drop b{font-size:13px;opacity:.5;line-height:1}.reference-activity.kind-telegram .restore-drop span{font-size:30px;line-height:1.1}
+.reference-activity.kind-telegram .restore-tokens button{font-size:23px;min-width:52px}
+.reference-activity .restore-document{padding:19px 23px;border:1px solid #b48c4f;background:#fff9e43d;border-radius:6px}
+.reference-activity .restore-document h3,.reference-activity .restore-telegram h3{font-size:23px;letter-spacing:.05em;margin:10px 0}
+.reference-activity.kind-stamp .restore-slots{grid-template-columns:minmax(180px,255px)}
+.reference-activity.kind-stamp .restore-drop{min-height:146px!important}
+.campaign-game .reference-activity.kind-stamp .restore-tokens button{border:3px double #a8452d;border-radius:50%;width:96px;height:96px;background:transparent;color:#9d3e26;transform:rotate(-7deg);font-size:19px;letter-spacing:.08em}
+.reference-activity.kind-stamp .restore-tokens{justify-content:flex-start;margin-left:70px}
+.reference-activity .restore-signature canvas{background:#fff9e7b0;border:1px dashed #ad8547;border-radius:3px;height:150px}
+.reference-activity .restore-checks label{font-size:21px}.reference-activity .restore-checks{gap:14px}
+.reference-activity .restore-dialog input[type=checkbox]{accent-color:#656d42;width:26px;height:26px}
+.campaign-game .reference-activity .restore-detonator{width:155px;height:155px;border:6px double #d09756!important;background:radial-gradient(circle at 45% 35%,#b75a33,#7e2d19)!important;box-shadow:0 3px 6px #6b38136b,inset 0 0 0 4px #8c3c20;color:#fff0b6!important;font-size:24px;padding:15px;line-height:1.5}
+.reference-activity .restore-runner svg{border:2px solid #695b38;border-radius:9px;overflow:hidden;background:#c7d8ca}
+.reference-activity .restore-ride-status{display:flex;align-items:center;gap:20px}.reference-activity .restore-ride-status p{font-size:20px;flex:none;margin:5px 0}.reference-activity .restore-ride-status progress{height:8px;max-width:200px;accent-color:#a77332;width:28%}
+.reference-activity .restore-runner>button{min-width:170px;font-size:20px}
+.reference-activity .restore-puzzle h3{font-size:22px;margin:14px 0}
+.reference-activity .restore-puzzle-grid{max-width:540px;gap:5px;margin:17px auto}
+.campaign-game .reference-activity .restore-puzzle-grid button{padding:0;aspect-ratio:1.75;border:1px solid #ac8349;border-radius:4px;background:#e4c995;overflow:hidden;min-height:0;box-shadow:0 2px 3px #81522240}
+.reference-activity .restore-puzzle-grid button img{display:block;width:100%;height:100%;object-fit:fill;pointer-events:none;user-select:none}
+.campaign-game .reference-activity .restore-puzzle-grid button.empty{background:#cabf9d;border:1px dashed #aa8f5d;opacity:1;box-shadow:inset 0 1px 8px #80694035}
+.reference-activity .restore-puzzle-reference{margin:10px 0;color:#69512c}.reference-activity .restore-puzzle-reference summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.reference-activity .restore-puzzle-reference img{display:block;max-width:100%;width:540px;margin:10px auto;border:1px solid #b08950}
+.reference-activity.kind-newspaper .restored-newspaper{max-width:700px;margin:20px auto 6px;padding:13px 30px 15px;border:3px double #aa8144;border-radius:6px;background:#faeac4 url('../images/reference-activities/paper-grain.png') center/300px 110px;box-shadow:-5px -5px 0 -2px #efdab2,-5px -5px 0 0 #a78149,0 4px 7px #79542050;color:#352b1a}
+.reference-activity.kind-newspaper .restored-newspaper>h3{font-size:30px;letter-spacing:.12em;margin:0 0 6px;padding:4px 0 12px;border-color:#a17c40}
+.reference-activity.kind-newspaper .restored-newspaper section{display:flex;gap:18px;align-items:center;min-height:76px;padding:8px 0;border-color:#b49b6b}
+.reference-activity .restore-column-art{width:80px;height:68px;object-fit:contain;flex:none}.reference-activity.kind-newspaper .restored-newspaper section>div{border-left:1px solid #9e7f47;padding-left:18px}.reference-activity.kind-newspaper .restored-newspaper h4{font-size:21px;line-height:1.3;margin:0 0 4px}.reference-activity.kind-newspaper .restored-newspaper p{font-size:17px;line-height:1.45;margin:0}
+.reference-activity .restore-newspaper-empty{padding:28px 0;color:#866740;text-align:center}
+.campaign-game .reference-activity.kind-allocation .restore-dialog{width:min(505px,39vw);max-height:calc(100svh - 44px);padding:22px 26px}
+.reference-activity.kind-allocation .restore-heading-art{width:64px;height:58px}.campaign-game .reference-activity.kind-allocation .restore-dialog h2{font-size:28px;gap:10px}.reference-activity.kind-allocation .restore-drop{display:grid;grid-template-columns:72px 1fr;grid-template-areas:'art title' 'art copy';gap:3px;text-align:left;justify-items:start;padding:8px!important}.reference-activity.kind-allocation .restore-slot-art{width:70px;height:61px}.reference-activity.kind-allocation .restore-drop b{grid-area:title;font-size:20px}.reference-activity.kind-allocation .restore-drop span{grid-area:copy;font-size:14px}.reference-activity.kind-allocation .restore-tokens{gap:6px}.campaign-game .reference-activity.kind-allocation .restore-tokens button{font-size:16px;min-width:0;padding:6px}.reference-activity.kind-allocation .restore-dialog footer{gap:12px}
+@media(max-width:850px){
+ .campaign-game .reference-activity{padding:12px}.campaign-game .reference-activity .restore-dialog,.campaign-game .reference-activity.kind-allocation .restore-dialog{width:100%;padding:20px;max-height:calc(100svh - 24px)}
+ .campaign-game .reference-activity .restore-dialog h2{font-size:25px;gap:10px}.reference-activity .restore-heading-art{width:57px;height:53px}.campaign-game .reference-activity .restore-dialog>p{font-size:16px}
+ .campaign-game .reference-activity .restore-dialog header>span{font-size:13px}.campaign-game .reference-activity .restore-dialog header>button{font-size:16px;padding:5px 10px}
+ .reference-activity.kind-shelter .restore-slots{grid-template-columns:1fr}.reference-activity.kind-shelter .restore-drop{grid-template-columns:90px 1fr;min-height:80px!important}.reference-activity.kind-newspaper .restore-slots{gap:6px}.reference-activity.kind-newspaper .restore-drop{font-size:18px;padding:10px 4px!important}.reference-activity .restore-drop span{font-size:16px}
+ .reference-activity.kind-telegram .restore-slots{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.reference-activity.kind-telegram .restore-drop{padding:8px 3px!important;min-height:78px!important}.reference-activity.kind-telegram .restore-drop span{font-size:26px}.reference-activity .restore-tokens{gap:7px}.campaign-game .reference-activity .restore-tokens button{font-size:18px;padding:6px 10px}
+ .reference-activity.kind-newspaper .restored-newspaper{padding:13px}.reference-activity.kind-newspaper .restored-newspaper>h3{font-size:23px;letter-spacing:.06em}.reference-activity .restore-column-art{width:55px;height:55px}.reference-activity.kind-newspaper .restored-newspaper section{gap:9px}.reference-activity.kind-newspaper .restored-newspaper section>div{padding-left:9px}.reference-activity.kind-newspaper .restored-newspaper p{font-size:15px}.reference-activity.kind-newspaper .restored-newspaper h4{font-size:19px}
+ .reference-activity .restore-ride-status p{font-size:17px}.reference-activity .restore-ride-status progress{max-width:80px}.reference-activity .restore-ride-status{gap:10px}.campaign-game .reference-activity .restore-dialog footer{gap:10px;margin-top:14px}.campaign-game .reference-activity .restore-dialog .restore-primary{font-size:20px;min-width:180px}
+}

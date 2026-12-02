@@ -1,15 +1,21 @@
 {
-  "revision": "956c3c4b0cc4",
+  "revision": "74d4890cf4cc",
   "mapping": {
-    "index-CSSXA-Ra-ui-v4.js": "index-CSSXA-Ra-ui-v4-release-956c3c4b0cc4.js",
-    "WorldApp-Cudyktvr-ui-v4.js": "WorldApp-Cudyktvr-ui-v4-release-956c3c4b0cc4.js",
-    "App-DkrGJEOS-ui-v4.js": "App-DkrGJEOS-ui-v4-release-956c3c4b0cc4.js",
-    "asset-p62P8ijo-ui-v4.js": "asset-p62P8ijo-ui-v4-release-956c3c4b0cc4.js",
-    "figma-start-screen.js": "figma-start-screen-release-956c3c4b0cc4.js",
-    "figma-letter.js": "figma-letter-release-956c3c4b0cc4.js",
-    "figma-ballot.js": "figma-ballot-release-956c3c4b0cc4.js",
-    "figma-start-screen.css": "figma-start-screen-release-956c3c4b0cc4.css",
-    "letter-note.css": "letter-note-release-956c3c4b0cc4.css",
-    "figma-ballot.css": "figma-ballot-release-956c3c4b0cc4.css"
+    "index-CSSXA-Ra-ui-v4.js": "index-CSSXA-Ra-ui-v4-release-74d4890cf4cc.js",
+    "WorldApp-Cudyktvr-ui-v4.js": "WorldApp-Cudyktvr-ui-v4-release-74d4890cf4cc.js",
+    "App-DkrGJEOS-ui-v4.js": "App-DkrGJEOS-ui-v4-release-74d4890cf4cc.js",
+    "asset-p62P8ijo-ui-v4.js": "asset-p62P8ijo-ui-v4-release-74d4890cf4cc.js",
+    "figma-start-screen.js": "figma-start-screen-release-74d4890cf4cc.js",
+    "figma-letter.js": "figma-letter-release-74d4890cf4cc.js",
+    "figma-ballot.js": "figma-ballot-release-74d4890cf4cc.js",
+    "reference-cover.js": "reference-cover-release-74d4890cf4cc.js",
+    "figma-start-screen.css": "figma-start-screen-release-74d4890cf4cc.css",
+    "letter-note.css": "letter-note-release-74d4890cf4cc.css",
+    "figma-ballot.css": "figma-ballot-release-74d4890cf4cc.css",
+    "reference-ui.css": "reference-ui-release-74d4890cf4cc.css",
+    "reference-documents.css": "reference-documents-release-74d4890cf4cc.css",
+    "reference-activities.css": "reference-activities-release-74d4890cf4cc.css",
+    "reference-journey.css": "reference-journey-release-74d4890cf4cc.css",
+    "reference-conversations.css": "reference-conversations-release-74d4890cf4cc.css"
   }
 }

@@ -1,0 +1,265 @@
+{
+  "source": "/Users/liuaoran/Desktop/论文共同修改/实机与UI设计补充_20261106/05_全流程界面扩展/",
+  "assets": [
+    {
+      "name": "paper-grain.png",
+      "source": "26_工棚雨棚修缮.png",
+      "rect": {
+        "left": 1000,
+        "top": 570,
+        "width": 150,
+        "height": 60
+      },
+      "alpha": false
+    },
+    {
+      "name": "blast.png",
+      "source": "08_开山现场演示.png",
+      "rect": {
+        "left": 405,
+        "top": 204,
+        "width": 94,
+        "height": 77
+      },
+      "alpha": true
+    },
+    {
+      "name": "signature.png",
+      "source": "12_手写签署.png",
+      "rect": {
+        "left": 428,
+        "top": 201,
+        "width": 94,
+        "height": 74
+      },
+      "alpha": true
+    },
+    {
+      "name": "telegram.png",
+      "source": "14_电报文字拼合.png",
+      "rect": {
+        "left": 413,
+        "top": 184,
+        "width": 65,
+        "height": 49
+      },
+      "alpha": true
+    },
+    {
+      "name": "stamp.png",
+      "source": "23_批文盖章收录.png",
+      "rect": {
+        "left": 411,
+        "top": 119,
+        "width": 71,
+        "height": 61
+      },
+      "alpha": true
+    },
+    {
+      "name": "allocation.png",
+      "source": "24_建设资源分配.png",
+      "rect": {
+        "left": 1173,
+        "top": 200,
+        "width": 66,
+        "height": 62
+      },
+      "alpha": true
+    },
+    {
+      "name": "runner.png",
+      "source": "25_骑行沿路避障.png",
+      "rect": {
+        "left": 414,
+        "top": 256,
+        "width": 60,
+        "height": 48
+      },
+      "alpha": true
+    },
+    {
+      "name": "shelter.png",
+      "source": "26_工棚雨棚修缮.png",
+      "rect": {
+        "left": 418,
+        "top": 274,
+        "width": 100,
+        "height": 66
+      },
+      "alpha": true
+    },
+    {
+      "name": "puzzle.png",
+      "source": "27_头版九宫格拼图.png",
+      "rect": {
+        "left": 416,
+        "top": 169,
+        "width": 77,
+        "height": 67
+      },
+      "alpha": true
+    },
+    {
+      "name": "newspaper.png",
+      "source": "28_报纸版位安排.png",
+      "rect": {
+        "left": 419,
+        "top": 103,
+        "width": 90,
+        "height": 71
+      },
+      "alpha": true
+    },
+    {
+      "name": "roof.png",
+      "source": "26_工棚雨棚修缮.png",
+      "rect": {
+        "left": 442,
+        "top": 416,
+        "width": 105,
+        "height": 58
+      },
+      "alpha": true
+    },
+    {
+      "name": "beam.png",
+      "source": "26_工棚雨棚修缮.png",
+      "rect": {
+        "left": 690,
+        "top": 410,
+        "width": 107,
+        "height": 74
+      },
+      "alpha": true
+    },
+    {
+      "name": "cover.png",
+      "source": "26_工棚雨棚修缮.png",
+      "rect": {
+        "left": 932,
+        "top": 411,
+        "width": 108,
+        "height": 73
+      },
+      "alpha": true
+    },
+    {
+      "name": "building.png",
+      "source": "28_报纸版位安排.png",
+      "rect": {
+        "left": 548,
+        "top": 550,
+        "width": 90,
+        "height": 73
+      },
+      "alpha": true
+    },
+    {
+      "name": "letter.png",
+      "source": "28_报纸版位安排.png",
+      "rect": {
+        "left": 551,
+        "top": 637,
+        "width": 81,
+        "height": 62
+      },
+      "alpha": true
+    },
+    {
+      "name": "reply.png",
+      "source": "28_报纸版位安排.png",
+      "rect": {
+        "left": 558,
+        "top": 706,
+        "width": 70,
+        "height": 77
+      },
+      "alpha": true
+    },
+    {
+      "name": "port.png",
+      "source": "24_建设资源分配.png",
+      "rect": {
+        "left": 1188,
+        "top": 373,
+        "width": 77,
+        "height": 70
+      },
+      "alpha": true
+    },
+    {
+      "name": "industry.png",
+      "source": "24_建设资源分配.png",
+      "rect": {
+        "left": 1414,
+        "top": 373,
+        "width": 86,
+        "height": 70
+      },
+      "alpha": true
+    },
+    {
+      "name": "housing.png",
+      "source": "24_建设资源分配.png",
+      "rect": {
+        "left": 1190,
+        "top": 474,
+        "width": 90,
+        "height": 65
+      },
+      "alpha": true
+    },
+    {
+      "name": "commerce.png",
+      "source": "24_建设资源分配.png",
+      "rect": {
+        "left": 1426,
+        "top": 469,
+        "width": 68,
+        "height": 74
+      },
+      "alpha": true
+    },
+    {
+      "name": "rider.png",
+      "source": "25_骑行沿路避障.png",
+      "rect": {
+        "left": 511,
+        "top": 431,
+        "width": 84,
+        "height": 85
+      },
+      "alpha": "rider"
+    },
+    {
+      "name": "road.png",
+      "source": "25_骑行沿路避障.png",
+      "rect": {
+        "left": 700,
+        "top": 472,
+        "width": 300,
+        "height": 75
+      },
+      "alpha": false
+    },
+    {
+      "name": "newspaper-page.png",
+      "source": "28_报纸版位安排.png",
+      "rect": {
+        "left": 486,
+        "top": 472,
+        "width": 692,
+        "height": 321
+      },
+      "alpha": false
+    }
+  ],
+  "puzzle": {
+    "source": "newspaper-page.png",
+    "width": 630,
+    "height": 360,
+    "columns": 3,
+    "rows": 3
+  }
+}

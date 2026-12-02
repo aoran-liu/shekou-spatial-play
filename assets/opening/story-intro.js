@@ -161,12 +161,12 @@ var TASK_STORIES = {
 		speaker: "zhang",
 		scene: "山前的工人陆续退到警戒线外。老张也收起了手里的草图。",
 		lines: [say("zhang", "人都退到线外了。你跟紧我，站这边。"), say("zhang", "往后船要靠进来，得从今天这一步开始。听——")],
-		response: "响了。等尘土落下去，还得一车一车往外运。今晚去计工处，你就知道大伙忙了多少。"
+		response: "响了。等尘土落下去，还得一车一车往外运。往后去计工处看看，每车土都得记下来。"
 	},
 	count: {
 		speaker: "zhou",
-		scene: "周姐把沾着灰的计工单摊平，在“55”下面划了一道线。",
-		lines: [say("zhou", "今天的运量都记在这儿。一天定额五十五车，定额内一车奖两分，超过的每车四分。"), say("zhou", "你来替我核一张。车数别漏，大家忙了一天，正等着看。")],
+		scene: "1980年8月，工地恢复超产奖。周姐摊开一张计工单。",
+		lines: [say("zhou", "按恢复后的办法算，一天定额五十五车，定额内一车奖两分，超过的每车四分。"), say("zhou", "你来替我核一张。车数别漏，大家忙了一天，正等着看。")],
 		response: "这张对上了。把计工单拿给老张，他正和工友们聊这个办法。"
 	},
 	policy: {
@@ -182,7 +182,7 @@ var TASK_STORIES = {
 	review: {
 		speaker: "zhang",
 		scene: "又一个傍晚，老张把旧计工单从口袋里掏出来。",
-		lines: [say("zhang", "后来听说奖金要停，大伙又围在工棚里议论。我把这些计工单都留着，不能只凭谁一句话。"), say("zhou", "办法有争论，账更要记清。哪天有人来问，就把前后的单子拿出来。")],
+		lines: [say("zhang", "今年四月停发奖金时，大伙围在工棚里议论。我把这些计工单都留着，不能只凭谁一句话。"), say("zhou", "办法有争论，账更要记清。哪天有人来问，就把前后的单子拿出来。")],
 		response: "你也留一张吧。以后再翻到它，别只记得“四分钱”，也记得当时等着算账的这些人。"
 	},
 	contract: {
@@ -210,7 +210,7 @@ var TASK_STORIES = {
 	},
 	ballot: {
 		speaker: "zhang",
-		scene: "礼堂门口排着队。老张看着手里的选票，迟迟没折起来。",
+		scene: "1985年4月，职工直接选举管委会。老张在礼堂门口排着队。",
 		lines: [say("zhang", "干活记车数，我熟。让我挑管事的人，还真得想一想。"), say("secretary", "三个人的主张都在票上。你关心哪件事，就看看谁愿意去办。想好了，再把票折上。")],
 		action: "接过选票",
 		choices: {
@@ -222,7 +222,7 @@ var TASK_STORIES = {
 	visit: {
 		speaker: "ahai",
 		historyLabel: "你也把明华轮记进了行程",
-		scene: "走出礼堂，阿海展开一张折得发白的街区图。",
+		scene: "走出礼堂，阿海提起1984年1月的视察，展开一张街区图。",
 		lines: [say("ahai", "我家里人来信，问这些年蛇口变成什么样了。光说“变了很多”，他们哪想得出来？"), say("ahai", "假如只有半天，你带他们看哪三处？先去哪儿，后去哪儿，你来排。")],
 		response: "行，就照这条路走。你讲你亲眼见过的，我补上你没来时的事。"
 	},
@@ -342,15 +342,18 @@ var source = (title, url) => ({
 	url
 });
 var SOURCES = {
-	election: source("招商局历史博物馆 · 干部聘任与选举探索", "https://1872.cmhk.com/xueshu/5411.html"),
+	minghuaArchive: source("第一财经 · 40年蛇口风景", "https://news.sina.cn/2018-11-29/detail-ihpevhcm2958092.d.html"),
 	arrival: source("深圳市政府 · 蛇口工业区：改革开放“第一炮”", "https://www.sz.gov.cn/szstory/202301/content/post_10379289.html"),
 	quarry: source("前海管理局 · 从“开山第一炮”到“前海模式”", "https://qh.sz.gov.cn/sygnan/qhzx/dtzx/content/post_10925683.html"),
+	bonus: source("中央广播电视总台 · “四分钱”打破“大锅饭”", "https://www.12371.cn/2021/07/23/VIDE1627030201821598.shtml"),
+	contractArchive: source("人民画报 · 走进蛇口改革开放博物馆", "http://photo.china.com.cn/2018-05/23/content_51494811_0.htm"),
+	sloganArchive: source("深圳市档案馆 · 蛇口春雷", "https://www.szdag.gov.cn/dawh/tqssn/content/post_931957.html"),
 	wages: source("深圳市档案馆 · 蛇口四分钱奖金的故事", "https://www.szdag.gov.cn/dawh/tqssn/content/post_98493.html"),
 	daily: source("招商局 · 时间就是金钱，效率就是生命", "https://www.cmhk.com/main/ztbd/zsxt/content/1793244606029758466_1793244606151393282.html"),
-	voices: source("招商局历史博物馆 · 蛇口的探索", "https://1872.cmhk.com/juchang/18.html"),
+	voices: source("招商局历史博物馆 · 走出民主选举第一步", "https://1872.cmhk.com/juchang/18.html"),
 	visit: source("招商局史研究会 · 蛇口故事", "https://1872.cmhk.com/xueshu/505.html"),
-	newsroom: source("旧版资料 · 蛇口通讯与公共讨论", "https://1872.cmhk.com/juchang/18.html"),
-	archives: source("深圳市档案馆 · 蛇口四分钱奖金的故事（含1979年1月31日批复）", "https://www.szdag.gov.cn/dawh/tqssn/content/post_98493.html"),
+	newsroom: source("第一财经 · 专访韩耀根：袁庚办报与蛇口精神", "https://www.yicai.com/news/101935985.html"),
+	archives: source("深圳市档案馆 · 蛇口工业区：改革开放“第一炮”", "https://www.szdag.gov.cn/dawh/tqssn/content/post_931794.html"),
 	video: source("央视《国家记忆》· 蛇口见证：百年求索", "https://tv.cctv.com/2018/11/26/VIDEzQAkCF5kIrqcVb0K8hyf181126.shtml")
 };
 var option = (id, label, response) => ({
@@ -419,7 +422,7 @@ var CHAPTERS = [
 				reveal: {
 					text: "你脚下这片海边，几个月前刚刚获批：1979年1月31日，中央批复同意建立蛇口工业区。招商局档案中，至今保存着批准建立时圈划过的《香港明细全图》。",
 					media: [img("shekou-archive-map.png", "《香港明细全图》档案影像（图上有深圳市档案馆水印）")],
-					source: ["archives", "election"]
+					source: "archives"
 				}
 			}),
 			task("handoff", "六捆木板，三处去向", "evidence", "周姐要核对六捆木板。先查看现场三条线索，再决定怎样把交接记录留给下一班。", {
@@ -530,7 +533,7 @@ var CHAPTERS = [
 			z: 10,
 			label: "码头计工处"
 		},
-		lead: "山炸开了，土石要一车车运到岸边。傍晚，运土的工友在码头计工处排起了队——去帮周姐核对今天的计工单。",
+		lead: "1980年8月，码头工地恢复了超产奖。收工后，工友们来到计工处，等着周姐核对运量和奖金。",
 		no: "03",
 		title: "四分钱",
 		subtitle: "多运的一车土，怎样被看见？",
@@ -543,10 +546,10 @@ var CHAPTERS = [
 			-9
 		],
 		scene: "wages",
-		history: "蛇口早期土石方运输试行超定额奖励，“四分钱奖金”成为分配制度探索的代表性案例。这里按55车定额、定额内每车2分钱、超额每车4分钱演示当日奖金，不是完整工资表，也不代表所有岗位。",
-		sources: ["wages"],
+		history: "1979年10月，工地试行每日定额40车，每超一车奖4分。1980年4月停发，同年8月恢复。计工单采用恢复后的办法：每日定额55车，定额内每车奖2分，超出部分每车奖4分。",
+		sources: ["bonus"],
 		tasks: [
-			task("count", "核对今天的计工单", "wage", "把滑块移到你要核对的运量，看看奖金怎样换算。示例按深圳市档案馆的记述：定额每人每天55车，定额内每车奖2分，超过定额的部分每车奖4分。"),
+			task("count", "核对今天的计工单", "wage", "按1980年8月恢复后的奖励办法核对当日奖金：每日定额55车，定额内每车奖2分，超出部分每车奖4分。"),
 			task("policy", "你会怎样回应工友？", "choice", "有人说，多干的劳动应当被看见；也有人担心，数量之外的质量和安全会被忽略。你更支持哪一种安排？", {
 				match: "piece",
 				options: [
@@ -557,17 +560,17 @@ var CHAPTERS = [
 				historical: "piece",
 				at: at(-29, 13, "码头边的工友", "计工单核完，几个工友在码头边争了起来。过去听听。"),
 				reveal: {
-					match: "当年的蛇口，也选择了让多干的劳动被看见。1979年，码头工地定额每人每天55车，定额内每车奖2分，超额每车奖4分。最多的人一天跑了131车，奖金4.14元，正好等于55×0.02加76×0.04。",
-					other: "历史上，蛇口选了另一条路：按车计奖。码头工地定额每人每天55车，定额内每车奖2分，超额每车奖4分；最多的人一天跑了131车，奖金4.14元。",
-					after: "这个办法当时引起争论，一度被叫停，后来经新华社内参上报中央、获得批示才恢复。",
-					media: [img("overproduction-bonus-approval.jpeg", "关于蛇口工业区超产奖问题的批示（六月版资料图）")],
-					source: "wages"
+					match: "1979年10月，工地试行超产奖：每天定额40车，每多运一车奖4分。",
+					other: "工地当时试行按车计奖。1979年10月，每天定额40车，每多运一车奖4分。",
+					after: "1980年4月奖金停发。8月恢复后，每天定额55车，定额内每车奖2分，超出部分每车奖4分。",
+					media: [img("overproduction-bonus-approval.png", "关于蛇口工业区超产奖问题的批示（复印件）")],
+					source: "bonus"
 				}
 			}),
 			task("review", "把争论放回当时", "reading", "旧版把这段故事做成工资互动。这里保留算账和选择，再回看真实的制度探索：奖励办法经历过争论与调整，不能用一次点击概括它的全部过程。", { reveal: {
-				text: "几年后，蛇口的工资表已经分出了基本、职务、浮动几栏。这张1985年的工资表，把“多劳多得”写进了每个月的账里。",
-				media: [img("wage-slip.png", "1985年12月，蛇口工业区电脑公司职工工资表（六月版资料图，姓名已隐去）")],
-				source: "wages"
+				text: "1983年，蛇口工业区实施工资改革方案，工资由基本工资、岗位和职务工资、浮动工资等部分构成。这里展出1985年12月蛇口电脑公司职工工资表。",
+				media: [img("wage-slip.png", "1985年12月，蛇口电脑公司职工工资表")],
+				source: "bonus"
 			} })
 		]
 	},
@@ -582,7 +585,7 @@ var CHAPTERS = [
 		no: "04",
 		title: "立约与日常",
 		subtitle: "纸上的约定，走进每天的生活。",
-		date: "1980年代初 · 城市日常",
+		date: "1980年代 · 城市日常",
 		place: "办公楼与职工街巷",
 		image: "04-daily",
 		anchor: [
@@ -596,9 +599,9 @@ var CHAPTERS = [
 		tasks: [
 			task("contract", "把约定读清楚", "observe", "旧版合同交互接到办公桌上。先阅读工作内容、报酬说明和双方责任；这是一份体验用示意文本。", {
 				reveal: {
-					text: "这份约定在历史上有原型。蛇口较早推行劳动合同制，蛇口改革开放博物馆至今陈列着一份1985年的《合同制工人呈批表》。",
+					text: "这份约定在历史上有原型。1983年，蛇口工业区在劳动用工中推行劳动合同制。照片中的《合同制工人呈批表》由蛇口工业区港务公司于1985年使用。",
 					media: [img("labor-contract-1985.jpg", "《合同制工人呈批表》，1985年（蛇口改革开放博物馆展品，图源人民画报）")],
-					source: "daily"
+					source: "contractArchive"
 				},
 				clues: [
 					[
@@ -633,9 +636,9 @@ var CHAPTERS = [
 				],
 				at: at(-3, 22, "街口标语牌", "签完约定出门，街口正在挂一块新标语牌，工人们喊你搭把手。"),
 				reveal: {
-					text: "1981年底，写着“时间就是金钱，效率就是生命”的巨型标语牌竖在蛇口工业区最显眼的地方。这句话当时争议很大。1984年国庆35周年，写着这句口号的蛇口彩车开过了天安门广场。",
-					media: [img("slogan-original-photo.jpg", "标语牌原始照片（图源深圳前海管理局，六月版资料）"), img("national-day-float-1984.jpg", "1984年国庆，蛇口工业区彩车经过天安门广场（六月版资料图）")],
-					source: ["quarry", "daily"]
+					text: "1982年，袁庚提出“时间就是金钱，效率就是生命”。后来，这句口号被制成标语牌，竖在通往班船码头的路旁。1984年10月，它出现在国庆35周年庆典的游行彩车上。",
+					media: [img("slogan-original-photo.jpg", "标语牌原始照片（图源深圳前海管理局，六月版资料）"), img("national-day-float-1984.jpg", "1984年国庆35周年游行彩车")],
+					source: "sloganArchive"
 				}
 			}),
 			task("messenger", "五封信，走过一个街区", "delivery", "沿用旧版信使的五个站点。按顺序查看来信与收件回应，最后决定怎样处理工人的意见。", {
@@ -672,7 +675,7 @@ var CHAPTERS = [
 					option("hold", "暂缓刊登，先跟进解决情况", "你先跟进处理，但也留下回访日期，避免来信无声地搁置。")
 				],
 				historical: "faithful",
-				at: at(22, -22, "工棚区", "报社托你送五封信。第一站：工棚区。"),
+				at: at(22, -22, "工棚区", "《蛇口通讯》试刊后，编辑室托你送几封信。第一站是工棚区。"),
 				stopsAt: [
 					[22, -22],
 					[-9.79, 0],
@@ -681,8 +684,8 @@ var CHAPTERS = [
 					[-29, 13]
 				],
 				reveal: {
-					match: "你保留了来信里的批评，当年的蛇口也有过这样的纸面空间。工业区的内部报纸《蛇口通讯》，让工人的意见和讨论能够印在纸上。",
-					other: "当年的蛇口还多走了一步：工业区办起内部报纸《蛇口通讯》，让工人的意见和讨论能够印在纸上。",
+					match: "你保留了来信里的批评，当年的蛇口也有过这样的纸面空间。《蛇口通讯》于1984年12月30日试刊，刊登读者来信和批评意见。",
+					other: "《蛇口通讯》于1984年12月30日试刊，刊登读者来信和批评意见。",
 					media: [img("shekou-newspaper.jpeg", "《蛇口通讯》报纸（六月版资料图）")],
 					source: "newsroom"
 				}
@@ -696,11 +699,11 @@ var CHAPTERS = [
 			z: 0,
 			label: "职工礼堂"
 		},
-		lead: "送信的路上，你听说礼堂里要投票了：普通职工也能对管理者表达信任与否。去礼堂看看。",
+		lead: "1985年4月，工业区职工直接选举管委会。礼堂前有人在谈候选人的主张，去听听吧。",
 		no: "05",
 		title: "开声与参与",
 		subtitle: "从一张选票，到一条参观路线。",
-		date: "1983—1984 · 参与和展示",
+		date: "1984—1985 · 参与和展示",
 		place: "职工礼堂",
 		image: "05-voices",
 		anchor: [
@@ -709,13 +712,13 @@ var CHAPTERS = [
 			0
 		],
 		scene: "voices",
-		history: "1983年蛇口探索领导班子的公开选举与民主评议；1984年邓小平到蛇口视察。游戏中的三位候选人为虚构角色，玩家的投票不等同于当年的票数或当选结果；你安排的路线也不冒充真实行程。",
+		history: "1984年1月，邓小平视察蛇口。1984年4月，工业区首次举行对管委会的信任投票。1985年4月，职工直接选举管委会。游戏设置三位虚构候选人，投票结束后，你可以为亲友安排一条讲述街区变化的路线。",
 		sources: [
 			"voices",
-			"election",
-			"visit"
+			"visit",
+			"minghuaArchive"
 		],
-		tasks: [task("ballot", "听主张，投出一票", "choice", "沿用礼堂中的三位虚构候选人。这一票表达你关注的问题，不改变历史上的真实选举。", {
+		tasks: [task("ballot", "听主张，投出一票", "choice", "这一场景取材于1985年4月职工直接选举管委会。三位候选人和他们的主张均为虚构。", {
 			options: [
 				option("reformer", "张国栋 · 效率与机会", "你希望有能力、愿意尝试的人获得更多做事的机会。"),
 				option("moderate", "陈慧芳 · 生活与保障", "你希望发展的议程里，始终有工人的住处和日常生活。"),
@@ -723,8 +726,8 @@ var CHAPTERS = [
 			],
 			reveal: {
 				banner: "这一票的背后，是真实的历史",
-				text: "三位候选人是虚构的，可“投票”这件事真实发生过。1983年4月，蛇口第一届管委会成立，宣布每年接受一次群众信任投票。1984年4月举行首次信任投票：300余名干部参加，管委会成员获信任票295张，袁庚本人得了1张不信任票；当晚还公布了82张选票上的批评意见。1985年4月，在工业区工作超过30天的正式职工直接选举管委会。",
-				media: [img("election-1985.jpeg", "蛇口街头的投票箱（六月版资料图，具体年份待核）"), vid("/videos/history/democratic-election.mp4", "民主选举情境影像：情境影像，非原始档案", "/images/history/election-1985.jpeg")],
+				text: "选票上的三位候选人为游戏虚构。1984年4月，300余名干部参加对管委会的首次信任投票，管委会全体成员获信任票295张。1985年4月，在工业区工作超过30天的正式职工直接选举管委会。本场景取材于这次直选。",
+				media: [img("election-1985.jpeg", "蛇口街头投票箱（资料照片，摄年未详）"), vid("/videos/history/democratic-election.mp4", "民主选举情境影像：情境影像，非原始档案", "/images/history/election-1985.jpeg")],
 				source: "voices"
 			}
 		}), task("visit", "用三处地方讲述变化", "route", "沿用旧版参观路线玩法，从五处地方选三处，按你点击的顺序组成一次讲述。", {
@@ -740,7 +743,7 @@ var CHAPTERS = [
 				match: "你把明华轮放进了讲述，历史上它真的成了蛇口的名片。1984年1月，邓小平视察蛇口工业区，在明华轮上题写了“海上世界”四个字。",
 				other: "你的路线没有经过明华轮，可历史在那里留下了一笔：1984年1月，邓小平视察蛇口工业区，在明华轮上题写了“海上世界”四个字。",
 				media: [img("deng-inscription.jpg", "邓小平题写的“海上世界”（六月版资料图）"), img("deng-visit-shekou-1984.jpg", "1984年1月26日，邓小平在蛇口工业区（图源人民网）")],
-				source: "election"
+				source: ["visit", "minghuaArchive"]
 			}
 		})]
 	},
@@ -755,7 +758,7 @@ var CHAPTERS = [
 		no: "06",
 		title: "通讯与回响",
 		subtitle: "让不同的声音，留在同一张纸上。",
-		date: "1980年代 · 回望",
+		date: "1980年代 · 报刊与街区",
 		place: "蛇口通讯编辑室",
 		image: "06-newsroom",
 		anchor: [
@@ -764,7 +767,7 @@ var CHAPTERS = [
 			-29
 		],
 		scene: "newsroom",
-		history: "《蛇口通讯》及相关公共讨论，让建设与改革中的不同意见留下记录。本章把旧版来信和头版编辑的设想连起来；标题、信件与回应是游戏演绎，历史背景与资料来源单独保存。",
+		history: "1984年12月30日，《蛇口通讯》试刊。1986年1月10日，第16期以《蛇口通讯报》的名称公开发行。本章的来信、标题及编辑回应为游戏演绎。",
 		sources: ["newsroom", "visit"],
 		tasks: [
 			task("read", "摊开桌上的来信", "reading", "工人写道：我们关心生产，也关心住处、食堂和每天的生活。城市的变化很快，意见能否有一个被认真听见的地方？这封信沿用当前编辑室的叙事演绎。"),
@@ -840,6 +843,719 @@ function exploreTarget(chapter, step = 0, draft = {}) {
 	};
 }
 //#endregion
+//#region src/campaignRestoration.js
+var CHAPTER_ORDER = [
+	"arrival",
+	"quarry",
+	"wages",
+	"daily",
+	"voices",
+	"newsroom"
+];
+var ZONES = [
+	{
+		id: "port",
+		name: "港口",
+		point: [
+			-29,
+			1,
+			26
+		]
+	},
+	{
+		id: "industry",
+		name: "工业",
+		point: [
+			-23,
+			4,
+			-30
+		]
+	},
+	{
+		id: "housing",
+		name: "住宅",
+		point: [
+			22,
+			3,
+			-28
+		]
+	},
+	{
+		id: "commerce",
+		name: "商贸",
+		point: [
+			18,
+			2,
+			28
+		]
+	}
+];
+var VISIT_POINTS = {
+	port: [
+		-29,
+		0,
+		13
+	],
+	factory: [
+		-15.2,
+		0,
+		-27
+	],
+	housing: [
+		22,
+		0,
+		-22
+	],
+	school: [
+		48,
+		0,
+		-32
+	],
+	minghua: [
+		98,
+		0,
+		-18
+	]
+};
+var PUZZLE_START = Object.freeze([
+	1,
+	4,
+	2,
+	0,
+	8,
+	5,
+	3,
+	6,
+	7
+]);
+function puzzleSolvable(tiles) {
+	if (!Array.isArray(tiles) || tiles.length !== 9 || new Set(tiles).size !== 9 || tiles.some((v) => !Number.isInteger(v) || v < 0 || v > 8)) return false;
+	let inversions = 0;
+	for (let i = 0; i < 9; i++) for (let j = i + 1; j < 9; j++) if (tiles[i] !== 8 && tiles[j] !== 8 && tiles[i] > tiles[j]) inversions++;
+	return inversions % 2 === 0;
+}
+var POLICIES = {
+	reformer: "把合格劳动、培训和晋升机会写进公开规则，同时核对安全与质量。",
+	moderate: "优先解决住房、食堂和工棚修缮，公开回应工友的日常诉求。",
+	conservative: "公布责任分工与承诺期限，用定期记录检查管理者是否履约。"
+};
+var act = (id, chapter, kind, title, text, extra = {}) => ({
+	id,
+	chapter,
+	kind,
+	title,
+	text,
+	...extra
+});
+var opt = (id, label, result, effects) => ({
+	id,
+	label,
+	result,
+	effects
+});
+var ACTIVITIES = [
+	act("approval", "arrival", "stamp", "收录建港档案摘记", "阅读建港档案摘记，将印章拖入收录框，把这条记录留在手记里。", {
+		source: "archives",
+		effect: [
+			0,
+			2,
+			0,
+			1
+		]
+	}),
+	act("blast", "quarry", "blast", "开山作业 · 现场演示", "先确认人员撤离、警戒信号与施工记录，再启动情境演示。这里只模拟现场见证，不教授真实爆破操作。", {
+		source: "quarry",
+		effect: [
+			2,
+			1,
+			1,
+			0
+		]
+	}),
+	act("allocation1", "quarry", "allocation", "第一轮 · 建设推演", "把四枚建设印章分配到真实街区的四个区域。可以拖放，也可先点印章再点区域。推演只改变游戏展示，不改写历史。", { requires: ["blast"] }),
+	act("port_demand", "quarry", "decision", "新情况 · 码头需要交接办法", "你把更多印章放在港口，工友带来了堆场与运输衔接的问题。先听哪一方？", {
+		condition: "port",
+		requires: ["allocation1"],
+		options: [opt("crew", "先听装卸队", "装卸队补充了接收位置，运输记录更容易对上。", [
+			0,
+			1,
+			3,
+			0
+		]), opt("route", "先看运输记录", "你把运输与接收环节连在同一张纸上。", [
+			3,
+			1,
+			0,
+			0
+		])]
+	}),
+	act("investor", "quarry", "decision", "新情况 · 来料加工的询问", "工业投入引来一份合作询问。作为记录员，你要先核对什么？", {
+		condition: "industry",
+		requires: ["allocation1"],
+		options: [opt("training", "先问培训和劳动安排", "你把岗位培训与劳动安排一起记进后续访谈。", [
+			0,
+			0,
+			2,
+			4
+		]), opt("terms", "先核对合作条件", "需要确认的责任和条件有了清单。", [
+			2,
+			3,
+			0,
+			0
+		])]
+	}),
+	act("telegram", "quarry", "telegram", "北京来电 · 整理协作电文", "这是根据旧版玩法改编的情境电文，不是历史原件。把字块排成“继续推进”或“补充核实”，记录你采用的协调办法。", {
+		requires: ["allocation1"],
+		source: "arrival"
+	}),
+	act("crew_concern", "wages", "decision", "工友追问 · 多干的劳动怎样记录", "你选择先稳定报酬，工友仍想讨论额外劳动。接下来怎样跟进？", {
+		condition: "fixed",
+		options: [opt("trial", "留下试行与复核日期", "稳定收入的同时，你为进一步讨论留下了凭据。", [
+			0,
+			2,
+			3,
+			1
+		]), opt("records", "一起核对计工记录", "工友们把顾虑和实际运量放在一起讨论。", [
+			1,
+			2,
+			2,
+			0
+		])]
+	}),
+	act("signature", "daily", "signature", "签下劳动约定", "核对工作、报酬和双方责任，在签名栏留下笔迹。此文书是叙事道具，不是历史合同原件。", {
+		source: "election",
+		effect: [
+			0,
+			2,
+			2,
+			1
+		]
+	}),
+	act("allocation2", "daily", "allocation", "第二轮 · 安居与生产", "再分配四枚建设印章。第一轮投入会保留，街区会显示累计建设状态。", { requires: ["signature"] }),
+	act("ride", "daily", "runner", "第一封信 · 沿路避障", "用空格或跳跃按钮越过路上的障碍，抵达工棚。碰撞三次可重试，也可观看示例继续。", { effect: [
+		1,
+		0,
+		1,
+		1
+	] }),
+	act("shelter", "daily", "shelter", "第四封信 · 给工棚补一处雨棚", "把瓦顶、木梁和油毡放到相应位置。完成后，街区里的修缮棚会发生变化。", { effect: [
+		0,
+		1,
+		4,
+		1
+	] }),
+	act("frontpuzzle", "daily", "puzzle", "第五封信 · 把头版拼回去", "点击空格旁的文字块，将九宫格还原。版面是游戏编写的头版，不是历史报纸原件。", { effect: [
+		0,
+		1,
+		2,
+		3
+	] }),
+	act("minghua", "voices", "decision", "明华轮 · 一处新地标", "在真实地图中找明华轮，再决定怎样介绍它。你选择的是讲述方式，不是船舶历史的改造决定。", {
+		source: "visit",
+		options: [opt("people", "从船上和岸边的人讲起", "一艘船与街区生活之间的关系进入了手记。", [
+			0,
+			0,
+			3,
+			1
+		]), opt("change", "比较船舶用途的变化", "你用前后对照解释场所怎样获得新用途。", [
+			2,
+			0,
+			0,
+			3
+		])]
+	}),
+	act("allocation3", "voices", "allocation", "第三轮 · 参观前的建设推演", "完成最后四枚印章的分配，再用三处地点讲述变化。三轮分配都会计入旅程复盘。", { requires: ["minghua"] }),
+	act("housing_case", "newsroom", "decision", "后段档案① · 住房制度", "档案记载，1981年6月蛇口出台职工住房制度改革方案。请比较住房、负担和公共服务之间的关系。", {
+		sourceUrl: "https://1872.cmhk.com/zhizui/3841.html",
+		sourceTitle: "招商局档案馆 · 住房制度改革",
+		options: [opt("life", "先访谈居住者", "你把生活条件与负担一起放进住房专题。", [
+			0,
+			1,
+			4,
+			0
+		]), opt("compare", "整理制度前后对照", "制度条文与日常经验被并列记录。", [
+			1,
+			2,
+			1,
+			2
+		])]
+	}),
+	act("shares_case", "newsroom", "decision", "后段档案② · 企业与股份", "旧版中的股份制议题回到档案工作台。企业的组织办法、参与和责任之间有什么联系？", {
+		requires: ["housing_case"],
+		source: "voices",
+		options: [opt("participation", "记录参与者的权利与责任", "你把组织变化解释为具体人的参与和责任。", [
+			0,
+			2,
+			2,
+			2
+		]), opt("production", "从生产组织的变化讲起", "生产记录成为比较组织办法的线索。", [
+			3,
+			1,
+			0,
+			1
+		])]
+	}),
+	act("bank_case", "newsroom", "decision", "后段档案③ · 招商银行", "1987年4月，招商银行在蛇口开业。你准备怎样介绍金融服务与工业区日常之间的关系？", {
+		requires: ["shares_case"],
+		sourceUrl: "https://1872.cmhk.com/huicui/623.html",
+		sourceTitle: "招商局历史博物馆 · 招商银行与平安保险",
+		options: [opt("service", "从服务与结算需要讲起", "你把新机构放回具体的服务需要中介绍。", [
+			4,
+			1,
+			0,
+			1
+		]), opt("rules", "比较服务承诺与实际体验", "你把承诺、责任和使用者体验并列记录。", [
+			1,
+			3,
+			2,
+			0
+		])]
+	}),
+	act("storm_case", "newsroom", "decision", "后段档案④ · 蛇口风波", "一段发生在蛇口的思想讨论，呈现出不同观念之间的张力。下面是演绎讨论，不是当事人的逐字引语。", {
+		requires: ["bank_case"],
+		source: "visit",
+		options: [opt("dialogue", "把不同意见与依据一同留下", "你让读者看见分歧的来由，也看见相互回应。", [
+			0,
+			1,
+			2,
+			3
+		]), opt("verify", "先区分原始材料与后来回忆", "哪些是材料、哪些是解释，被明确标注。", [
+			0,
+			4,
+			1,
+			1
+		])]
+	}),
+	act("insurance_case", "newsroom", "decision", "后段档案⑤ · 平安保险", "1988年，平安保险在蛇口开业。档案工作台追问：风险、保障与生产生活怎样相连？", {
+		requires: ["storm_case"],
+		sourceUrl: "https://1872.cmhk.com/zhizui/3847.html",
+		sourceTitle: "招商局档案馆 · 平安保险开业",
+		options: [opt("workers", "从工友关心的保障讲起", "风险与保障不再只是抽象词语。", [
+			0,
+			1,
+			4,
+			0
+		]), opt("links", "整理机构与工业区的关系", "你把金融探索与工业区需要连成了一条线。", [
+			2,
+			2,
+			0,
+			2
+		])]
+	}),
+	act("firsts_case", "newsroom", "decision", "后段档案⑥ · 怎样理解“首创”", "旧版“24个全国第一”议题保留为核对任务。面对汇编中的首创说法，你怎样呈现？", {
+		requires: ["insurance_case"],
+		source: "voices",
+		options: [opt("sources", "逐项核对出处与时间范围", "你的报道强调证据及其适用范围，不把口号当作证明。", [
+			0,
+			4,
+			0,
+			2
+		]), opt("cases", "选具体案例并标明材料边界", "具体案例让读者看见探索怎样发生。", [
+			1,
+			1,
+			2,
+			2
+		])]
+	}),
+	act("retrospective_case", "newsroom", "decision", "后段档案⑦ · 袁庚的回望", "从改革者的探索回到记录者的工作。你怎样把这段经历交给下一位读者？", {
+		requires: ["firsts_case"],
+		source: "visit",
+		options: [opt("open", "保留成果，也留下问题", "一份没有抹平分歧的记录，成为继续理解历史的起点。", [
+			1,
+			1,
+			3,
+			1
+		]), opt("trace", "把每条判断连回材料", "读者可以沿着资料和证据追问下去。", [
+			0,
+			3,
+			1,
+			3
+		])]
+	}),
+	act("newsprint", "newsroom", "newspaper", "编一页能被回看的报纸", "把建设消息、读者来信、处理回应放进三个版位。选择不同次序，会形成不同的阅读重点。版面为游戏演绎。", { requires: ["retrospective_case"] })
+];
+var activityById = (id) => ACTIVITIES.find((a) => a.id === id);
+var emptyRestoration = () => ({
+	version: 1,
+	legacy: false,
+	records: {},
+	drafts: {}
+});
+var done = (s, id) => !!s.restoration?.records?.[id];
+var allocation = (s, id) => s.restoration?.records?.[id]?.answer?.allocation || {};
+function conditionMet(a, s) {
+	if (a.condition === "port") return (allocation(s, "allocation1").port || 0) >= 2;
+	if (a.condition === "industry") return (allocation(s, "allocation1").industry || 0) >= 2;
+	if (a.condition === "fixed") return s.runs.wages?.answers.policy?.choice === "fixed";
+	return true;
+}
+function activityAvailable(s, id) {
+	const a = activityById(id);
+	if (!a || !s.introSeen) return false;
+	return CHAPTER_ORDER.indexOf(a.chapter) <= s.completed.length && conditionMet(a, s) && (a.requires || []).every((p) => done(s, p));
+}
+function requiredActivities(s, chapter, task) {
+	const ids = [...{
+		letter: ["approval"],
+		archive: [
+			"blast",
+			"allocation1",
+			"telegram"
+		],
+		contract: ["signature"],
+		slogan: ["allocation2"],
+		visit: ["minghua", "allocation3"],
+		reflection: [
+			"housing_case",
+			"shares_case",
+			"bank_case",
+			"storm_case",
+			"insurance_case",
+			"firsts_case",
+			"retrospective_case",
+			"newsprint"
+		]
+	}[task] || []];
+	if (chapter === "quarry" && task === "archive") {
+		for (const id of ["port_demand", "investor"]) if (conditionMet(activityById(id), s)) ids.push(id);
+	}
+	if (chapter === "wages" && task === "review" && conditionMet(activityById("crew_concern"), s)) ids.push("crew_concern");
+	return ids;
+}
+var stopActivity = (n) => ({
+	0: "ride",
+	3: "shelter",
+	4: "frontpuzzle"
+})[n];
+var primaryReady = (s, chapter, task) => s.restoration?.legacy || requiredActivities(s, chapter, task).every((id) => done(s, id));
+var stopReady = (s, n) => s.restoration?.legacy || !stopActivity(n) || done(s, stopActivity(n));
+function validActivityAnswer(id, a) {
+	const item = activityById(id);
+	if (!item || !a || typeof a !== "object" || Array.isArray(a)) return false;
+	if (item.kind === "decision") return item.options.some((o) => o.id === a.choice);
+	if (item.kind === "stamp") return a.stamped === true;
+	if (item.kind === "blast") return a.triggered === true && [
+		"people",
+		"signal",
+		"record"
+	].every((k) => a.checks?.includes(k));
+	if (item.kind === "allocation") return ZONES.every((z) => Number.isInteger(a.allocation?.[z.id]) && a.allocation[z.id] >= 0 && a.allocation[z.id] <= 4) && ZONES.reduce((n, z) => n + a.allocation[z.id], 0) === 4;
+	if (item.kind === "telegram") return ["继续推进", "补充核实"].includes(a.word);
+	if (item.kind === "signature") {
+		if (!Array.isArray(a.signature) || a.signature.length < 10 || a.signature.length > 1e3 || a.signature.some((p) => !Array.isArray(p) || p.length !== 2 || p.some((v) => !Number.isFinite(v) || v < 0 || v > 1))) return false;
+		return a.signature.reduce((n, p, i) => i ? n + Math.hypot(p[0] - a.signature[i - 1][0], p[1] - a.signature[i - 1][1]) : 0, 0) > .8;
+	}
+	if (item.kind === "runner") return Number.isFinite(a.distance) && a.distance >= 1 && Number.isInteger(a.hits) && a.hits >= 0 && a.hits < 3;
+	if (item.kind === "shelter") return [
+		"roof",
+		"beam",
+		"cover"
+	].every((k) => a.parts?.includes(k));
+	if (item.kind === "puzzle") return Array.isArray(a.tiles) && a.tiles.length === 9 && a.tiles.every((v, i) => v === i) && Number.isInteger(a.moves) && a.moves > 0;
+	if (item.kind === "newspaper") return Array.isArray(a.sections) && a.sections.length === 3 && new Set(a.sections).size === 3 && [
+		"building",
+		"letter",
+		"reply"
+	].every((k) => a.sections.includes(k));
+	return false;
+}
+function exampleActivityAnswer(id) {
+	const a = activityById(id);
+	if (!a) return null;
+	return {
+		...{
+			stamp: { stamped: true },
+			blast: {
+				triggered: true,
+				checks: [
+					"people",
+					"signal",
+					"record"
+				]
+			},
+			allocation: { allocation: {
+				port: 1,
+				industry: 1,
+				housing: 1,
+				commerce: 1
+			} },
+			telegram: { word: "继续推进" },
+			signature: { signature: Array.from({ length: 20 }, (_, i) => [.05 + i * .045, i % 2 ? .7 : .3]) },
+			runner: {
+				distance: 1,
+				hits: 0
+			},
+			shelter: { parts: [
+				"roof",
+				"beam",
+				"cover"
+			] },
+			puzzle: {
+				tiles: [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8
+				],
+				moves: 1
+			},
+			newspaper: { sections: [
+				"building",
+				"letter",
+				"reply"
+			] },
+			decision: { choice: a.options?.[0].id }
+		}[a.kind],
+		assisted: true
+	};
+}
+function cleanActivityDraft(value) {
+	if (!value || typeof value !== "object" || Array.isArray(value)) return {};
+	const out = {};
+	for (const key of [
+		"stamped",
+		"triggered",
+		"assisted"
+	]) if (typeof value[key] === "boolean") out[key] = value[key];
+	for (const key of [
+		"choice",
+		"word",
+		"selected"
+	]) if (typeof value[key] === "string") out[key] = value[key].slice(0, 40);
+	for (const key of [
+		"distance",
+		"hits",
+		"moves"
+	]) if (Number.isFinite(value[key])) out[key] = Math.max(0, Math.min(1e4, value[key]));
+	for (const key of [
+		"checks",
+		"parts",
+		"sections",
+		"letters",
+		"tiles"
+	]) if (Array.isArray(value[key])) out[key] = value[key].slice(0, 40).map((v) => typeof v === "string" || Number.isInteger(v) ? v : null);
+	if (value.allocation && typeof value.allocation === "object") out.allocation = Object.fromEntries(ZONES.map((z) => [z.id, Number.isInteger(value.allocation[z.id]) ? Math.max(0, Math.min(4, value.allocation[z.id])) : 0]));
+	if (Array.isArray(value.signature)) out.signature = value.signature.slice(0, 1e3).filter((p) => Array.isArray(p) && p.length === 2 && p.every((v) => Number.isFinite(v) && v >= 0 && v <= 1));
+	if (out.tiles && !puzzleSolvable(out.tiles)) {
+		out.tiles = [...PUZZLE_START];
+		out.moves = 0;
+	}
+	return out;
+}
+function sanitizeRestoration(value) {
+	const r = emptyRestoration();
+	if (!value || value.version !== 1) {
+		r.legacy = true;
+		return r;
+	}
+	r.legacy = value.legacy === true;
+	for (const a of ACTIVITIES) {
+		const rec = value.records?.[a.id], answer = cleanActivityDraft(rec?.answer);
+		if (validActivityAnswer(a.id, answer)) r.records[a.id] = { answer };
+		r.drafts[a.id] = cleanActivityDraft(value.drafts?.[a.id]);
+	}
+	return r;
+}
+var METRICS = [
+	"经济",
+	"组织",
+	"民生",
+	"创新"
+];
+function deriveSimulation(s) {
+	const values = [
+		40,
+		50,
+		45,
+		30
+	], zones = {
+		port: 0,
+		industry: 0,
+		housing: 0,
+		commerce: 0
+	}, records = s.restoration?.records || {};
+	let manual = 0;
+	const add = (e) => e?.forEach((v, i) => values[i] += v);
+	for (const a of ACTIVITIES) {
+		const r = records[a.id];
+		if (!r) continue;
+		if (!r.answer.assisted) manual++;
+		add(a.options?.find((o) => o.id === r.answer.choice)?.effects || a.effect);
+		if (a.kind === "allocation") for (const z of ZONES) {
+			const n = r.answer.allocation[z.id];
+			zones[z.id] += n;
+			add(z.id === "port" ? [
+				n * 2,
+				0,
+				0,
+				0
+			] : z.id === "industry" ? [
+				0,
+				0,
+				0,
+				n * 2
+			] : z.id === "housing" ? [
+				0,
+				0,
+				n * 2,
+				0
+			] : [
+				n,
+				n,
+				0,
+				0
+			]);
+		}
+		if (a.kind === "telegram") add(r.answer.word === "继续推进" ? [
+			2,
+			0,
+			0,
+			2
+		] : [
+			0,
+			3,
+			1,
+			0
+		]);
+	}
+	const preferences = {
+		income: [
+			3,
+			0,
+			3,
+			0
+		],
+		skill: [
+			0,
+			0,
+			1,
+			5
+		],
+		horizon: [
+			1,
+			1,
+			0,
+			3
+		],
+		piece: [
+			4,
+			-1,
+			2,
+			2
+		],
+		fixed: [
+			0,
+			3,
+			3,
+			-1
+		],
+		trial: [
+			1,
+			3,
+			1,
+			2
+		],
+		reformer: [
+			3,
+			-2,
+			1,
+			5
+		],
+		moderate: [
+			0,
+			1,
+			5,
+			0
+		],
+		conservative: [
+			0,
+			5,
+			1,
+			-1
+		],
+		dialogue: [
+			0,
+			1,
+			3,
+			3
+		],
+		followup: [
+			0,
+			4,
+			2,
+			0
+		],
+		building: [
+			4,
+			0,
+			0,
+			2
+		]
+	};
+	for (const run of Object.values(s.runs || {})) for (const answer of Object.values(run.answers || {})) add(preferences[answer.choice]);
+	return {
+		values: values.map((v) => Math.max(0, Math.min(100, v))),
+		zones,
+		manual,
+		completed: Object.keys(records).length,
+		blast: done(s, "blast"),
+		shelter: done(s, "shelter"),
+		shelterParts: s.restoration?.drafts.shelter?.parts || [],
+		slogan: !!s.runs.daily?.answers.slogan,
+		minghua: done(s, "minghua") || s.completed.includes("voices") || s.active === "voices" || s.active === "newsroom",
+		bank: done(s, "bank_case"),
+		insurance: done(s, "insurance_case")
+	};
+}
+function journeyEnding(s) {
+	const sim = deriveSimulation(s), z = sim.zones, choice = s.runs.newsroom?.answers.reflection?.choice;
+	let id = "together";
+	if (sim.completed < 8) id = "archive";
+	else if (choice === "rules") id = "rules";
+	else if (choice === "people") id = "people";
+	else if (z.port + z.commerce > z.housing + z.industry + 3) id = "building";
+	else if (z.industry > z.housing + 2) id = "innovation";
+	const endings = {
+		together: ["把人与城连起来", "你把建设、生活与不同声音连在了一起。成果与问题都留在记录里，故事可以继续被追问。"],
+		archive: ["沿着档案继续走", "旧旅程与已有选择已经保留。还可以打开补充体验，把未亲手做过的操作加入自己的记录。"],
+		rules: ["让办法有据可查", "你更关注约定、程序与材料之间的关系。手记留下的不只是结论，也有可以核对的来路。"],
+		people: ["把日常放在城市中央", "工友的报酬、住处和回信构成了你的讲述。城市的变化有了具体的人和生活。"],
+		building: ["看见建设的连接", "你把更多注意放在港口与商贸之间的联系。再回看手记，也能看见效率之外仍需回应的问题。"],
+		innovation: ["记录新的可能", "你更关注培训、生产与新办法。每一次尝试，都需要能解释其作用和边界的记录。"]
+	};
+	return {
+		id,
+		title: endings[id][0],
+		text: endings[id][1],
+		...sim
+	};
+}
+function chapterRetrospective(s, chapter) {
+	const mine = ACTIVITIES.filter((a) => a.chapter === chapter && done(s, a.id)), sim = deriveSimulation(s);
+	return {
+		operations: mine.map((a) => {
+			const r = s.restoration.records[a.id].answer;
+			return {
+				id: a.id,
+				title: a.title,
+				assisted: !!r.assisted,
+				detail: a.kind === "allocation" ? ZONES.map((z) => `${z.name} ${r.allocation[z.id]}`).join(" · ") : a.kind === "decision" ? a.options.find((o) => o.id === r.choice)?.label : a.kind === "telegram" ? r.word : a.kind === "runner" ? `路程完成 · 碰撞 ${r.hits} 次` : a.kind === "puzzle" ? `移动 ${r.moves} 次后完成` : a.kind === "newspaper" ? r.sections.map((id) => ({
+					building: "建设消息",
+					letter: "读者来信",
+					reply: "处理回应"
+				})[id]).join(" → ") : "操作记录已保存"
+			};
+		}),
+		values: sim.values,
+		zones: sim.zones,
+		lines: [mine.length ? `这一章留下了 ${mine.length} 项操作或档案处理记录。` : "这一章的选择已保存；新增的操作还可从补充体验进入。", ...mine.filter((a) => a.kind === "decision").map((a) => a.options.find((o) => o.id === s.restoration.records[a.id].answer.choice)?.result).filter(Boolean)]
+	};
+}
+//#endregion
 //#region src/campaignState.js
 function initialCampaign() {
 	return {
@@ -848,7 +1564,13 @@ function initialCampaign() {
 		introSeen: false,
 		completed: [],
 		runs: {},
-		active: null
+		active: null,
+		restoration: emptyRestoration(),
+		activity: null,
+		settings: {
+			muted: false,
+			volume: .3
+		}
 	};
 }
 function chapterStatus(state, id) {
@@ -867,13 +1589,15 @@ function cleanDraft(t, a) {
 		order: Array.isArray(a.order) ? [...new Set(a.order.filter((p) => t.pieces?.includes(p)))] : [],
 		route: Array.isArray(a.route) ? [...new Set(a.route.filter((id) => t.places?.some((p) => p[0] === id)))].slice(0, 3) : [],
 		loads: Number.isInteger(a.loads) ? Math.max(55, Math.min(100, a.loads)) : 55,
-		delivered: Number.isInteger(a.delivered) ? Math.max(0, Math.min(t.stops?.length || 0, a.delivered)) : 0
+		delivered: Number.isInteger(a.delivered) ? Math.max(0, Math.min(t.stops?.length || 0, a.delivered)) : 0,
+		sloganTiles: Array.isArray(a.sloganTiles) ? a.sloganTiles.slice(0, 12).map((v) => Number.isInteger(v) && v >= 0 && v < 12 ? v : null) : []
 	};
 }
 function sanitizeCampaign(value) {
 	const s = initialCampaign();
 	if (!value || value.version !== 1) return s;
 	s.introSeen = value.introSeen === true;
+	s.restoration = sanitizeRestoration(value.restoration);
 	for (const c of CHAPTERS) {
 		if (chapterStatus(s, c.id) === "locked") break;
 		const old = value.runs?.[c.id];
@@ -891,10 +1615,19 @@ function sanitizeCampaign(value) {
 		run.step = Math.min(Number.isInteger(old.step) ? Math.max(0, old.step) : 0, count, c.tasks.length - 1);
 		for (const t of c.tasks) run.draft[t.id] = cleanDraft(t, old.draft?.[t.id]);
 		s.runs[c.id] = run;
-		if (Array.isArray(value.completed) && value.completed.includes(c.id) && fullRun(c, run)) s.completed.push(c.id);
+		if (Array.isArray(value.completed) && value.completed.includes(c.id) && fullRun(c, run) && c.tasks.every((t) => primaryReady(s, c.id, t.id)) && (c.id !== "daily" || [
+			0,
+			3,
+			4
+		].every((n) => stopReady(s, n)))) s.completed.push(c.id);
 		else break;
 	}
 	if (CHAPTERS.some((c) => c.id === value.active) && chapterStatus(s, value.active) !== "locked") s.active = value.active;
+	s.restoration = sanitizeRestoration(value.restoration);
+	s.settings = {
+		muted: value.settings?.muted === true,
+		volume: Number.isFinite(value.settings?.volume) ? Math.max(0, Math.min(1, value.settings.volume)) : .3
+	};
 	return s;
 }
 function campaignReducer(s, a) {
@@ -927,10 +1660,64 @@ function campaignReducer(s, a) {
 		};
 	};
 	switch (a.type) {
-		case "START": return {
+		case "START": return s.introSeen ? campaignReducer(s, { type: "CONTINUE" }) : {
 			...s,
 			phase: "intro"
 		};
+		case "RESTART": return a.confirmed === true ? {
+			...initialCampaign(),
+			phase: "intro",
+			settings: s.settings
+		} : s;
+		case "RESTORE_SAVE": return a.confirmed === true ? sanitizeCampaign(a.value) : s;
+		case "SETTINGS": return {
+			...s,
+			settings: {
+				muted: a.muted === void 0 ? s.settings.muted : a.muted === true,
+				volume: Number.isFinite(a.volume) ? Math.max(0, Math.min(1, a.volume)) : s.settings.volume
+			}
+		};
+		case "RESTORE_OPEN": return activityAvailable(s, a.id) ? {
+			...s,
+			activity: a.id
+		} : s;
+		case "RESTORE_CLOSE": return {
+			...s,
+			activity: null
+		};
+		case "RESTORE_DRAFT": return s.activity === a.id && activityAvailable(s, a.id) && !s.restoration.records[a.id] ? {
+			...s,
+			restoration: {
+				...s.restoration,
+				drafts: {
+					...s.restoration.drafts,
+					[a.id]: cleanActivityDraft(a.answer)
+				}
+			}
+		} : s;
+		case "RESTORE_DONE": {
+			if (s.activity !== a.id || !activityAvailable(s, a.id) || s.restoration.records[a.id] || !validActivityAnswer(a.id, a.answer)) return s;
+			const answer = cleanActivityDraft(a.answer);
+			return {
+				...s,
+				restoration: {
+					...s.restoration,
+					records: {
+						...s.restoration.records,
+						[a.id]: { answer }
+					},
+					drafts: {
+						...s.restoration.drafts,
+						[a.id]: answer
+					}
+				}
+			};
+		}
+		case "SHOW_ENDING": return s.completed.length === 6 ? {
+			...s,
+			activity: null,
+			phase: "ending"
+		} : s;
 		case "CONTINUE": {
 			if (!s.introSeen) return {
 				...s,
@@ -939,7 +1726,7 @@ function campaignReducer(s, a) {
 			const ch = s.active && !s.completed.includes(s.active) ? CHAPTERS.find((x) => x.id === s.active) : nextChapter(s);
 			return ch ? explore(s, ch.id) : {
 				...s,
-				phase: "map"
+				phase: "ending"
 			};
 		}
 		case "INTRO_DONE": return s.phase === "intro" ? explore({
@@ -986,14 +1773,16 @@ function campaignReducer(s, a) {
 			"result"
 		].includes(s.phase) && c && !s.completed.includes(c.id) ? {
 			...s,
-			phase: "explore"
+			phase: "explore",
+			activity: null
 		} : [
 			"chapter",
 			"feedback",
 			"result"
 		].includes(s.phase) ? {
 			...s,
-			phase: "map"
+			phase: "map",
+			activity: null
 		} : s;
 		case "DELIVERY_CHOICE":
 			if (s.phase !== "explore" || !t?.stopsAt || r.draft?.[t.id]?.delivered !== 2 || !t.options.some((o) => o.id === a.choice)) return s;
@@ -1008,8 +1797,9 @@ function campaignReducer(s, a) {
 				}
 			});
 		case "DELIVER": {
-			if (s.phase !== "explore" || !t?.stopsAt || r.answers[t.id]) return s;
+			if (s.phase !== "explore" || !t?.stopsAt || r.answers[t.id] || s.activity) return s;
 			const d = r.draft?.[t.id] || {}, n = Math.min(t.stops.length, (Number.isInteger(d.delivered) ? d.delivered : 0) + 1);
+			if (!stopReady(s, n - 1)) return s;
 			if (n === 3 && !t.options.some((o) => o.id === d.choice)) return s;
 			const answer = {
 				...d,
@@ -1037,7 +1827,7 @@ function campaignReducer(s, a) {
 				[t.id]: a.answer
 			}
 		}) : s;
-		case "SUBMIT": return s.phase === "chapter" && a.taskId === t?.id && validAnswer(t, a.answer) ? {
+		case "SUBMIT": return s.phase === "chapter" && !s.activity && a.taskId === t?.id && primaryReady(s, c.id, t.id) && validAnswer(t, a.answer) ? {
 			...setRun({
 				...r,
 				answers: {
@@ -1063,7 +1853,11 @@ function campaignReducer(s, a) {
 			};
 		}
 		case "FINISH": {
-			if (s.phase !== "result" || !fullRun(c, r)) return s;
+			if (s.phase !== "result" || !fullRun(c, r) || !c.tasks.every((t) => primaryReady(s, c.id, t.id)) || c.id === "daily" && ![
+				0,
+				3,
+				4
+			].every((n) => stopReady(s, n))) return s;
 			const done = {
 				...s,
 				completed: CHAPTERS.filter((ch) => s.completed.includes(ch.id) || ch.id === c.id).map((ch) => ch.id)
@@ -1071,15 +1865,17 @@ function campaignReducer(s, a) {
 			const next = nextChapter(done);
 			return next ? explore(done, next.id) : {
 				...done,
-				phase: "map"
+				phase: "ending"
 			};
 		}
 		case "MAP": return s.introSeen ? {
 			...s,
+			activity: null,
 			phase: "map"
 		} : s;
 		case "HOME": return {
 			...s,
+			activity: null,
 			phase: "cover"
 		};
 		default: return s;
@@ -1094,7 +1890,7 @@ function readTaskProgress() {
 		return sanitizeCampaign(null);
 	}
 }
-function TaskPanel({ react, state, onClose, onContinue }) {
+function TaskPanel({ react, state, onClose, onContinue, onJournal }) {
 	const h = react.createElement;
 	const s = state || readTaskProgress(), current = CHAPTERS.find((c) => c.id === s.active && !s.completed.includes(c.id)) || nextChapter(s);
 	const run = current ? s.runs[current.id] : null, step = run?.step || 0, task = current?.tasks[step];
@@ -1133,11 +1929,29 @@ function TaskPanel({ react, state, onClose, onContinue }) {
 		role: "dialog",
 		"aria-modal": "true",
 		"aria-label": "任务"
-	}, /* @__PURE__ */ h("button", {
+	}, /* @__PURE__ */ h("img", {
+		className: "task-panel-paper",
+		src: asset("/images/reference-ui/paper.png"),
+		alt: ""
+	}), /* @__PURE__ */ h("button", {
+		type: "button",
 		className: "task-panel-close",
 		onClick: onClose,
 		"aria-label": "关闭任务"
-	}, "×"), /* @__PURE__ */ h("div", { className: "task-panel-body" }, /* @__PURE__ */ h("span", { className: "task-panel-kicker" }, "这段旅程，正在发生"), /* @__PURE__ */ h("h2", null, "任务"), /* @__PURE__ */ h("div", { className: "task-progress" }, /* @__PURE__ */ h("span", null, "已完成章节"), /* @__PURE__ */ h("strong", null, s.completed.length, /* @__PURE__ */ h("small", null, " / 6"))), current ? /* @__PURE__ */ h("div", { className: "task-current" }, /* @__PURE__ */ h("span", null, "当前目标 · 第 ", current.no, " 章"), /* @__PURE__ */ h("h3", null, task.title), /* @__PURE__ */ h("p", null, target?.lead || current.lead), /* @__PURE__ */ h("div", { className: "task-destination" }, "◎ ", target?.label || current.title)) : /* @__PURE__ */ h("div", { className: "task-current" }, /* @__PURE__ */ h("h3", null, "六段故事，都已走过。"), /* @__PURE__ */ h("p", null, "你可以沿街继续探索，也可以回看旅程。")), /* @__PURE__ */ h("ol", { className: "task-chapter-progress" }, CHAPTERS.map((c) => {
+	}, /* @__PURE__ */ h("img", {
+		src: asset("/images/reference-ui/close.png"),
+		alt: ""
+	})), /* @__PURE__ */ h("div", { className: "task-panel-body" }, /* @__PURE__ */ h("header", { className: "journey-task-heading" }, /* @__PURE__ */ h("img", {
+		src: asset("/images/reference-ui/task.png"),
+		alt: ""
+	}), /* @__PURE__ */ h("h2", null, "任务"), /* @__PURE__ */ h("span", { className: "task-panel-kicker" }, "这段旅程，正在发生")), onJournal && /* @__PURE__ */ h("button", {
+		className: "task-journal",
+		"aria-label": "翻开旅途手记",
+		onClick: () => {
+			onClose();
+			onJournal();
+		}
+	}, "翻开旅途手记 →"), /* @__PURE__ */ h("div", { className: "task-progress" }, /* @__PURE__ */ h("span", null, "已完成章节"), /* @__PURE__ */ h("strong", null, s.completed.length, /* @__PURE__ */ h("small", null, " / 6"))), current ? /* @__PURE__ */ h("div", { className: "task-current" }, /* @__PURE__ */ h("span", null, "当前目标 · 第 ", current.no, " 章"), /* @__PURE__ */ h("h3", null, task.title), /* @__PURE__ */ h("p", null, target?.lead || current.lead), /* @__PURE__ */ h("div", { className: "task-destination" }, "◎ ", target?.label || current.title)) : /* @__PURE__ */ h("div", { className: "task-current" }, /* @__PURE__ */ h("h3", null, "六段故事，都已走过。"), /* @__PURE__ */ h("p", null, "你可以沿街继续探索，也可以回看旅程。")), /* @__PURE__ */ h("ol", { className: "task-chapter-progress" }, CHAPTERS.map((c) => {
 		const status = chapterStatus(s, c.id), done = Object.keys(s.runs[c.id]?.answers || {}).length;
 		return /* @__PURE__ */ h("li", {
 			key: c.id,
@@ -1150,7 +1964,7 @@ function TaskPanel({ react, state, onClose, onContinue }) {
 }
 //#endregion
 //#region src/GameHud.jsx
-function GameHud({ react, engine, onMap, taskState, onContinueTask }) {
+function GameHud({ react, engine, onMap, taskState, onContinueTask, onJournal }) {
 	const h = react.createElement, Fragment = react.Fragment;
 	const [data, setData] = react.useState(null);
 	const [tasksOpen, setTasksOpen] = react.useState(false);
@@ -1246,7 +2060,7 @@ function GameHud({ react, engine, onMap, taskState, onContinueTask }) {
 		title: "地图",
 		"aria-label": "地图"
 	}, /* @__PURE__ */ h("img", {
-		src: asset("/images/ui/hud-journey.png"),
+		src: asset("/images/reference-ui/map.png"),
 		alt: ""
 	})), /* @__PURE__ */ h("button", {
 		type: "button",
@@ -1257,12 +2071,21 @@ function GameHud({ react, engine, onMap, taskState, onContinueTask }) {
 		title: "任务",
 		"aria-label": "任务"
 	}, /* @__PURE__ */ h("img", {
-		src: asset("/images/ui/hud-journal.png"),
+		src: asset("/images/reference-ui/task.png"),
+		alt: ""
+	})), /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: onJournal,
+		title: "手记",
+		"aria-label": "手记"
+	}, /* @__PURE__ */ h("img", {
+		src: asset("/images/reference-ui/journal.png"),
 		alt: ""
 	})))), tasksOpen && /* @__PURE__ */ h(TaskPanel, {
 		react,
 		state: taskState,
 		onClose: closeTasks,
+		onJournal,
 		onContinue: (id) => {
 			closeTasks();
 			onContinueTask?.(id);
@@ -1352,7 +2175,10 @@ function DistrictMap({ react, engine, onNavigate }) {
 	return /* @__PURE__ */ h("section", {
 		className: "current-district-guide",
 		"aria-label": "蛇口街区导览"
-	}, /* @__PURE__ */ h("div", { className: "current-map-art" }, /* @__PURE__ */ h("img", {
+	}, /* @__PURE__ */ h("header", { className: "journey-map-heading" }, /* @__PURE__ */ h("img", {
+		src: asset("/images/reference-ui/map.png"),
+		alt: ""
+	}), /* @__PURE__ */ h("h2", null, "街区地图")), /* @__PURE__ */ h("div", { className: "current-map-art" }, /* @__PURE__ */ h("img", {
 		src: asset("/images/shekou-district-map-current.png"),
 		alt: "蛇口八地点手绘地图：微波山、顺岸码头、大成面粉厂、蛇口工业区大厦、职工生活区、蛇口通讯、职工礼堂、招商大厦"
 	}), MAP_DESTINATIONS.map((p) => /* @__PURE__ */ h("button", {
@@ -1369,10 +2195,1160 @@ function DistrictMap({ react, engine, onNavigate }) {
 		title: "前往" + p.name,
 		disabled: !available.has(p.id),
 		onClick: () => onNavigate(p.id)
-	}, /* @__PURE__ */ h("span", null, "前往", p.name, " ↗")))), /* @__PURE__ */ h("div", { className: "current-map-caption" }, /* @__PURE__ */ h("span", null, "点击图中地点，沿街前往"), available.has("village") && /* @__PURE__ */ h("button", {
+	}, /* @__PURE__ */ h("span", null, "前往", p.name, " ↗")))), /* @__PURE__ */ h("nav", {
+		className: "journey-map-destinations",
+		"aria-label": "八地点导航"
+	}, [
+		"quay",
+		"mill",
+		"housing",
+		"quarry",
+		"commerce",
+		"office",
+		"hall",
+		"press"
+	].map((id) => {
+		const p = MAP_DESTINATIONS.find((p) => p.id === id);
+		return /* @__PURE__ */ h("button", {
+			key: id,
+			type: "button",
+			disabled: !available.has(id),
+			onClick: () => onNavigate(id)
+		}, /* @__PURE__ */ h("img", {
+			src: asset("/images/reference-journey/place-" + id + ".png"),
+			alt: ""
+		}), /* @__PURE__ */ h("span", null, p.name));
+	})), /* @__PURE__ */ h("div", { className: "current-map-caption" }, /* @__PURE__ */ h("span", null, "选择地点，沿街前往"), available.has("village") && /* @__PURE__ */ h("button", {
 		type: "button",
 		onClick: () => onNavigate("village")
-	}, "前往山麓村落 ↗")));
+	}, "前往山麓村落 ↗"), available.has("school") && /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: () => onNavigate("school")
+	}, "前往培训中心 ↗"), available.has("minghua") && /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: () => onNavigate("minghua")
+	}, "前往明华轮泊位 ↗")));
+}
+//#endregion
+//#region src/restorationControls.jsx
+function PlacementBoard({ react, tokens, slots, placed, onPlace, onReset, label }) {
+	const h = react.createElement, [selected, setSelected] = react.useState(null), drag = react.useRef(null);
+	const choose = (id) => {
+		setSelected(id);
+		drag.current = id;
+	};
+	const drop = (slot) => {
+		const id = drag.current ?? selected;
+		if (id !== null) {
+			onPlace(id, slot);
+			drag.current = null;
+			setSelected(null);
+		}
+	};
+	return /* @__PURE__ */ h("section", {
+		className: "restore-placement",
+		"aria-label": label
+	}, /* @__PURE__ */ h("div", { className: "restore-slots" }, slots.map((s) => /* @__PURE__ */ h("button", {
+		type: "button",
+		key: s.id,
+		"data-drop": s.id,
+		className: "restore-drop " + (selected !== null ? "ready" : ""),
+		onDragOver: (e) => e.preventDefault(),
+		onDrop: (e) => {
+			e.preventDefault();
+			drop(s.id);
+		},
+		onClick: () => drop(s.id),
+		"aria-label": "放到" + s.label
+	}, s.image && /* @__PURE__ */ h("img", {
+		className: "restore-slot-art",
+		src: asset(s.image),
+		alt: ""
+	}), /* @__PURE__ */ h("b", null, s.label), /* @__PURE__ */ h("span", null, tokens.filter((t) => placed[t.id] === s.id).map((t) => t.label).join(" · ") || "放在这里")))), /* @__PURE__ */ h("div", { className: "restore-tokens" }, tokens.map((t) => /* @__PURE__ */ h("button", {
+		type: "button",
+		key: t.id,
+		draggable: true,
+		onDragStart: (e) => {
+			e.dataTransfer.setData("text/plain", String(t.id));
+			choose(t.id);
+		},
+		onClick: () => choose(t.id),
+		"aria-pressed": selected === t.id,
+		className: placed[t.id] !== void 0 ? "placed" : ""
+	}, t.image && /* @__PURE__ */ h("img", {
+		className: "restore-token-art",
+		src: asset(t.image),
+		alt: "",
+		draggable: "false"
+	}), t.label, placed[t.id] !== void 0 ? " ✓" : ""))), /* @__PURE__ */ h("p", { className: "restore-hint" }, "拖动字块或印章；也可先选一个，再选放置位置。"), onReset && /* @__PURE__ */ h("button", {
+		type: "button",
+		className: "restore-text-button",
+		onClick: () => {
+			drag.current = null;
+			setSelected(null);
+			onReset();
+		}
+	}, "撤回并重新摆放"));
+}
+function SignaturePad({ react, value = [], onChange }) {
+	const h = react.createElement, canvas = react.useRef(null), points = react.useRef([]), drawing = react.useRef(false);
+	const redraw = () => {
+		const el = canvas.current;
+		if (!el) return;
+		const rect = el.getBoundingClientRect(), ratio = Math.min(devicePixelRatio, 2);
+		el.width = rect.width * ratio;
+		el.height = rect.height * ratio;
+		const c = el.getContext("2d");
+		c.scale(ratio, ratio);
+		c.strokeStyle = "#273c3d";
+		c.lineWidth = 2;
+		c.lineCap = "round";
+		c.beginPath();
+		value.forEach(([x, y], i) => i ? c.lineTo(x * rect.width, y * rect.height) : c.moveTo(x * rect.width, y * rect.height));
+		c.stroke();
+	};
+	react.useEffect(() => {
+		redraw();
+		window.addEventListener("resize", redraw);
+		return () => window.removeEventListener("resize", redraw);
+	}, [value]);
+	const position = (e) => {
+		const b = canvas.current.getBoundingClientRect();
+		return [Math.max(0, Math.min(1, (e.clientX - b.left) / b.width)), Math.max(0, Math.min(1, (e.clientY - b.top) / b.height))];
+	};
+	const finish = (e) => {
+		if (!drawing.current) return;
+		drawing.current = false;
+		canvas.current.releasePointerCapture?.(e.pointerId);
+		onChange(points.current);
+	};
+	return /* @__PURE__ */ h("div", { className: "restore-signature" }, /* @__PURE__ */ h("p", null, "工作内容、合格劳动记录、报酬核对与双方责任已列入约定。"), /* @__PURE__ */ h("canvas", {
+		ref: canvas,
+		"aria-label": "手写签名区",
+		style: { touchAction: "none" },
+		onPointerDown: (e) => {
+			drawing.current = true;
+			points.current = [position(e)];
+			canvas.current.setPointerCapture(e.pointerId);
+		},
+		onPointerMove: (e) => {
+			if (!drawing.current) return;
+			const p = position(e), prev = points.current.at(-1), b = canvas.current.getBoundingClientRect(), c = canvas.current.getContext("2d");
+			c.beginPath();
+			c.moveTo(prev[0] * b.width, prev[1] * b.height);
+			c.lineTo(p[0] * b.width, p[1] * b.height);
+			c.stroke();
+			points.current.push(p);
+		},
+		onPointerUp: finish,
+		onPointerCancel: finish
+	}), /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: () => onChange([])
+	}, "清除签名，重新写"));
+}
+function RideChallenge({ react, draft, onChange, onSound }) {
+	const h = react.createElement, [phase, setPhase] = react.useState(draft.hits >= 3 ? "retry" : "ready"), [view, setView] = react.useState({
+		distance: draft.distance || 0,
+		hits: draft.hits || 0,
+		y: 0
+	});
+	const data = react.useRef({
+		distance: draft.distance || 0,
+		hits: draft.hits || 0,
+		y: 0,
+		vy: 0,
+		passed: new Set([
+			.25,
+			.51,
+			.78
+		].filter((n) => n <= (draft.distance || 0))),
+		last: 0,
+		saved: 0
+	}), change = react.useRef(onChange);
+	change.current = onChange;
+	const jump = () => {
+		if (phase === "ready") {
+			setPhase("playing");
+			return;
+		}
+		if (phase === "playing" && data.current.y <= 0) {
+			data.current.vy = 4.3;
+			onSound?.("jump");
+		}
+	};
+	react.useEffect(() => {
+		const key = (e) => {
+			if (e.code === "Space" && !["INPUT", "TEXTAREA"].includes(e.target.tagName)) {
+				e.preventDefault();
+				jump();
+			}
+		};
+		window.addEventListener("keydown", key);
+		return () => window.removeEventListener("keydown", key);
+	}, [phase]);
+	react.useEffect(() => {
+		if (phase !== "playing") return;
+		let raf = 0, active = true;
+		const d = data.current;
+		const tick = (time) => {
+			if (!active) return;
+			const dt = Math.min(.04, d.last ? (time - d.last) / 1e3 : 0);
+			d.last = time;
+			d.distance = Math.min(1, d.distance + dt * .105);
+			d.vy -= dt * 10;
+			d.y = Math.max(0, d.y + d.vy * dt);
+			if (d.y === 0) d.vy = 0;
+			for (const obstacle of [
+				.25,
+				.51,
+				.78
+			]) if (d.distance >= obstacle && !d.passed.has(obstacle)) {
+				d.passed.add(obstacle);
+				if (d.y < .48) d.hits++;
+			}
+			setView({
+				distance: d.distance,
+				hits: d.hits,
+				y: d.y
+			});
+			if (time - d.saved > 400) {
+				d.saved = time;
+				change.current({
+					distance: d.distance,
+					hits: d.hits
+				});
+			}
+			if (d.hits >= 3) {
+				change.current({
+					distance: d.distance,
+					hits: d.hits
+				});
+				setPhase("retry");
+				return;
+			}
+			if (d.distance >= 1) {
+				change.current({
+					distance: 1,
+					hits: d.hits
+				});
+				setPhase("done");
+				onSound?.("success");
+				return;
+			}
+			raf = requestAnimationFrame(tick);
+		};
+		d.last = 0;
+		raf = requestAnimationFrame(tick);
+		return () => {
+			active = false;
+			cancelAnimationFrame(raf);
+		};
+	}, [phase]);
+	return /* @__PURE__ */ h("div", { className: "restore-runner" }, /* @__PURE__ */ h("svg", {
+		viewBox: "0 0 700 185",
+		role: "img",
+		"aria-label": "沿路骑行避障"
+	}, /* @__PURE__ */ h("defs", null, /* @__PURE__ */ h("pattern", {
+		id: "activity-road",
+		width: "250",
+		height: "62.5",
+		patternUnits: "userSpaceOnUse",
+		y: "111"
+	}, /* @__PURE__ */ h("image", {
+		href: asset("/images/reference-activities/road.png"),
+		width: "250",
+		height: "62.5"
+	}))), /* @__PURE__ */ h("rect", {
+		width: "700",
+		height: "185",
+		fill: "#c7d8ca"
+	}), /* @__PURE__ */ h("rect", {
+		y: "111",
+		width: "700",
+		height: "74",
+		fill: "url(#activity-road)"
+	}), [
+		.25,
+		.51,
+		.78
+	].map((v, i) => /* @__PURE__ */ h("g", {
+		key: v,
+		transform: `translate(${110 + (v - view.distance) * 1900},0)`
+	}, /* @__PURE__ */ h("image", {
+		href: asset("/images/reference-activities/" + [
+			"beam",
+			"cover",
+			"roof"
+		][i] + ".png"),
+		x: "-5",
+		y: "114",
+		width: "50",
+		height: "32"
+	}), /* @__PURE__ */ h("text", {
+		x: "20",
+		y: "107",
+		textAnchor: "middle",
+		fontSize: "13",
+		fill: "#34463e"
+	}, [
+		"木料",
+		"卷材",
+		"瓦片"
+	][i]))), /* @__PURE__ */ h("image", {
+		href: asset("/images/reference-activities/rider.png"),
+		x: "77",
+		y: 75 - view.y * 55,
+		width: "70",
+		height: "71"
+	})), /* @__PURE__ */ h("div", {
+		className: "restore-ride-status",
+		role: "status"
+	}, /* @__PURE__ */ h("p", null, "路程 ", Math.round(view.distance * 100), "% · 碰撞 ", view.hits, " / 3"), /* @__PURE__ */ h("progress", {
+		"aria-label": "骑行路程",
+		value: view.distance,
+		max: "1"
+	})), phase === "retry" ? /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: () => {
+			data.current = {
+				distance: 0,
+				hits: 0,
+				y: 0,
+				vy: 0,
+				passed: /* @__PURE__ */ new Set(),
+				last: 0,
+				saved: 0
+			};
+			setView({
+				distance: 0,
+				hits: 0,
+				y: 0
+			});
+			onChange({
+				distance: 0,
+				hits: 0
+			});
+			setPhase("ready");
+		}
+	}, "重新骑行") : /* @__PURE__ */ h("button", {
+		type: "button",
+		disabled: phase === "done",
+		onClick: jump
+	}, phase === "ready" ? "开始骑行" : phase === "done" ? "已经送达" : "跳跃 · 空格"));
+}
+function SloganBoard({ react, task, draft, onChange }) {
+	const h = react.createElement, chars = [..."时间就是金钱效率就是生命"], tiles = draft.sloganTiles || [], placed = Object.fromEntries(tiles.map((token, slot) => [token, String(slot)]).filter(([token]) => token !== null));
+	const update = (token, slot) => {
+		const n = Number(slot), next = Array.from({ length: 12 }, (_, i) => tiles[i] ?? null);
+		const old = next.indexOf(Number(token));
+		if (old >= 0) next[old] = null;
+		next[n] = Number(token);
+		const complete = next.every((v, i) => v !== null && chars[v] === chars[i]);
+		onChange({
+			...draft,
+			sloganTiles: next,
+			order: complete ? [...task.answer] : []
+		});
+	};
+	return /* @__PURE__ */ h(PlacementBoard, {
+		react,
+		label: "标语字牌拼装",
+		tokens: chars.map((label, id) => ({
+			id,
+			label
+		})),
+		slots: chars.map((_, i) => ({
+			id: String(i),
+			label: String(i + 1)
+		})),
+		placed,
+		onPlace: update,
+		onReset: () => onChange({
+			...draft,
+			sloganTiles: [],
+			order: []
+		})
+	});
+}
+function RouteBoard({ react, task, draft, onChange, engine, points }) {
+	const h = react.createElement, selected = draft.route || [], data = engine?.getMapData?.(), xy = (p) => [7 + (p[0] + 40) / 155 * 86, 8 + (p[2] + 48) / 100 * 82];
+	const pick = (id) => {
+		const next = selected.includes(id) ? selected.filter((x) => x !== id) : selected.length < 3 ? [...selected, id] : selected;
+		onChange({
+			...draft,
+			route: next
+		});
+		engine?.showRestorationRoute?.(next);
+	};
+	react.useEffect(() => () => engine?.showRestorationRoute?.([]), []);
+	return /* @__PURE__ */ h("section", {
+		className: "restore-route",
+		"aria-label": "真实街区参观路线"
+	}, /* @__PURE__ */ h("svg", {
+		viewBox: "0 0 100 100",
+		role: "img",
+		"aria-label": "当前三维街区的平面布局"
+	}, /* @__PURE__ */ h("rect", {
+		width: "100",
+		height: "100",
+		fill: "#81a9b4"
+	}), data?.footprints?.filter((f) => f.kind !== "boat").map((b, i) => {
+		const a = xy(b.min), c = xy(b.max);
+		return /* @__PURE__ */ h("rect", {
+			key: i,
+			x: a[0],
+			y: a[1],
+			width: Math.max(1, c[0] - a[0]),
+			height: Math.max(1, c[1] - a[1]),
+			fill: "#d8cdae",
+			stroke: "#596f68",
+			strokeWidth: ".3"
+		});
+	}), /* @__PURE__ */ h("polyline", {
+		points: selected.map((id) => xy(points[id]).join(",")).join(" "),
+		fill: "none",
+		stroke: "#9d4e30",
+		strokeWidth: "1.1"
+	}), task.places.map(([id, name]) => {
+		const p = xy(points[id]), index = selected.indexOf(id);
+		return /* @__PURE__ */ h("g", { key: id }, /* @__PURE__ */ h("circle", {
+			cx: p[0],
+			cy: p[1],
+			r: "3",
+			fill: index >= 0 ? "#9c4a30" : "#ead6a2"
+		}), /* @__PURE__ */ h("text", {
+			x: p[0],
+			y: p[1] + 1,
+			textAnchor: "middle",
+			fontSize: "2.6",
+			fill: "#19383e"
+		}, index >= 0 ? index + 1 : "·"), /* @__PURE__ */ h("text", {
+			x: p[0],
+			y: p[1] - 4,
+			textAnchor: "middle",
+			fontSize: "2.6",
+			fill: "#19383e"
+		}, name));
+	})), /* @__PURE__ */ h("div", { className: "restore-route-points" }, task.places.map(([id, name]) => /* @__PURE__ */ h("button", {
+		type: "button",
+		key: id,
+		"aria-pressed": selected.includes(id),
+		disabled: selected.length === 3 && !selected.includes(id),
+		onClick: () => pick(id)
+	}, selected.includes(id) ? selected.indexOf(id) + 1 : "＋", " ", name))), /* @__PURE__ */ h("p", null, selected.length ? selected.map((id) => task.places.find((p) => p[0] === id)[1]).join(" → ") : "选三处地点，按先后顺序组成参观路线。"));
+}
+//#endregion
+//#region src/RestorationPanel.jsx
+var activityArt = (id) => "/images/reference-activities/" + id + ".png";
+var shelterParts = [
+	{
+		id: "roof",
+		label: "瓦顶"
+	},
+	{
+		id: "beam",
+		label: "木梁"
+	},
+	{
+		id: "cover",
+		label: "油毡"
+	}
+].map((p) => ({
+	...p,
+	image: activityArt(p.id)
+}));
+var paperParts = [
+	{
+		id: "building",
+		label: "建设消息"
+	},
+	{
+		id: "letter",
+		label: "读者来信"
+	},
+	{
+		id: "reply",
+		label: "处理回应"
+	}
+].map((p) => ({
+	...p,
+	image: activityArt(p.id)
+}));
+function ActivityGate({ react, state, ids, onOpen }) {
+	const h = react.createElement;
+	if (!ids.length || ids.every((id) => state.restoration.records[id])) return null;
+	return /* @__PURE__ */ h("section", {
+		className: "restore-gate",
+		"aria-label": "现场操作"
+	}, /* @__PURE__ */ h("b", null, state.restoration.legacy ? "补充体验 · 旧进度已保留" : "先完成现场操作，再继续任务"), ids.map((id) => {
+		const a = activityById(id), r = state.restoration.records[id];
+		return /* @__PURE__ */ h("button", {
+			type: "button",
+			key: id,
+			disabled: !activityAvailable(state, id),
+			onClick: () => onOpen(id)
+		}, r ? "✓ " : "", a.title, r?.answer.assisted ? " · 示例演示" : "", !r && !activityAvailable(state, id) ? " · 先完成前项" : "");
+	}));
+}
+function RestorationPanel({ react, state, dispatch, engine, audio }) {
+	const h = react.createElement, Fragment = react.Fragment, item = activityById(state.activity), record = state.restoration.records[state.activity];
+	const [practice, setPractice] = react.useState(false), [scratch, setScratch] = react.useState({}), [selected, setSelected] = react.useState(null), [countdown, setCountdown] = react.useState(null), [anchors, setAnchors] = react.useState([]);
+	const draft = practice ? scratch : state.restoration.drafts[item.id] || {}, update = (values) => {
+		audio?.play("pick");
+		const next = {
+			...draft,
+			...values
+		};
+		if (practice) setScratch(next);
+		else dispatch({
+			type: "RESTORE_DRAFT",
+			id: item.id,
+			answer: next
+		});
+	};
+	const latest = react.useRef({
+		draft,
+		update
+	});
+	latest.current = {
+		draft,
+		update
+	};
+	react.useEffect(() => {
+		const old = document.activeElement;
+		document.querySelector(".restore-dialog")?.focus();
+		const key = (e) => {
+			if (e.key === "Escape") {
+				e.preventDefault();
+				dispatch({ type: "RESTORE_CLOSE" });
+			}
+		};
+		window.addEventListener("keydown", key);
+		return () => {
+			window.removeEventListener("keydown", key);
+			old?.focus?.();
+		};
+	}, []);
+	react.useEffect(() => {
+		engine?.beginRestorationActivity?.(item.kind);
+		const timer = item.kind === "allocation" ? setInterval(() => setAnchors(engine?.projectRestorationZones?.() || []), 200) : null;
+		return () => {
+			if (timer) clearInterval(timer);
+			engine?.endRestorationActivity?.();
+		};
+	}, [item.id]);
+	react.useEffect(() => {
+		if (countdown === null) return;
+		const timer = setTimeout(() => {
+			if (countdown > 1) setCountdown(countdown - 1);
+			else {
+				setCountdown(null);
+				engine?.playRestoration?.("blast");
+				latest.current.update({ triggered: true });
+			}
+		}, 1e3);
+		return () => clearTimeout(timer);
+	}, [countdown]);
+	const submit = () => {
+		if (!validActivityAnswer(item.id, draft)) return;
+		audio?.play("success");
+		if (practice) {
+			setPractice(false);
+			setScratch({});
+			return;
+		}
+		dispatch({
+			type: "RESTORE_DONE",
+			id: item.id,
+			answer: draft
+		});
+	};
+	const assist = () => {
+		const answer = exampleActivityAnswer(item.id);
+		audio?.play("stamp");
+		if (practice) {
+			setPractice(false);
+			return;
+		}
+		dispatch({
+			type: "RESTORE_DONE",
+			id: item.id,
+			answer
+		});
+	};
+	const finished = !!record && !practice, source = item.sourceUrl ? {
+		title: item.sourceTitle,
+		url: item.sourceUrl
+	} : SOURCES[item.source];
+	let body = null;
+	if (item.kind === "stamp") body = /* @__PURE__ */ h("div", { className: "restore-document" }, /* @__PURE__ */ h("h3", null, "建港档案摘记（情境模拟）"), /* @__PURE__ */ h("p", null, "1979年1月31日，中央批准建立蛇口工业区。"), /* @__PURE__ */ h("p", null, "请把这条建港记录收入档案。"), /* @__PURE__ */ h(PlacementBoard, {
+		react,
+		label: "批文盖章",
+		tokens: [{
+			id: "stamp",
+			label: "收录印章"
+		}],
+		slots: [{
+			id: "approved",
+			label: "收录到建设档案"
+		}],
+		placed: draft.stamped ? { stamp: "approved" } : {},
+		onPlace: () => update({ stamped: true }),
+		onReset: () => update({ stamped: false })
+	}), /* @__PURE__ */ h("small", null, "本页文字与收录印章均由游戏编写。"));
+	if (item.kind === "blast") body = /* @__PURE__ */ h("div", { className: "restore-blast" }, /* @__PURE__ */ h("div", { className: "restore-checks" }, [
+		["people", "人员已撤离观察区"],
+		["signal", "警戒与通知已确认"],
+		["record", "施工记录已准备"]
+	].map(([id, label]) => /* @__PURE__ */ h("label", { key: id }, /* @__PURE__ */ h("input", {
+		type: "checkbox",
+		checked: draft.checks?.includes(id) || false,
+		onChange: (e) => update({ checks: e.target.checked ? [...draft.checks || [], id] : (draft.checks || []).filter((v) => v !== id) })
+	}), label))), /* @__PURE__ */ h("button", {
+		type: "button",
+		className: "restore-detonator",
+		disabled: draft.checks?.length !== 3 || countdown !== null || draft.triggered,
+		onClick: () => {
+			audio?.play("stamp");
+			setCountdown(3);
+		}
+	}, draft.triggered ? "演示已完成" : countdown !== null ? `倒计时 ${countdown}` : "启动现场演示"), /* @__PURE__ */ h("p", { role: "status" }, draft.triggered ? "山前的施工展示已发生变化。收录后可回看报纸专页，再进入史料影像。" : "三项确认完成后，才能启动演示。"));
+	if (item.kind === "allocation") {
+		const allocation = draft.allocation || {
+			port: 0,
+			industry: 0,
+			housing: 0,
+			commerce: 0
+		}, tokens = Array.from({ length: 4 }, (_, id) => ({
+			id,
+			label: `印章${id + 1}`
+		}));
+		let n = 0;
+		const placed = {};
+		for (const z of ZONES) for (let i = 0; i < (allocation[z.id] || 0); i++) placed[n++] = z.id;
+		const move = (id, zone) => {
+			const assigned = {
+				...placed,
+				[id]: zone
+			};
+			update({ allocation: Object.fromEntries(ZONES.map((z) => [z.id, Object.values(assigned).filter((v) => v === z.id).length])) });
+		};
+		body = /* @__PURE__ */ h(Fragment, null, /* @__PURE__ */ h("div", {
+			className: "restore-world-zones",
+			"aria-hidden": "true"
+		}, anchors.filter((a) => a.visible).map((a) => /* @__PURE__ */ h("span", {
+			key: a.id,
+			style: {
+				left: a.x + "%",
+				top: a.y + "%"
+			}
+		}, a.name, " · ", allocation[a.id] || 0))), /* @__PURE__ */ h(PlacementBoard, {
+			react,
+			label: "四区建设资源分配",
+			tokens,
+			slots: ZONES.map((z) => ({
+				id: z.id,
+				label: z.name,
+				image: activityArt(z.id)
+			})),
+			placed,
+			onPlace: move,
+			onReset: () => update({ allocation: {
+				port: 0,
+				industry: 0,
+				housing: 0,
+				commerce: 0
+			} })
+		}), /* @__PURE__ */ h("p", null, "本轮已分配 ", Object.values(allocation).reduce((a, b) => a + b, 0), " / 4 枚。累计投入会改变街区的建设展示。"));
+	}
+	if (item.kind === "telegram") {
+		const chars = [..."继续推进补充核实"], letters = draft.letters || [], placed = Object.fromEntries(letters.map((id, i) => [id, String(i)]));
+		body = /* @__PURE__ */ h("div", { className: "restore-telegram" }, /* @__PURE__ */ h("h3", null, "协作来电 · 情境电文"), /* @__PURE__ */ h("p", null, "建设记录已收到。下一步：＿＿＿＿。"), /* @__PURE__ */ h(PlacementBoard, {
+			react,
+			label: "电报字块整理",
+			tokens: chars.map((label, id) => ({
+				id,
+				label
+			})),
+			slots: [
+				0,
+				1,
+				2,
+				3
+			].map((id) => ({
+				id: String(id),
+				label: String(id + 1)
+			})),
+			placed,
+			onPlace: (id, slot) => {
+				const next = Array.from({ length: 4 }, (_, i) => letters[i] ?? null), old = next.indexOf(Number(id));
+				if (old >= 0) next[old] = null;
+				next[Number(slot)] = Number(id);
+				update({
+					letters: next,
+					word: next.map((v) => v === null ? "" : chars[v]).join("")
+				});
+			},
+			onReset: () => update({
+				letters: [],
+				word: ""
+			})
+		}), /* @__PURE__ */ h("p", { role: "status" }, draft.word || "把四个字放入电文", draft.word && !["继续推进", "补充核实"].includes(draft.word) ? " · 还可以重新调整" : ""));
+	}
+	if (item.kind === "signature") body = /* @__PURE__ */ h(Fragment, null, /* @__PURE__ */ h("h3", null, "劳动约定 · 叙事道具"), /* @__PURE__ */ h(SignaturePad, {
+		react,
+		value: draft.signature || [],
+		onChange: (signature) => update({ signature })
+	}), /* @__PURE__ */ h("p", { role: "status" }, validActivityAnswer(item.id, draft) ? "签名已留下，收录后加盖完成印记。" : "用鼠标或手指留下连贯笔迹，再确认约定。"));
+	if (item.kind === "runner") body = /* @__PURE__ */ h(RideChallenge, {
+		react,
+		draft,
+		onChange: update,
+		onSound: (kind) => audio?.play(kind)
+	});
+	if (item.kind === "shelter") body = /* @__PURE__ */ h(PlacementBoard, {
+		react,
+		label: "工棚雨棚修缮",
+		tokens: shelterParts,
+		slots: shelterParts,
+		placed: Object.fromEntries((draft.parts || []).map((id) => [id, id])),
+		onPlace: (id, slot) => {
+			if (id === slot) update({ parts: [...new Set([...draft.parts || [], id])] });
+		},
+		onReset: () => update({ parts: [] })
+	});
+	if (item.kind === "puzzle") {
+		const tiles = puzzleSolvable(draft.tiles) ? draft.tiles : [...PUZZLE_START], empty = tiles.indexOf(8);
+		body = /* @__PURE__ */ h("div", { className: "restore-puzzle" }, /* @__PURE__ */ h("h3", null, "蛇口通讯 · 游戏头版"), /* @__PURE__ */ h("div", { className: "restore-puzzle-grid" }, tiles.map((v, i) => /* @__PURE__ */ h("button", {
+			type: "button",
+			key: i,
+			"data-tile": i,
+			"aria-label": v === 8 ? "空格" : "移动第" + (v + 1) + "块",
+			disabled: v === 8,
+			className: v === 8 ? "empty" : "",
+			onClick: () => {
+				if (Math.abs(Math.floor(i / 3) - Math.floor(empty / 3)) + Math.abs(i % 3 - empty % 3) !== 1) return;
+				const next = [...tiles];
+				[next[i], next[empty]] = [next[empty], next[i]];
+				update({
+					tiles: next,
+					moves: (draft.moves || 0) + 1
+				});
+			}
+		}, v !== 8 && /* @__PURE__ */ h("img", {
+			src: asset(activityArt("newspaper-tile-" + v)),
+			alt: "",
+			draggable: "false"
+		})))), /* @__PURE__ */ h("p", null, "移动 ", draft.moves || 0, " 次 · 点击空格旁的图片块，还原报纸版面。"), /* @__PURE__ */ h("details", { className: "restore-puzzle-reference" }, /* @__PURE__ */ h("summary", null, "查看完整报纸"), /* @__PURE__ */ h("img", {
+			src: asset(activityArt("newspaper-page")),
+			alt: "蛇口通讯游戏专页的完整拼图参考"
+		})), /* @__PURE__ */ h("button", {
+			type: "button",
+			onClick: () => update({
+				tiles: [...PUZZLE_START],
+				moves: 0
+			})
+		}, "重置拼图"));
+	}
+	if (item.kind === "decision") body = /* @__PURE__ */ h("div", {
+		className: "restore-decisions",
+		role: "radiogroup",
+		"aria-label": "档案处理方式"
+	}, item.options.map((o) => /* @__PURE__ */ h("button", {
+		type: "button",
+		key: o.id,
+		role: "radio",
+		"aria-checked": draft.choice === o.id,
+		onClick: () => update({ choice: o.id })
+	}, /* @__PURE__ */ h("b", null, o.label), draft.choice === o.id && /* @__PURE__ */ h("span", null, o.result))));
+	if (item.kind === "newspaper") {
+		const sections = draft.sections || [];
+		body = /* @__PURE__ */ h(Fragment, null, /* @__PURE__ */ h(PlacementBoard, {
+			react,
+			label: "头版版位编排",
+			tokens: paperParts,
+			slots: [
+				{
+					id: "0",
+					label: "头条"
+				},
+				{
+					id: "1",
+					label: "第二栏"
+				},
+				{
+					id: "2",
+					label: "第三栏"
+				}
+			],
+			placed: Object.fromEntries(sections.map((id, i) => [id, String(i)])),
+			onPlace: (id, slot) => {
+				const next = Array.from({ length: 3 }, (_, i) => sections[i] ?? null), old = next.indexOf(id);
+				if (old >= 0) next[old] = null;
+				next[Number(slot)] = id;
+				update({ sections: next });
+			},
+			onReset: () => update({ sections: [] })
+		}), /* @__PURE__ */ h("div", { className: "restored-newspaper" }, /* @__PURE__ */ h("h3", null, "蛇口通讯 · 游戏专页"), sections.filter(Boolean).map((id) => /* @__PURE__ */ h("section", { key: id }, /* @__PURE__ */ h("img", {
+			className: "restore-column-art",
+			src: asset(activityArt(id)),
+			alt: ""
+		}), /* @__PURE__ */ h("div", null, /* @__PURE__ */ h("h4", null, paperParts.find((p) => p.id === id)?.label), /* @__PURE__ */ h("p", null, {
+			building: "山、海与街区之间，建设留下了新的连接。",
+			letter: "工友关心生产，也关心住处和每天的生活。",
+			reply: "受理、核对与回访的日期，和问题一起被保留下来。"
+		}[id])))), !sections.some(Boolean) && /* @__PURE__ */ h("p", { className: "restore-newspaper-empty" }, "选择栏目，再放进上方版位。报纸会随你的编排逐栏印出。")));
+	}
+	const statement = item.options?.find((o) => o.id === record?.answer.choice)?.result;
+	return /* @__PURE__ */ h("div", {
+		className: "restore-backdrop reference-activity kind-" + item.kind,
+		role: "dialog",
+		"aria-modal": "true",
+		"aria-label": item.title
+	}, /* @__PURE__ */ h("article", {
+		className: "restore-dialog",
+		tabIndex: "-1"
+	}, /* @__PURE__ */ h("header", null, /* @__PURE__ */ h("span", null, "第 ", [
+		"arrival",
+		"quarry",
+		"wages",
+		"daily",
+		"voices",
+		"newsroom"
+	].indexOf(item.chapter) + 1, " 章 · 现场与档案"), /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: () => dispatch({ type: "RESTORE_CLOSE" })
+	}, "返回任务 ×")), /* @__PURE__ */ h("h2", null, [
+		"blast",
+		"signature",
+		"telegram",
+		"stamp",
+		"allocation",
+		"runner",
+		"shelter",
+		"puzzle",
+		"newspaper"
+	].includes(item.kind) && /* @__PURE__ */ h("img", {
+		className: "restore-heading-art",
+		src: asset(activityArt(item.kind)),
+		alt: ""
+	}), item.title), /* @__PURE__ */ h("p", null, item.text), finished ? /* @__PURE__ */ h("div", { className: item.kind === "blast" ? "restored-newspaper" : "restore-complete" }, /* @__PURE__ */ h("h3", null, item.kind === "blast" ? "建港纪事 · 模拟报页" : "已收进旅途手记"), /* @__PURE__ */ h("p", null, record.answer.assisted ? "本项使用示例演示完成，已如实标记。" : "你亲手完成了这项操作。", statement || "现场、推演指标和阶段复盘会保留这次记录。"), item.kind === "blast" && /* @__PURE__ */ h("p", null, "1979年7月，蛇口基础工程进入建设阶段。刚才的操作是游戏情境演示；回到任务后，仍可观看旧版保留的历史节目片段。"), /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: () => {
+			setScratch({});
+			setPractice(true);
+		}
+	}, "再体验一次 · 不重复计分")) : body, source && /* @__PURE__ */ h("p", { className: "restore-source" }, "历史背景：", /* @__PURE__ */ h("a", {
+		href: source.url,
+		target: "_blank",
+		rel: "noreferrer"
+	}, source.title, " ↗")), /* @__PURE__ */ h("footer", null, finished ? /* @__PURE__ */ h("button", {
+		type: "button",
+		className: "restore-primary",
+		onClick: () => dispatch({ type: "RESTORE_CLOSE" })
+	}, "收好记录，返回任务") : /* @__PURE__ */ h(Fragment, null, /* @__PURE__ */ h("button", {
+		type: "button",
+		className: "restore-primary",
+		disabled: !validActivityAnswer(item.id, draft) || countdown !== null,
+		onClick: submit
+	}, practice ? "完成这次练习" : "确认并收录"), /* @__PURE__ */ h("button", {
+		type: "button",
+		className: "restore-text-button",
+		onClick: assist
+	}, "观看示例并继续")))));
+}
+function RestorationConsole({ react, state, dispatch, audio, onJournal, onVisibility, request = 0 }) {
+	const h = react.createElement, Fragment = react.Fragment, [open, setOpen] = react.useState(false), [confirm, setConfirm] = react.useState(false), sim = deriveSimulation(state), first = react.useRef(true), previous = react.useRef(sim.completed), [news, setNews] = react.useState("");
+	react.useEffect(() => {
+		audio?.setSettings(state.settings);
+	}, [state.settings]);
+	react.useEffect(() => {
+		onVisibility?.(open);
+		return () => onVisibility?.(false);
+	}, [open]);
+	react.useEffect(() => {
+		if (!open) return;
+		const old = document.activeElement, dialog = document.querySelector("[aria-label=\"旅程与设置\"][role=\"dialog\"]");
+		dialog?.querySelector("button")?.focus();
+		const key = (e) => {
+			if (e.key === "Escape") {
+				e.preventDefault();
+				setOpen(false);
+				setConfirm(false);
+			}
+			if (e.key === "Tab") {
+				const items = [...dialog.querySelectorAll("button:not(:disabled),input,summary,a[href]")].filter((n) => n.getClientRects().length), first = items[0], last = items.at(-1);
+				if (e.shiftKey && document.activeElement === first) {
+					e.preventDefault();
+					last?.focus();
+				} else if (!e.shiftKey && document.activeElement === last) {
+					e.preventDefault();
+					first?.focus();
+				}
+			}
+		};
+		dialog?.addEventListener("keydown", key);
+		return () => {
+			dialog?.removeEventListener("keydown", key);
+			old?.focus?.();
+		};
+	}, [open]);
+	react.useEffect(() => {
+		if (request) setOpen(true);
+	}, [request]);
+	react.useEffect(() => {
+		if (state.activity) return;
+		if (first.current) {
+			first.current = false;
+			previous.current = sim.completed;
+			return;
+		}
+		if (sim.completed > previous.current) {
+			setNews(`新增 ${sim.completed - previous.current} 项操作记录 · 建设推演与手记已更新`);
+			audio?.play("paper");
+		}
+		previous.current = sim.completed;
+	}, [sim.completed, state.activity]);
+	react.useEffect(() => {
+		if (!news) return;
+		const t = setTimeout(() => setNews(""), 4800);
+		return () => clearTimeout(t);
+	}, [news]);
+	const answerCount = Object.values(state.runs).reduce((n, r) => n + Object.keys(r.answers || {}).length, 0), answerPrevious = react.useRef(answerCount), metricPrevious = react.useRef(sim.values);
+	react.useEffect(() => {
+		if (answerCount > answerPrevious.current) {
+			const changes = METRICS.map((m, i) => {
+				const d = sim.values[i] - metricPrevious.current[i];
+				return d ? `${m} ${d > 0 ? "+" : ""}${d}` : null;
+			}).filter(Boolean);
+			setNews(changes.length ? `选择已收录 · ${changes.join(" · ")}（游戏推演）` : "选择已收录 · 回应和相关材料已加入本章记录");
+			audio?.play("paper");
+		}
+		answerPrevious.current = answerCount;
+		metricPrevious.current = sim.values;
+	}, [answerCount, sim.completed]);
+	const reset = () => {
+		try {
+			localStorage.setItem("shekou-campaign-v1-previous", JSON.stringify(state));
+		} catch {}
+		setOpen(false);
+		setConfirm(false);
+		dispatch({
+			type: "RESTART",
+			confirmed: true
+		});
+	};
+	const unlocked = ACTIVITIES.filter((a) => activityAvailable(state, a.id) || state.restoration.records[a.id] || !a.condition);
+	return /* @__PURE__ */ h(Fragment, null, ![
+		"cover",
+		"intro",
+		"ending"
+	].includes(state.phase) && /* @__PURE__ */ h("div", {
+		className: "restore-stats",
+		"aria-label": "建设推演指标"
+	}, /* @__PURE__ */ h("span", null, "游戏推演"), METRICS.map((m, i) => /* @__PURE__ */ h("b", { key: m }, m, /* @__PURE__ */ h("strong", null, sim.values[i])))), !state.activity && /* @__PURE__ */ h("button", {
+		type: "button",
+		className: "restore-menu",
+		onClick: () => {
+			audio?.play("paper");
+			setOpen(true);
+		}
+	}, "旅程与设置"), news && !state.activity && [
+		"explore",
+		"map",
+		"ending"
+	].includes(state.phase) && /* @__PURE__ */ h("aside", {
+		className: "restore-news",
+		role: "status"
+	}, /* @__PURE__ */ h("b", null, "旅途手记 · 旅程消息"), /* @__PURE__ */ h("p", null, news), /* @__PURE__ */ h("button", {
+		type: "button",
+		"aria-label": "收起消息",
+		onClick: () => setNews("")
+	}, "×")), open && /* @__PURE__ */ h("div", {
+		className: "restore-backdrop",
+		role: "dialog",
+		"aria-modal": "true",
+		"aria-label": "旅程与设置"
+	}, /* @__PURE__ */ h("article", { className: "restore-dialog" }, /* @__PURE__ */ h("header", null, /* @__PURE__ */ h("h2", null, "旅程与设置"), /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: () => {
+			setOpen(false);
+			setConfirm(false);
+		}
+	}, "关闭 ×")), /* @__PURE__ */ h("p", null, "你是受邀记录建设过程的青年记录员。下面的数值和建设展示是游戏推演，不是对真实历史的评分。"), /* @__PURE__ */ h("nav", { className: "restore-navigation" }, /* @__PURE__ */ h("button", {
+		type: "button",
+		"aria-label": "返回首页",
+		onClick: () => {
+			setOpen(false);
+			dispatch({ type: "HOME" });
+		}
+	}, "返回首页"), /* @__PURE__ */ h("button", {
+		type: "button",
+		"aria-label": "章节地图",
+		disabled: !state.introSeen,
+		onClick: () => {
+			setOpen(false);
+			dispatch({ type: "MAP" });
+		}
+	}, "章节地图"), /* @__PURE__ */ h("button", {
+		type: "button",
+		"aria-label": "旅途手记",
+		onClick: () => {
+			setOpen(false);
+			onJournal();
+		}
+	}, "旅途手记"), state.completed.length === 6 && /* @__PURE__ */ h("button", {
+		type: "button",
+		"aria-label": "查看旅程结局",
+		onClick: () => {
+			setOpen(false);
+			dispatch({ type: "SHOW_ENDING" });
+		}
+	}, "查看旅程结局"), /* @__PURE__ */ h("button", {
+		type: "button",
+		"aria-label": "重新开始",
+		onClick: () => setConfirm(true)
+	}, "重新开始")), confirm && /* @__PURE__ */ h("section", {
+		className: "restore-reset",
+		role: "alert"
+	}, /* @__PURE__ */ h("p", null, "开始一段新旅程？当前记录会保留为“上一段旅程”，新旅程从序章开始。"), /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: reset
+	}, "保留旧记录，开始新旅程"), /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: () => setConfirm(false)
+	}, "继续当前旅程")), /* @__PURE__ */ h("fieldset", null, /* @__PURE__ */ h("legend", null, "声音"), /* @__PURE__ */ h("label", null, /* @__PURE__ */ h("input", {
+		type: "checkbox",
+		checked: state.settings.muted,
+		onChange: (e) => dispatch({
+			type: "SETTINGS",
+			muted: e.target.checked
+		})
+	}), "静音"), /* @__PURE__ */ h("label", null, "音量 ", /* @__PURE__ */ h("input", {
+		"aria-label": "操作音量",
+		type: "range",
+		min: "0",
+		max: "1",
+		step: ".05",
+		value: state.settings.volume,
+		onChange: (e) => dispatch({
+			type: "SETTINGS",
+			volume: Number(e.target.value)
+		})
+	})), /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: () => audio?.play("stamp")
+	}, "试听操作声")), /* @__PURE__ */ h("details", null, /* @__PURE__ */ h("summary", null, "恢复上一段旅程"), /* @__PURE__ */ h("p", null, "会用本机保留的上一段记录替换当前进度。"), /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: () => {
+			try {
+				const old = JSON.parse(localStorage.getItem("shekou-campaign-v1-previous"));
+				if (old) {
+					dispatch({
+						type: "RESTORE_SAVE",
+						confirmed: true,
+						value: old
+					});
+					setOpen(false);
+				}
+			} catch {}
+		}
+	}, "恢复上一段记录")), /* @__PURE__ */ h("h3", null, "现场操作与补充体验 · ", sim.completed, " 项已收录"), state.restoration.legacy && /* @__PURE__ */ h("p", null, "旧章节进度已保留。没有亲手体验过的新增操作会单独列出，不会冒充已完成。"), /* @__PURE__ */ h("div", { className: "restore-activity-list" }, unlocked.map((a) => {
+		const available = activityAvailable(state, a.id), r = state.restoration.records[a.id];
+		return /* @__PURE__ */ h("button", {
+			type: "button",
+			key: a.id,
+			disabled: !available,
+			onClick: () => {
+				setOpen(false);
+				dispatch({
+					type: "RESTORE_OPEN",
+					id: a.id
+				});
+			}
+		}, /* @__PURE__ */ h("span", null, "第 ", [
+			"arrival",
+			"quarry",
+			"wages",
+			"daily",
+			"voices",
+			"newsroom"
+		].indexOf(a.chapter) + 1, " 章"), /* @__PURE__ */ h("b", null, a.title), /* @__PURE__ */ h("small", null, r ? r.answer.assisted ? "已观看示例" : "已亲手完成" : available ? "开始体验" : "完成前项后解锁"));
+	})))));
+}
+function EndingPage({ react, state, dispatch, onJournal, onActivities }) {
+	const h = react.createElement, end = journeyEnding(state);
+	return /* @__PURE__ */ h("section", {
+		className: "restore-ending",
+		"aria-label": "旅程结局"
+	}, /* @__PURE__ */ h("article", null, /* @__PURE__ */ h("span", null, "蛇口造城记 · 六章终章"), /* @__PURE__ */ h("h1", null, end.title), /* @__PURE__ */ h("p", null, end.text), /* @__PURE__ */ h("p", null, "六段经历已完成。你的选择与操作形成这一份旅程评语；它不替代真实历史的结果。"), /* @__PURE__ */ h("div", { className: "restore-ending-metrics" }, METRICS.map((m, i) => /* @__PURE__ */ h("div", { key: m }, /* @__PURE__ */ h("b", null, m), /* @__PURE__ */ h("strong", null, end.values[i])))), /* @__PURE__ */ h("p", null, "收录 ", end.completed, " 项现场或档案操作 · 其中 ", end.manual, " 项亲手完成"), /* @__PURE__ */ h("ol", null, [
+		"arrival",
+		"quarry",
+		"wages",
+		"daily",
+		"voices",
+		"newsroom"
+	].map((chapter, i) => {
+		const r = chapterRetrospective(state, chapter);
+		return /* @__PURE__ */ h("li", { key: chapter }, "第 ", i + 1, " 章：", r.operations.length, " 项操作记录；", r.lines.at(-1));
+	})), /* @__PURE__ */ h("nav", null, /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: onJournal
+	}, "翻开完整手记"), /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: () => dispatch({ type: "MAP" })
+	}, "回到街区地图"), /* @__PURE__ */ h("button", {
+		type: "button",
+		onClick: onActivities
+	}, "补充体验与重新开始"))));
+}
+//#endregion
+//#region src/gameAudio.js
+function createGameAudio() {
+	let context = null, settings = {
+		muted: false,
+		volume: .3
+	}, disposed = false;
+	return {
+		setSettings(value) {
+			settings = value;
+		},
+		play(kind = "paper") {
+			if (disposed || settings.muted || !settings.volume) return;
+			try {
+				context ??= new (window.AudioContext || window.webkitAudioContext)();
+				context.resume().catch(() => {});
+				const time = context.currentTime, gain = context.createGain();
+				gain.connect(context.destination);
+				gain.gain.setValueAtTime(0, time);
+				gain.gain.linearRampToValueAtTime(settings.volume * .15, time + .012);
+				gain.gain.exponentialRampToValueAtTime(1e-4, time + .18);
+				const tone = context.createOscillator();
+				tone.type = kind === "stamp" ? "triangle" : "sine";
+				tone.frequency.setValueAtTime({
+					pick: 660,
+					paper: 330,
+					stamp: 140,
+					success: 880,
+					jump: 480
+				}[kind] || 330, time);
+				tone.frequency.exponentialRampToValueAtTime(kind === "success" ? 1200 : 180, time + .16);
+				tone.connect(gain);
+				tone.start(time);
+				tone.stop(time + .2);
+				tone.onended = () => {
+					tone.disconnect();
+					gain.disconnect();
+				};
+			} catch {}
+		},
+		dispose() {
+			disposed = true;
+			if (context) context.close().catch(() => {});
+			context = null;
+		}
+	};
 }
 //#endregion
 //#region src/CampaignApp.jsx
@@ -1415,13 +3391,9 @@ function mapLabelPositions(pins, { width, height, bottom }) {
 		};
 	});
 }
-var PAPER_W = 668, PAPER_H = 1043;
-var paperFit = () => Math.max(.1, Math.min(1, (innerWidth - 28) / PAPER_W, (innerHeight - 32) / PAPER_H));
-var staged = (c, t) => [
-	"voices",
-	"newsroom",
-	"quarry"
-].includes(c.id) || t?.id === "contract";
+var PAPER_W = 604, PAPER_H = 867;
+var paperFit = (speaker) => Math.max(.1, Math.min(1, (innerWidth - 44 - (speaker && innerWidth > 900 ? 235 : 0)) / PAPER_W, (innerHeight - 44) / PAPER_H));
+var staged = (c, t) => t?.kind !== "delivery";
 function readSave() {
 	try {
 		return sanitizeCampaign(JSON.parse(localStorage.getItem(SAVE_KEY)));
@@ -1449,35 +3421,37 @@ function Lock({ react }) {
 }
 var sourceList = (ids) => [ids].flat().filter((id) => SOURCES[id]).map((id) => SOURCES[id]);
 function Parchment({ react, label, onClose, action, children, wide, speaker }) {
-	const h = react.createElement;
-	const [scale, setScale] = react.useState(paperFit), body = react.useRef(null);
+	const h = react.createElement, Fragment = react.Fragment;
+	const [scale, setScale] = react.useState(() => paperFit(speaker)), body = react.useRef(null);
 	react.useEffect(() => {
-		const resize = () => setScale(paperFit());
+		const resize = () => setScale(paperFit(speaker));
+		resize();
 		window.addEventListener("resize", resize);
 		return () => window.removeEventListener("resize", resize);
-	}, []);
+	}, [speaker]);
 	react.useEffect(() => {
 		body.current?.scrollTo?.(0, 0);
 		body.current?.querySelector("h2")?.focus({ preventScroll: true });
 	}, [label]);
 	return /* @__PURE__ */ h("div", {
 		className: "campaign-modal pc-modal" + (scale < .72 ? " pc-compact" : "") + (speaker ? " pc-with-speaker" : ""),
+		style: { "--pc-portrait-scale": scale },
 		role: "dialog",
 		"aria-modal": "true",
 		"aria-label": label,
 		onKeyDown: (e) => {
-			if (e.key === "Escape" && onClose) {
+			if (e.key === "Escape" && onClose && !document.querySelector(".pc-zoom")) {
 				e.stopPropagation();
 				onClose();
 			}
 		}
 	}, speaker && CAST[speaker] && /* @__PURE__ */ h("aside", {
-		className: "pc-portrait",
+		className: "pc-portrait" + (speaker === "zhou" ? " reference-portrait-card" : ""),
 		"aria-label": CAST[speaker].name
 	}, /* @__PURE__ */ h("img", {
-		src: asset("/images/characters/" + CAST[speaker].portrait),
+		src: asset(speaker === "zhou" ? "/images/reference-ui/zhou-card.png" : "/images/characters/" + CAST[speaker].portrait),
 		alt: CAST[speaker].name
-	}), /* @__PURE__ */ h("b", null, CAST[speaker].name), /* @__PURE__ */ h("span", null, CAST[speaker].role)), /* @__PURE__ */ h("div", {
+	}), speaker !== "zhou" && /* @__PURE__ */ h(Fragment, null, /* @__PURE__ */ h("b", null, CAST[speaker].name), /* @__PURE__ */ h("span", null, CAST[speaker].role))), /* @__PURE__ */ h("div", {
 		className: "pc-layout",
 		style: {
 			width: PAPER_W * scale,
@@ -1490,9 +3464,9 @@ function Parchment({ react, label, onClose, action, children, wide, speaker }) {
 			"--pc-scale": scale
 		}
 	}, /* @__PURE__ */ h("div", { className: "pc-paper" }, /* @__PURE__ */ h("img", {
-		src: asset("/images/figma-letter/paper.png"),
-		width: "622",
-		height: "877",
+		src: asset("/images/reference-ui/paper.png"),
+		width: "604",
+		height: "867",
 		alt: "",
 		draggable: "false"
 	})), /* @__PURE__ */ h("div", {
@@ -1505,9 +3479,9 @@ function Parchment({ react, label, onClose, action, children, wide, speaker }) {
 		"aria-label": "合上纸页，回到街区",
 		title: "合上（Esc）"
 	}, /* @__PURE__ */ h("img", {
-		src: asset("/images/figma-letter/close.png"),
-		width: "93",
-		height: "93",
+		src: asset("/images/reference-ui/close.png"),
+		width: "64",
+		height: "65",
 		alt: "",
 		draggable: "false"
 	})), action && /* @__PURE__ */ h("button", {
@@ -1516,9 +3490,9 @@ function Parchment({ react, label, onClose, action, children, wide, speaker }) {
 		disabled: action.disabled,
 		onClick: action.onClick
 	}, /* @__PURE__ */ h("img", {
-		src: asset("/images/figma-letter/continue-paper.png"),
-		width: "533",
-		height: "178",
+		src: asset("/images/reference-ui/button.png"),
+		width: "485",
+		height: "64",
 		alt: "",
 		draggable: "false"
 	}), /* @__PURE__ */ h("span", null, action.label)))));
@@ -1592,29 +3566,90 @@ function Choices({ react, options, value, onPick }) {
 		"aria-hidden": "true"
 	}, value === o.id ? "✓" : ""))));
 }
-function TaskPage({ react, c, run, task, draft, onDraft, state }) {
+var TASK_ICONS = {
+	letter: "letter-envelope",
+	reply: "letter-envelope",
+	handoff: "task-clipboard",
+	survey: "quarry-icon",
+	planning: "task-clipboard",
+	count: "abacus",
+	policy: "abacus",
+	review: "archive-icon",
+	contract: "contract-icon",
+	slogan: "slogan-icon",
+	messenger: "letter-envelope",
+	ballot: "ballot-box",
+	visit: "map-icon",
+	read: "letter-envelope",
+	frontpage: "newspaper-icon",
+	reflection: "journal-icon"
+};
+function TaskHeading({ react, task, title }) {
+	const h = react.createElement, Fragment = react.Fragment, icon = TASK_ICONS[task.id], text = title || task.title;
+	const art = [
+		"letter",
+		"reply",
+		"handoff",
+		"survey",
+		"planning",
+		"count",
+		"contract",
+		"slogan",
+		"policy",
+		"review",
+		"frontpage",
+		"reflection"
+	].includes(task.id) && !title ? task.id : text === "一封工人来信" ? "messenger" : null;
+	return /* @__PURE__ */ h("h2", {
+		className: "pc-title pc-task-title" + (art ? " pc-title-art" : ""),
+		"aria-label": text,
+		tabIndex: "-1"
+	}, art ? /* @__PURE__ */ h("img", {
+		className: "pc-task-title-art",
+		src: asset("/images/reference-documents/title-" + art + ".png"),
+		alt: text
+	}) : /* @__PURE__ */ h(Fragment, null, /* @__PURE__ */ h("img", {
+		className: "pc-task-icon",
+		src: asset("/images/reference-documents/" + (icon || "task-clipboard") + ".png"),
+		alt: ""
+	}), /* @__PURE__ */ h("span", null, text)));
+}
+function TaskPage({ react, c, run, task, draft, onDraft, state, engine, onActivity }) {
 	const h = react.createElement, Fragment = react.Fragment;
-	const [videoError, setVideoError] = react.useState(false);
-	const seen = Array.isArray(draft.seen) ? draft.seen : [], order = Array.isArray(draft.order) ? draft.order : [], route = Array.isArray(draft.route) ? draft.route : [];
+	const [videoError, setVideoError] = react.useState(false), seen = Array.isArray(draft.seen) ? draft.seen : [], order = Array.isArray(draft.order) ? draft.order : [];
+	Array.isArray(draft.route) && draft.route;
 	const loads = Number.isInteger(draft.loads) ? draft.loads : 55, delivered = Number.isInteger(draft.delivered) ? draft.delivered : 0;
 	const set = (values) => onDraft({
 		...draft,
 		...values
 	}), w = wageBonus(loads);
-	return /* @__PURE__ */ h(Fragment, null, /* @__PURE__ */ h("span", { className: "pc-eyebrow" }, "第 ", c.no, " 章 · ", c.title, " · ", run.step + 1, " / ", c.tasks.length), /* @__PURE__ */ h("h2", {
-		className: "pc-title",
-		tabIndex: "-1"
-	}, task.title), /* @__PURE__ */ h(Conversation, {
+	return /* @__PURE__ */ h(Fragment, null, /* @__PURE__ */ h("span", { className: "pc-eyebrow" }, "第 ", c.no, " 章 · ", c.title, " · ", run.step + 1, " / ", c.tasks.length), /* @__PURE__ */ h(TaskHeading, {
+		react,
+		task
+	}), /* @__PURE__ */ h(Conversation, {
 		react,
 		scene: task.story?.scene,
 		lines: conversationFor(task, state)
+	}), /* @__PURE__ */ h(ActivityGate, {
+		react,
+		state,
+		ids: requiredActivities(state, c.id, task.id),
+		onOpen: onActivity
 	}), task.clues && /* @__PURE__ */ h("div", { className: "pc-clues" }, task.clues.map(([id, label, text]) => /* @__PURE__ */ h("button", {
 		type: "button",
 		key: id,
+		"data-clue": id,
 		"aria-expanded": seen.includes(id),
 		className: seen.includes(id) ? "open" : "",
 		onClick: () => !seen.includes(id) && set({ seen: [...seen, id] })
-	}, /* @__PURE__ */ h("b", null, seen.includes(id) ? "✓" : "＋", " ", label), seen.includes(id) && /* @__PURE__ */ h("span", null, text))), /* @__PURE__ */ h("small", null, "已查看 ", seen.length, " / ", task.clues.length, " 条线索")), task.kind === "wage" && /* @__PURE__ */ h("div", { className: "pc-wage" }, /* @__PURE__ */ h("label", { htmlFor: "campaign-loads" }, "今天运了 ", /* @__PURE__ */ h("strong", null, loads), " 车"), /* @__PURE__ */ h("input", {
+	}, task.id === "survey" && /* @__PURE__ */ h("img", {
+		className: "pc-clue-icon",
+		src: asset("/images/reference-documents/clue-" + id + ".png"),
+		alt: ""
+	}), /* @__PURE__ */ h("b", null, seen.includes(id) ? "✓" : "＋", " ", label), seen.includes(id) && /* @__PURE__ */ h("span", null, text))), /* @__PURE__ */ h("small", null, "已查看 ", seen.length, " / ", task.clues.length, " 条线索")), task.kind === "wage" && /* @__PURE__ */ h("div", {
+		className: "pc-wage",
+		style: { "--wage-progress": `${(loads - 55) / 45 * 100}%` }
+	}, /* @__PURE__ */ h("label", { htmlFor: "campaign-loads" }, "1980年8月 · 今天运了 ", /* @__PURE__ */ h("strong", null, loads), " 车"), /* @__PURE__ */ h("input", {
 		id: "campaign-loads",
 		type: "range",
 		min: "55",
@@ -1623,43 +3658,26 @@ function TaskPage({ react, c, run, task, draft, onDraft, state }) {
 		value: loads,
 		onInput: (e) => set({ loads: Number(e.target.value) }),
 		onChange: (e) => set({ loads: Number(e.target.value) })
-	}), /* @__PURE__ */ h("p", null, /* @__PURE__ */ h("span", null, "定额内 55 车 × 2 分"), /* @__PURE__ */ h("b", null, "1.10 元")), /* @__PURE__ */ h("p", null, /* @__PURE__ */ h("span", null, "超额 ", loads - 55, " 车 × 4 分"), /* @__PURE__ */ h("b", null, w.extra, " 元")), /* @__PURE__ */ h("p", { className: "sum" }, /* @__PURE__ */ h("span", null, "当日奖金"), /* @__PURE__ */ h("b", null, w.total, " 元"))), task.kind === "slogan" && /* @__PURE__ */ h("div", { className: "pc-slogan" }, /* @__PURE__ */ h("div", {
-		className: "slots",
-		"aria-live": "polite"
-	}, task.answer.map((_, i) => /* @__PURE__ */ h("span", {
-		key: i,
-		className: order[i] ? "on" : ""
-	}, order[i] || "　"))), /* @__PURE__ */ h("div", { className: "pieces" }, task.pieces.map((p) => /* @__PURE__ */ h("button", {
-		type: "button",
-		key: p,
-		disabled: order.includes(p),
-		onClick: () => set({ order: [...order, p] })
-	}, p))), /* @__PURE__ */ h("button", {
-		type: "button",
-		className: "pc-ink-link",
-		disabled: !order.length,
-		onClick: () => set({ order: order.slice(0, -1) })
-	}, "撤回上一块"), order.length === 4 && !validAnswer(task, { order }) && /* @__PURE__ */ h("p", {
-		className: "pc-hint",
-		role: "status"
-	}, "再读一遍，顺序还可以调整。")), task.kind === "delivery" && /* @__PURE__ */ h("div", { className: "pc-delivery" }, /* @__PURE__ */ h("ol", null, task.stops.map(([place, title], i) => /* @__PURE__ */ h("li", {
+	}), /* @__PURE__ */ h("p", null, /* @__PURE__ */ h("span", null, "定额内 55 车 × 2 分"), /* @__PURE__ */ h("b", null, "1.10 元")), /* @__PURE__ */ h("p", null, /* @__PURE__ */ h("span", null, "超额 ", loads - 55, " 车 × 4 分"), /* @__PURE__ */ h("b", null, w.extra, " 元")), /* @__PURE__ */ h("p", { className: "sum" }, /* @__PURE__ */ h("span", null, "当日奖金"), /* @__PURE__ */ h("b", null, w.total, " 元"))), task.kind === "slogan" && /* @__PURE__ */ h("div", { className: "pc-slogan" }, /* @__PURE__ */ h(SloganBoard, {
+		react,
+		task,
+		draft,
+		onChange: onDraft
+	}), /* @__PURE__ */ h("p", { role: "status" }, order.length === 4 ? "字牌已排好，确认后街区标语牌会亮出文字。" : "把十二块字牌排成“时间就是金钱，效率就是生命”。")), task.kind === "delivery" && /* @__PURE__ */ h("div", { className: "pc-delivery" }, /* @__PURE__ */ h("ol", null, task.stops.map(([place, title], i) => /* @__PURE__ */ h("li", {
 		key: place,
 		className: i < delivered ? "done" : ""
 	}, i < delivered ? "✓" : i + 1, " ", place, " · ", title))), delivered < task.stops.length ? /* @__PURE__ */ h(Fragment, null, /* @__PURE__ */ h("p", { className: "pc-letter" }, task.stops[delivered][2]), /* @__PURE__ */ h("button", {
 		type: "button",
 		className: "pc-ink-link",
 		onClick: () => set({ delivered: delivered + 1 })
-	}, "记录签收，下一封 →")) : /* @__PURE__ */ h("p", { className: "pc-hint" }, "五封信都送到了。回到报社，你准备怎样处理工人的意见？")), task.kind === "route" && /* @__PURE__ */ h("div", { className: "pc-route" }, /* @__PURE__ */ h("div", { className: "places" }, task.places.map(([id, name]) => /* @__PURE__ */ h("button", {
-		type: "button",
-		key: id,
-		"aria-pressed": route.includes(id),
-		className: route.includes(id) ? "on" : "",
-		disabled: route.length === 3 && !route.includes(id),
-		onClick: () => set({ route: route.includes(id) ? route.filter((x) => x !== id) : [...route, id] })
-	}, /* @__PURE__ */ h("b", null, route.includes(id) ? route.indexOf(id) + 1 : "＋"), name))), /* @__PURE__ */ h("p", {
-		className: "pc-hint",
-		"aria-live": "polite"
-	}, route.length ? route.map((id) => task.places.find((p) => p[0] === id)[1]).join(" → ") : "选三处地方，按顺序组成你的讲述。")), task.kind === "video" && /* @__PURE__ */ h("div", { className: "pc-video" }, !videoError ? /* @__PURE__ */ h("video", {
+	}, "记录签收，下一封 →")) : /* @__PURE__ */ h("p", { className: "pc-hint" }, "五封信都送到了。回到报社，你准备怎样处理工人的意见？")), task.kind === "route" && /* @__PURE__ */ h(RouteBoard, {
+		react,
+		task,
+		draft,
+		onChange: onDraft,
+		engine,
+		points: VISIT_POINTS
+	}), task.kind === "wage" && /* @__PURE__ */ h("details", { className: "pc-wage-notes" }, /* @__PURE__ */ h("summary", null, "奖金计算口径与示例对照"), /* @__PURE__ */ h("p", { className: "restore-phase-note" }, "同一运量在两期办法下的当日奖金"), /* @__PURE__ */ h("div", { className: "restore-wage-compare" }, /* @__PURE__ */ h("span", null, "1979年10月初试 · 超40车每车4分：", ((loads - 40) * .04).toFixed(2), " 元"), /* @__PURE__ */ h("span", null, "1980年8月恢复 · 定额55车：", w.total, " 元")), /* @__PURE__ */ h("p", null, "以85车为例，初试时超定额45车，奖1.80元。恢复后，定额内奖1.10元，超额30车奖1.20元，合计2.30元。")), task.kind === "video" && /* @__PURE__ */ h("div", { className: "pc-video" }, !videoError ? /* @__PURE__ */ h("video", {
 		controls: true,
 		playsInline: true,
 		preload: "metadata",
@@ -1685,9 +3703,18 @@ var answerOf = (t, d) => ["reading", "video"].includes(t.kind) ? { read: true } 
 function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 	const h = react.createElement, Fragment = react.Fragment;
 	const [state, dispatch] = react.useReducer(campaignReducer, null, readSave);
-	const [ready, setReady] = react.useState(false), [worldError, setWorldError] = react.useState(""), [saveError, setSaveError] = react.useState(false), [archive, setArchive] = react.useState(false), [concept, setConcept] = react.useState(false), [pins, setPins] = react.useState([]);
+	const [ready, setReady] = react.useState(false), [loadError, setLoadError] = react.useState(""), [worldError, setWorldError] = react.useState(""), [saveError, setSaveError] = react.useState(false), [archive, setArchive] = react.useState(false), [concept, setConcept] = react.useState(false), [pins, setPins] = react.useState([]);
 	const [story, setStory] = react.useState(null), [stopCard, setStopCard] = react.useState(null), [card, setCard] = react.useState(null), [zoom, setZoom] = react.useState(null);
-	const [mapOpen, setMapOpen] = react.useState(false);
+	const [mapOpen, setMapOpen] = react.useState(false), [sceneOnly, setSceneOnly] = react.useState(false), [menuOpen, setMenuOpen] = react.useState(false);
+	const [consoleRequest, setConsoleRequest] = react.useState(0), [casting, setCasting] = react.useState(false), castingRef = react.useRef(false), castEpoch = react.useRef(0), castTimer = react.useRef(null), castRef = react.useRef(() => {}), audio = react.useRef(null);
+	if (!audio.current) audio.current = createGameAudio();
+	react.useEffect(() => () => {
+		clearTimeout(castTimer.current);
+		audio.current?.dispose();
+	}, []);
+	react.useEffect(() => {
+		if (state.phase !== "map") setSceneOnly(false);
+	}, [state.phase]);
 	const resumedFromTasks = react.useRef(false);
 	react.useEffect(() => {
 		if (ready && !resumedFromTasks.current && new URLSearchParams(location.search).get("continue") === "1") {
@@ -1718,6 +3745,27 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 	]);
 	const host = react.useRef(null), engine = react.useRef(null), stateRef = react.useRef(state), arriveRef = react.useRef(() => {}), autoArrive = react.useRef(false), lastSeen = react.useRef("");
 	stateRef.current = state;
+	react.useEffect(() => {
+		if (state.phase === "intro") {
+			lastSeen.current = "";
+			autoArrive.current = false;
+			setCard(null);
+		}
+	}, [state.phase]);
+	react.useEffect(() => {
+		if (!["127.0.0.1", "localhost"].includes(location.hostname) || !new URLSearchParams(location.search).has("artreview")) return;
+		const api = {
+			getState: () => stateRef.current,
+			dispatch,
+			getEngine: () => engine.current,
+			chapters: CHAPTERS,
+			arrive: () => arriveRef.current()
+		};
+		window.__shekouReview = api;
+		return () => {
+			if (window.__shekouReview === api) delete window.__shekouReview;
+		};
+	}, []);
 	const c = CHAPTERS.find((ch) => ch.id === state.active), run = state.runs[state.active], task = c?.tasks[run?.step || 0];
 	const draft = task && run?.draft?.[task.id] || {};
 	const chapterView = [
@@ -1737,7 +3785,7 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 	}, [state]);
 	arriveRef.current = () => {
 		const s = stateRef.current;
-		if (s.phase !== "explore") return;
+		if (s.phase !== "explore" || s.activity) return;
 		const ch = CHAPTERS.find((x) => x.id === s.active), r = s.runs[s.active];
 		if (!ch || !r) return;
 		const t = ch.tasks[r.step], d = r.draft?.[t.id], goal = exploreTarget(ch, r.step, d);
@@ -1757,6 +3805,9 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 				},
 				onSceneReady: () => {
 					if (live) setReady((v) => v === true ? "loaded" : true);
+				},
+				onError: () => {
+					if (live) setLoadError("三维资源加载失败，请重新加载。");
 				},
 				onFrame: (frame) => {
 					if (!live) return;
@@ -1785,7 +3836,7 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 		};
 	}, []);
 	const delivered = Number.isInteger(draft.delivered) ? draft.delivered : 0;
-	const sceneKey = state.phase === "map" ? "map" : exploring ? `explore:${c.id}:${run.step}:${delivered}:${stopCard ?? ""}` : chapterView && c ? staged(c, task) ? `scene:${c.id}:${task?.id}` : `hold:${c.id}` : "cover";
+	const sceneKey = ["map", "ending"].includes(state.phase) ? "map" : exploring ? `explore:${c.id}:${run.step}:${delivered}:${stopCard ?? ""}` : chapterView && c ? staged(c, task) ? `scene:${c.id}:${task?.id}` : `hold:${c.id}` : "cover";
 	react.useEffect(() => {
 		const w = engine.current;
 		if (!w) return;
@@ -1806,13 +3857,23 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 		else w.hold();
 	}, [sceneKey, ready]);
 	react.useEffect(() => {
-		engine.current?.pause(["cover", "intro"].includes(state.phase) || archive || concept || !!zoom || mapOpen);
+		engine.current?.pause(["cover", "intro"].includes(state.phase) || archive || concept || !!zoom || mapOpen || menuOpen);
 	}, [
 		state.phase,
 		archive,
 		concept,
 		zoom,
 		mapOpen,
+		menuOpen,
+		ready
+	]);
+	react.useEffect(() => {
+		engine.current?.applyCampaignState?.(deriveSimulation(state));
+	}, [
+		state.restoration,
+		state.runs,
+		state.active,
+		state.completed,
 		ready
 	]);
 	react.useEffect(() => {
@@ -1846,7 +3907,7 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 	}, [exploring]);
 	react.useEffect(() => {
 		const escape = (e) => {
-			if (e.key === "Escape") {
+			if (e.key === "Escape" && !stateRef.current.activity) {
 				setArchive(false);
 				setConcept(false);
 				setZoom(null);
@@ -1879,10 +3940,49 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 	}, [archive, concept]);
 	const ballotOpen = state.phase === "chapter" && task?.id === "ballot" && draft.npcReady;
 	react.useEffect(() => {
-		if (!ballotOpen) return;
+		if (!castingRef.current) return;
+		if (state.phase !== "chapter" || task?.id !== "ballot" || menuOpen) {
+			castEpoch.current++;
+			clearTimeout(castTimer.current);
+			engine.current?.cancelVote();
+			castingRef.current = false;
+			setCasting(false);
+		}
+	}, [
+		state.phase,
+		state.active,
+		task?.id,
+		menuOpen
+	]);
+	castRef.current = () => {
+		const s = stateRef.current, d = s.runs.voices?.draft.ballot;
+		if (castingRef.current || s.activity || s.phase !== "chapter" || task?.id !== "ballot" || !validAnswer(task, d)) return;
+		castingRef.current = true;
+		setCasting(true);
+		audio.current.play("paper");
+		const epoch = ++castEpoch.current, finish = () => {
+			if (epoch !== castEpoch.current) return;
+			const now = stateRef.current;
+			if (now.phase === "chapter" && now.active === "voices" && !now.activity) dispatch({
+				type: "SUBMIT",
+				taskId: "ballot",
+				answer: d
+			});
+			castingRef.current = false;
+			setCasting(false);
+		};
+		if (!engine.current || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+			finish();
+			return;
+		}
+		engine.current.closeup();
+		castTimer.current = setTimeout(() => engine.current?.cast(finish), 1150);
+	};
+	react.useEffect(() => {
+		if (!ballotOpen || casting) return;
 		const key = (e) => {
 			const s = stateRef.current, t = CHAPTERS.find((x) => x.id === s.active)?.tasks[s.runs[s.active]?.step || 0];
-			if (t?.id !== "ballot" || e.target?.tagName === "INPUT") return;
+			if (s.activity || t?.id !== "ballot" || e.target?.tagName === "INPUT") return;
 			const d = s.runs[s.active].draft?.ballot || {};
 			if ([
 				"1",
@@ -1890,6 +3990,7 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 				"3"
 			].includes(e.key)) {
 				e.preventDefault();
+				audio.current.play("pick");
 				dispatch({
 					type: "DRAFT",
 					taskId: "ballot",
@@ -1900,16 +4001,12 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 				});
 			} else if (e.key === "Enter" && !e.defaultPrevented && validAnswer(t, d)) {
 				e.preventDefault();
-				dispatch({
-					type: "SUBMIT",
-					taskId: "ballot",
-					answer: d
-				});
+				castRef.current();
 			}
 		};
 		window.addEventListener("keydown", key);
 		return () => window.removeEventListener("keydown", key);
-	}, [ballotOpen]);
+	}, [ballotOpen, casting]);
 	const go = (id) => dispatch({
 		type: chapterStatus(state, id) === "completed" ? "OPEN" : "EXPLORE",
 		id
@@ -1958,7 +4055,10 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 			scene: task.story.scene,
 			lines: conversationFor(task, state)
 		}));
-		else if (state.phase === "chapter" && task.id === "ballot") page = /* @__PURE__ */ h("div", {
+		else if (state.phase === "chapter" && task.id === "ballot") page = casting ? /* @__PURE__ */ h("div", {
+			className: "ballot-casting-note",
+			role: "status"
+		}, "正在折好选票，投入票箱…") : /* @__PURE__ */ h(Fragment, null, /* @__PURE__ */ h("div", {
 			className: "campaign-modal pc-modal",
 			role: "dialog",
 			"aria-modal": "true",
@@ -1968,25 +4068,24 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 			candidates: task.options.map((o) => ({
 				id: o.id,
 				name: o.label.split(" · ")[0],
-				policy: o.label.split(" · ")[1]
+				policy: POLICIES[o.id]
 			})),
 			choice: task.options.find((o) => o.id === draft.choice),
-			casting: false,
-			onChoose: (candidate) => dispatch({
-				type: "DRAFT",
-				taskId: "ballot",
-				answer: {
-					...draft,
-					choice: candidate.id
-				}
-			}),
-			onCast: () => dispatch({
-				type: "SUBMIT",
-				taskId: "ballot",
-				answer: draft
-			}),
+			casting,
+			onChoose: (candidate) => {
+				audio.current.play("pick");
+				dispatch({
+					type: "DRAFT",
+					taskId: "ballot",
+					answer: {
+						...draft,
+						choice: candidate.id
+					}
+				});
+			},
+			onCast: () => castRef.current(),
 			onLeave: leave
-		}));
+		})), /* @__PURE__ */ h("aside", { className: "ballot-restoration-tools" }, /* @__PURE__ */ h("details", null, /* @__PURE__ */ h("summary", null, "比较三人的完整主张"), task.options.map((o) => /* @__PURE__ */ h("p", { key: o.id }, /* @__PURE__ */ h("b", null, o.label), /* @__PURE__ */ h("br", null), POLICIES[o.id]))), /* @__PURE__ */ h("small", null, "1985年4月 · 模拟职工直选管委会，候选人为虚构角色。")));
 		else if (state.phase === "chapter" && task.id === "read") page = /* @__PURE__ */ h("div", {
 			className: "campaign-modal pc-modal",
 			role: "dialog",
@@ -2009,12 +4108,15 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 				onClose: leave,
 				action: {
 					label: submitLabel(task),
-					disabled: !validAnswer(task, a),
-					onClick: () => dispatch({
-						type: "SUBMIT",
-						taskId: task.id,
-						answer: a
-					})
+					disabled: !validAnswer(task, a) || !primaryReady(state, c.id, task.id),
+					onClick: () => {
+						audio.current.play("stamp");
+						dispatch({
+							type: "SUBMIT",
+							taskId: task.id,
+							answer: a
+						});
+					}
 				}
 			}, /* @__PURE__ */ h(TaskPage, {
 				key: task.id,
@@ -2024,6 +4126,11 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 				task,
 				draft,
 				state,
+				engine: engine.current,
+				onActivity: (id) => dispatch({
+					type: "RESTORE_OPEN",
+					id
+				}),
 				onDraft: (value) => dispatch({
 					type: "DRAFT",
 					taskId: task.id,
@@ -2043,10 +4150,11 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 					label: last ? "收进手记" : followingTask?.at ? "动身：" + followingTask.at.label : "继续：" + followingTask.title,
 					onClick: () => dispatch({ type: "NEXT" })
 				}
-			}, /* @__PURE__ */ h("span", { className: "pc-eyebrow" }, "第 ", c.no, " 章 · ", task.title), /* @__PURE__ */ h("h2", {
-				className: "pc-title",
-				tabIndex: "-1"
-			}, CAST[response.speaker]?.name), task.options && /* @__PURE__ */ h("p", { className: "pc-player-line" }, "我：", task.options.find((o) => o.id === answer.choice)?.label), /* @__PURE__ */ h(Conversation, {
+			}, /* @__PURE__ */ h("span", { className: "pc-eyebrow" }, "第 ", c.no, " 章 · ", task.title), /* @__PURE__ */ h(TaskHeading, {
+				react,
+				task,
+				title: task.id === "ballot" ? "这一票，关注什么？" : task.id === "frontpage" ? "头版安排后的回应" : task.id === "policy" ? "工友的回应" : task.title
+			}), task.options && /* @__PURE__ */ h("p", { className: "pc-player-line" }, /* @__PURE__ */ h("span", null, task.options.find((o) => o.id === answer.choice)?.label), /* @__PURE__ */ h("b", { "aria-hidden": "true" }, "✓")), /* @__PURE__ */ h(Conversation, {
 				react,
 				lines: [response]
 			}), task.kind === "wage" && /* @__PURE__ */ h("p", { className: "pc-mine" }, answer.loads, " 车 · 当日奖金 ", wageBonus(answer.loads).total, " 元"), rv && /* @__PURE__ */ h("details", {
@@ -2066,13 +4174,18 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 			label: c.title + " · 本章回响",
 			onClose: leave,
 			action: {
-				label: afterChapter ? `前往第 ${afterChapter.no} 章 · ${afterChapter.title}` : "收好全部手记，回到地图",
+				label: afterChapter ? `前往第 ${afterChapter.no} 章 · ${afterChapter.title}` : "收好手记，查看旅程结局",
 				onClick: () => dispatch({ type: "FINISH" })
 			}
 		}, /* @__PURE__ */ h("span", { className: "pc-eyebrow" }, "第 ", c.no, " 章 · 本章回响"), /* @__PURE__ */ h("h2", {
 			className: "pc-title",
 			tabIndex: "-1"
-		}, c.title), /* @__PURE__ */ h("ol", { className: "pc-records" }, c.tasks.map((t) => /* @__PURE__ */ h("li", { key: t.id }, /* @__PURE__ */ h("b", null, t.title), /* @__PURE__ */ h("span", null, run.answers[t.id] && responseFor(t, run.answers[t.id]).text), run.answers[t.id] && historyMatch(t, run.answers[t.id]) === "match" && /* @__PURE__ */ h("em", null, t.story?.historyLabel || "与史实同向")))), /* @__PURE__ */ h("details", { className: "pc-history" }, /* @__PURE__ */ h("summary", null, "当年的记录"), /* @__PURE__ */ h("p", { className: "pc-text" }, c.history), /* @__PURE__ */ h(Sources, {
+		}, c.title), /* @__PURE__ */ h("section", { className: "restore-result-list" }, /* @__PURE__ */ h("h3", null, "你的操作怎样留下后续"), chapterRetrospective(state, c.id).lines.map((line, i) => /* @__PURE__ */ h("p", { key: i }, line)), /* @__PURE__ */ h("ul", null, chapterRetrospective(state, c.id).operations.map((op) => /* @__PURE__ */ h("li", { key: op.id }, op.title, " · ", op.assisted ? "示例演示" : "亲手完成"))), /* @__PURE__ */ h("p", null, "累计建设投入：", Object.entries(deriveSimulation(state).zones).map(([id, n]) => ({
+			port: "港口",
+			industry: "工业",
+			housing: "住宅",
+			commerce: "商贸"
+		})[id] + n).join(" · "))), /* @__PURE__ */ h("ol", { className: "pc-records" }, c.tasks.map((t) => /* @__PURE__ */ h("li", { key: t.id }, /* @__PURE__ */ h("b", null, t.title), /* @__PURE__ */ h("span", null, run.answers[t.id] && responseFor(t, run.answers[t.id]).text), run.answers[t.id] && historyMatch(t, run.answers[t.id]) === "match" && /* @__PURE__ */ h("em", null, t.story?.historyLabel || "与史实同向")))), /* @__PURE__ */ h("details", { className: "pc-history" }, /* @__PURE__ */ h("summary", null, "当年的记录"), /* @__PURE__ */ h("p", { className: "pc-text" }, c.history), /* @__PURE__ */ h(Sources, {
 			react,
 			ids: c.sources
 		})));
@@ -2081,7 +4194,11 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 	const stopStory = stopTask ? DELIVERY_STORIES[stopCard] : null;
 	return /* @__PURE__ */ h("main", {
 		className: "world-game campaign-game " + (state.phase === "cover" ? "landing" : "playing"),
-		"data-campaign-phase": state.phase
+		"data-campaign-phase": state.phase,
+		"data-restoration-active": !!state.activity,
+		"data-scene-only": sceneOnly,
+		"data-art-chapter": c?.id,
+		"data-art-task": task?.id
 	}, /* @__PURE__ */ h("div", {
 		ref: host,
 		className: "campaign-world",
@@ -2090,15 +4207,28 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 		className: "campaign-scene-fallback",
 		src: asset("/images/campaign/" + (c?.image || "01-arrival") + ".png"),
 		alt: "对应章节的场景概念图"
-	}), /* @__PURE__ */ h("div", { className: "campaign-shade" }), state.phase === "cover" && /* @__PURE__ */ h(Fragment, null, /* @__PURE__ */ h(Cover, {
+	}), /* @__PURE__ */ h("div", { className: "campaign-shade" }), /* @__PURE__ */ h(RestorationConsole, {
+		react,
+		state,
+		dispatch,
+		audio: audio.current,
+		request: consoleRequest,
+		onVisibility: setMenuOpen,
+		onJournal: () => setArchive(true)
+	}), state.phase === "ending" && /* @__PURE__ */ h(EndingPage, {
+		react,
+		state,
+		dispatch,
+		onJournal: () => setArchive(true),
+		onActivities: () => setConsoleRequest((n) => n + 1)
+	}), state.phase === "cover" && /* @__PURE__ */ h(Cover, {
 		createElement: h,
 		ready: !!ready,
-		error: "",
-		onStart: () => dispatch({ type: "START" })
-	}), state.introSeen && /* @__PURE__ */ h("button", {
-		className: "campaign-resume",
-		onClick: () => dispatch({ type: "CONTINUE" })
-	}, "继续旅程 · 已完成 ", state.completed.length, " / 6 章 →")), state.phase === "intro" && /* @__PURE__ */ h(StoryIntro, {
+		error: loadError,
+		onStart: () => dispatch({ type: "START" }),
+		onContinue: () => dispatch({ type: "CONTINUE" }),
+		onSettings: () => setConsoleRequest((n) => n + 1)
+	}), state.phase === "intro" && /* @__PURE__ */ h(StoryIntro, {
 		react,
 		onComplete: () => dispatch({ type: "INTRO_DONE" })
 	}), !["cover", "intro"].includes(state.phase) && /* @__PURE__ */ h(Fragment, null, !chapterView && /* @__PURE__ */ h(GameHud, {
@@ -2106,6 +4236,7 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 		engine: engine.current,
 		onMap: () => setMapOpen(true),
 		taskState: state,
+		onJournal: () => setArchive(true),
 		onContinueTask: (id) => {
 			if (exploring) autoWalk();
 			else if (id) dispatch({
@@ -2118,7 +4249,10 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 		className: "campaign-brand",
 		onClick: () => dispatch({ type: "HOME" }),
 		"aria-label": "返回首页"
-	}, /* @__PURE__ */ h("span", null, "蛇口"), /* @__PURE__ */ h("strong", null, "造城记")), /* @__PURE__ */ h("div", { className: "campaign-location" }, /* @__PURE__ */ h("span", null, state.phase === "map" ? "沿着故事，走进蛇口" : `第 ${c?.no} 章 · ${c?.date}`), /* @__PURE__ */ h("b", null, state.phase === "map" ? "章节地图" : c?.title)), /* @__PURE__ */ h("nav", null, (chapterView || exploring) && /* @__PURE__ */ h("button", { onClick: () => dispatch({ type: "MAP" }) }, "章节地图"), /* @__PURE__ */ h("button", { onClick: () => setArchive(true) }, "旅途手记"), whitebox && /* @__PURE__ */ h("b", { className: "whitebox-label" }, "白模检查"))), state.phase === "map" && /* @__PURE__ */ h(Fragment, null, /* @__PURE__ */ h("section", { className: "campaign-map-intro" }, /* @__PURE__ */ h("span", { className: "campaign-eyebrow" }, "SHEKOU / A CITY IN THE MAKING"), /* @__PURE__ */ h("h1", { tabIndex: "-1" }, "一座城，", /* @__PURE__ */ h("br", null), "六段亲历。"), /* @__PURE__ */ h("p", null, "从海边的一封信开始。", /* @__PURE__ */ h("br", null), "走到发光的地方，故事就会展开。"), /* @__PURE__ */ h("div", { className: "campaign-total" }, /* @__PURE__ */ h("span", null, String(state.completed.length).padStart(2, "0")), " / 06 章已完成")), /* @__PURE__ */ h("div", {
+	}, /* @__PURE__ */ h("span", null, "蛇口"), /* @__PURE__ */ h("strong", null, "造城记")), /* @__PURE__ */ h("div", { className: "campaign-location" }, /* @__PURE__ */ h("span", null, state.phase === "map" ? "沿着故事，走进蛇口" : `第 ${c?.no} 章 · ${c?.date}`), /* @__PURE__ */ h("b", null, state.phase === "map" ? "章节地图" : c?.title)), /* @__PURE__ */ h("nav", null, (chapterView || exploring) && /* @__PURE__ */ h("button", { onClick: () => dispatch({ type: "MAP" }) }, "章节地图"), /* @__PURE__ */ h("button", { onClick: () => setArchive(true) }, "旅途手记"), whitebox && /* @__PURE__ */ h("b", { className: "whitebox-label" }, "白模检查"))), state.phase === "map" && /* @__PURE__ */ h(Fragment, null, /* @__PURE__ */ h("button", {
+		className: "campaign-panorama",
+		onClick: () => setSceneOnly((v) => !v)
+	}, sceneOnly ? "返回章节地图 ↑" : "查看三维全景 ↓"), /* @__PURE__ */ h("section", { className: "campaign-map-intro" }, /* @__PURE__ */ h("span", { className: "campaign-eyebrow" }, "SHEKOU / A CITY IN THE MAKING"), /* @__PURE__ */ h("h1", { tabIndex: "-1" }, "一座城，", /* @__PURE__ */ h("br", null), "六段亲历。"), /* @__PURE__ */ h("p", null, "从海边的一封信开始。", /* @__PURE__ */ h("br", null), "走到发光的地方，故事就会展开。"), /* @__PURE__ */ h("div", { className: "campaign-total" }, /* @__PURE__ */ h("span", null, String(state.completed.length).padStart(2, "0")), " / 06 章已完成")), /* @__PURE__ */ h("div", {
 		className: "campaign-map-pins",
 		"aria-label": "地图上的故事地点"
 	}, CHAPTERS.map((ch, i) => {
@@ -2158,8 +4292,20 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 		onClick: () => arriveRef.current()
 	}, /* @__PURE__ */ h("kbd", null, "E"), target.stop !== void 0 ? "递交信件" : "走近 · " + target.label), stopCard === null && /* @__PURE__ */ h("section", {
 		className: "explore-hud",
-		"aria-live": "polite"
-	}, /* @__PURE__ */ h("span", { className: "pc-eyebrow" }, "第 ", c.no, " 章 · ", c.title, target.stop !== void 0 ? ` · 送信 ${target.stop + 1} / ${task.stops.length}` : ""), /* @__PURE__ */ h("p", null, target.lead || c.lead), /* @__PURE__ */ h("div", { className: "explore-row" }, /* @__PURE__ */ h("span", { className: "explore-goal" }, "◎ ", target.label, story ? ` · ${Math.round(story.distance)} 米` : ""), /* @__PURE__ */ h("button", { onClick: autoWalk }, worldError ? "直接前往" : "自动前往")), /* @__PURE__ */ h("small", null, "WASD / 方向键行走 · 拖动旋转视角 · Shift 快走 · 走进光圈按 E")), card === c.id && /* @__PURE__ */ h("div", {
+		"aria-live": "polite",
+		"aria-label": "当前目标：" + target.label
+	}, /* @__PURE__ */ h("img", {
+		className: "explore-task-icon",
+		src: asset("/images/reference-documents/task-clipboard.png"),
+		alt: ""
+	}), /* @__PURE__ */ h("strong", { className: "explore-current-label" }, "当前目标"), /* @__PURE__ */ h("span", {
+		className: "explore-goal",
+		title: target.lead || c.lead
+	}, "前往", target.label, target.stop !== void 0 ? /* @__PURE__ */ h("small", null, "送信 ", target.stop + 1, " / ", task.stops.length) : null), /* @__PURE__ */ h("button", {
+		type: "button",
+		"aria-label": "自动前往",
+		onClick: autoWalk
+	}, "沿路前往 ", /* @__PURE__ */ h("span", { "aria-hidden": "true" }, "➜"))), card === c.id && /* @__PURE__ */ h("div", {
 		className: "chapter-titlecard",
 		role: "status",
 		onClick: () => setCard(null)
@@ -2194,16 +4340,26 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 		onClose: () => setStopCard(null),
 		action: {
 			label: stopStory.action,
-			disabled: stopCard === 2 && !stopTask.options.some((o) => o.id === draft.choice),
+			disabled: !stopReady(state, stopCard) || stopCard === 2 && !stopTask.options.some((o) => o.id === draft.choice),
 			onClick: () => {
+				audio.current.play("paper");
 				setStopCard(null);
 				dispatch({ type: "DELIVER" });
 			}
 		}
-	}, /* @__PURE__ */ h("span", { className: "pc-eyebrow" }, "第 ", c.no, " 章 · 五封信 · 第 ", stopCard + 1, " 封"), /* @__PURE__ */ h("h2", {
-		className: "pc-title",
-		tabIndex: "-1"
-	}, stopTask.stops[stopCard][1]), /* @__PURE__ */ h(Conversation, {
+	}, /* @__PURE__ */ h(ActivityGate, {
+		react,
+		state,
+		ids: stopActivity(stopCard) ? [stopActivity(stopCard)] : [],
+		onOpen: (id) => dispatch({
+			type: "RESTORE_OPEN",
+			id
+		})
+	}), /* @__PURE__ */ h("span", { className: "pc-eyebrow" }, "第 ", c.no, " 章 · 五封信 · 第 ", stopCard + 1, " 封"), /* @__PURE__ */ h(TaskHeading, {
+		react,
+		task: stopTask,
+		title: stopTask.stops[stopCard][1]
+	}), /* @__PURE__ */ h(Conversation, {
 		react,
 		scene: stopStory.scene,
 		lines: deliveryConversation(stopCard, draft.choice)
@@ -2233,10 +4389,25 @@ function CampaignApp({ react, Cover, Letter, Ballot, buildWorld }) {
 		role: "dialog",
 		"aria-modal": "true",
 		"aria-label": "旅途手记"
-	}, /* @__PURE__ */ h("article", null, /* @__PURE__ */ h("button", {
+	}, /* @__PURE__ */ h("article", { className: "journal-sheet" }, /* @__PURE__ */ h("div", { className: "journal-scroll" }, /* @__PURE__ */ h("button", {
 		className: "campaign-close",
 		onClick: () => setArchive(false)
-	}, "关闭 ×"), /* @__PURE__ */ h("span", { className: "campaign-eyebrow" }, "FIELD NOTES"), /* @__PURE__ */ h("h2", null, "旅途手记"), /* @__PURE__ */ h("p", null, "已完成 ", state.completed.length, " / 6 章。游戏体验与史料记载分开保存。"), state.completed.length ? CHAPTERS.filter((ch) => state.completed.includes(ch.id)).map((ch) => /* @__PURE__ */ h("details", { key: ch.id }, /* @__PURE__ */ h("summary", null, ch.no, " ", ch.title), /* @__PURE__ */ h("p", null, ch.history), links(ch))) : /* @__PURE__ */ h("p", null, "从第一章开始，你的经历会留在这里。"), /* @__PURE__ */ h("hr", null), /* @__PURE__ */ h("p", { className: "campaign-small" }, "六张场景参考图与四张材质贴图为 AI 辅助生成；三维场景是艺术重构。人物对话为剧情改编，非历史逐字引语；来信、候选人与个人选择不作为历史档案。历史照片沿用六月版资料并标注来源；民主选举影像为情境影像，非原始档案；开山影片沿用旧版素材，精确镜头来源仍待核对。"))), concept && c && /* @__PURE__ */ h("div", {
+	}, "关闭 ×"), /* @__PURE__ */ h("span", { className: "campaign-eyebrow" }, "FIELD NOTES"), /* @__PURE__ */ h("h2", null, "旅途手记"), /* @__PURE__ */ h("p", null, "已完成 ", state.completed.length, " / 6 章。游戏体验与史料记载分开保存。"), CHAPTERS.filter((ch) => state.runs[ch.id] || chapterRetrospective(state, ch.id).operations.length).map((ch) => /* @__PURE__ */ h("details", { key: ch.id }, /* @__PURE__ */ h("summary", null, ch.no, " ", ch.title, state.completed.includes(ch.id) ? " · 已完成" : " · 进行中"), /* @__PURE__ */ h("ol", { className: "journal-decisions" }, ch.tasks.map((t) => {
+		const a = state.runs[ch.id]?.answers[t.id];
+		return a && /* @__PURE__ */ h("li", { key: t.id }, /* @__PURE__ */ h("b", null, t.title), /* @__PURE__ */ h("span", null, t.options?.find((o) => o.id === a.choice)?.label || (t.kind === "wage" ? `${a.loads} 车 · ${wageBonus(a.loads).total} 元` : t.kind === "route" ? a.route.map((id) => t.places.find((p) => p[0] === id)?.[1]).join(" → ") : responseFor(t, a).text)));
+	})), /* @__PURE__ */ h("ul", { className: "restore-result-list" }, chapterRetrospective(state, ch.id).operations.map((op) => /* @__PURE__ */ h("li", { key: op.id }, /* @__PURE__ */ h("b", null, op.title), " · ", op.assisted ? "示例演示" : "亲手完成", /* @__PURE__ */ h("p", null, op.detail)))), chapterRetrospective(state, ch.id).lines.slice(1).map((line, i) => /* @__PURE__ */ h("p", { key: i }, line)), /* @__PURE__ */ h("p", null, ch.history), links(ch))), !state.introSeen && /* @__PURE__ */ h("p", null, "从第一章开始，你的经历会留在这里。"), /* @__PURE__ */ h("p", null, "累计建设投入：", Object.entries(deriveSimulation(state).zones).map(([id, n]) => ({
+		port: "港口",
+		industry: "工业",
+		housing: "住宅",
+		commerce: "商贸"
+	})[id] + n).join(" · "), "。推演指标：", deriveSimulation(state).values.join(" / "), "（经济 / 组织 / 民生 / 创新）。"), /* @__PURE__ */ h("p", { className: "journal-help" }, "点击章节，回看你的选择与历史资料。"), /* @__PURE__ */ h("details", { className: "journal-credits" }, /* @__PURE__ */ h("summary", null, "素材与史料说明"), /* @__PURE__ */ h("p", { className: "campaign-small" }, "场景参考、部分材质、海湾远景及部分纸面素材为 AI 辅助生成；三维场景是艺术重构，船舶及计工桌等为程序建模。人物对话为剧情改编，非历史逐字引语；来信、候选人与个人选择不作为历史档案。历史照片沿用六月版资料并标注来源；民主选举影像为情境影像，非原始档案；开山影片沿用旧版素材，精确镜头来源仍待核对。"))))), state.activity && /* @__PURE__ */ h(RestorationPanel, {
+		key: state.activity,
+		react,
+		state,
+		dispatch,
+		engine: engine.current,
+		audio: audio.current
+	}), concept && c && /* @__PURE__ */ h("div", {
 		className: "campaign-modal concept-modal",
 		"data-notes": true,
 		role: "dialog",
@@ -2295,9 +4466,10 @@ var SCENES = [
 		speaker: "袁庚",
 		lines: [
 			"但有一个人不这么想。",
-			"他叫袁庚，六十二岁，刚从秦城监狱放出来。",
-			"\"中央给了我们一块地。怎么建，我说了算。\"",
-			"\"——你，来当我的参谋。\""
+			"他叫袁庚，正准备和建设者们在蛇口探索新的办法。",
+			"这里将开建一片工业区，人们正在寻找路。",
+			"你是受邀来到工地的青年记录员，也将和工友们一起生活、建设。",
+			"从一封来信出发，把亲眼所见、自己的选择和历史记录分开留下。"
 		]
 	}
 ];

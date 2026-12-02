@@ -1,0 +1,65 @@
+/* Live narrative UI: 03–15, 17, 20, 30–33. Native coordinates use the 604 × 867 paper stage. */
+.campaign-game .pc-modal.pc-with-speaker{gap:22px}
+.campaign-game .pc-stage .pc-body{left:49px;top:38px;width:507px;height:696px;padding-right:4px;isolation:isolate}
+.campaign-game .pc-portrait{align-self:center;transform:translateY(2px);width:calc(217px * var(--pc-portrait-scale,1))}
+.campaign-game .pc-portrait>img{height:calc(510px * var(--pc-portrait-scale,1));object-fit:cover;object-position:50% 22%;border:3px solid #caa56a;box-shadow:none}
+.campaign-game .pc-portrait>b{font-size:calc(29px * var(--pc-portrait-scale,1));line-height:1.2;padding:8px 0 3px}
+.campaign-game .pc-portrait>span{font-size:calc(17px * var(--pc-portrait-scale,1));padding:0 0 9px;line-height:1.2}
+.campaign-game .reference-portrait-card>img{height:calc(580px * var(--pc-portrait-scale,1));object-fit:contain;border:0}
+.campaign-game .pc-task-title{display:flex;align-items:center;gap:14px;width:100%;min-height:61px;font-size:31px;line-height:1.35;letter-spacing:.035em;margin:12px 0 15px}
+.campaign-game .pc-task-title>span{display:block;border-bottom:3px solid #c4954a;padding:2px 0 7px}
+.campaign-game .pc-task-title .pc-task-icon{flex:none;width:69px;height:65px;object-fit:contain;mix-blend-mode:multiply}
+.campaign-game .pc-task-title .pc-task-title-art{display:block;width:auto;max-width:100%;height:auto;max-height:82px;object-fit:contain;object-position:left center;mix-blend-mode:multiply}
+.campaign-game .pc-title-art{gap:0}
+.campaign-game .pc-task-title:after{display:none}
+.campaign-game .pc-eyebrow{font-size:15px;line-height:1.5;letter-spacing:.12em}
+.campaign-game .pc-scene-line{font-size:19px;line-height:1.55;margin:6px 0 14px;color:#4a3822}
+.campaign-game .pc-speech{margin:0 0 15px;padding:0;border:0;background:transparent}
+.campaign-game .pc-speech header{margin:0 0 4px;gap:13px}
+.campaign-game .pc-speech header>b{font-size:22px;color:#314a3a}
+.campaign-game .pc-speech header>span{font-size:14px;color:#82663f}
+.campaign-game .pc-speech p{font-size:20px;line-height:1.55;margin:0;letter-spacing:.035em}
+.campaign-game .pc-choices{gap:0;margin:18px 0 7px;border-top:1px dashed #bc965b}
+.campaign-game .pc-choices button{grid-template-columns:31px 1fr 30px;gap:9px;padding:10px 9px;font-size:20px;min-height:52px;line-height:1.5;background:transparent;border-bottom:1px dashed #bc965b}
+.campaign-game .pc-choices button.on{background:#eac77633;box-shadow:inset 0 0 0 1px #bd91516b}
+.campaign-game .pc-no{font-size:20px;color:#644528}
+.campaign-game .pc-box{width:28px;height:28px;border:1.5px solid #916936;border-radius:1px;display:grid;place-items:center;font:700 34px/.8 'STKaiti','KaiTi',serif;color:#4c6636}
+.campaign-game .pc-clues{display:flex;flex-direction:column;gap:9px;margin:19px 0 10px}
+.campaign-game .pc-clues button{position:relative;padding:10px 12px;border:1px solid #b99157;border-radius:4px;background:#f8e7c32e;text-align:left;min-height:43px}
+.campaign-game .pc-clues button b{font-size:23px;font-weight:600;line-height:1.3;display:block}
+.campaign-game .pc-clues button>span{font-size:19px;line-height:1.5;margin:5px 0 0 23px;display:block}
+.campaign-game .pc-clues>small{font-size:16px;line-height:1.5;color:#93754d}
+.campaign-game[data-art-task="survey"] .pc-clues button{padding-left:112px;min-height:75px}
+.campaign-game .pc-clue-icon{position:absolute;left:33px;top:9px;width:69px;height:57px;object-fit:contain;mix-blend-mode:multiply}
+.campaign-game[data-art-task="contract"] .pc-clues button b:after{content:'▸';float:right;color:#705030}
+.campaign-game[data-art-task="contract"] .pc-clues button.open b:after{content:'▾'}
+.campaign-game[data-art-task="count"] .pc-task-title{padding-left:0;min-height:61px}
+.campaign-game[data-art-task="count"] .pc-wage{border:1px solid #b9915755;background:#fae6b638;padding:9px 12px;margin-top:15px}
+.campaign-game[data-art-task="count"] .pc-wage label{font-size:23px;letter-spacing:.06em;display:block}
+.campaign-game[data-art-task="count"] .pc-wage strong{font-size:43px;font-weight:400;color:#aa3e24}
+.campaign-game[data-art-task="count"] .pc-wage input{width:100%;margin:8px 0 7px;accent-color:#a74724;cursor:ew-resize}
+.campaign-game[data-art-task="count"] .pc-wage p{display:flex;justify-content:space-between;font-size:22px;line-height:1.4;margin:0;padding:7px 0;border-bottom:1px solid #ba965032}
+.campaign-game[data-art-task="count"] .pc-wage p b{font-weight:400}
+.campaign-game[data-art-task="count"] .pc-wage .sum{border-bottom:0;color:#a13d27}
+.campaign-game .pc-wage-notes{font-size:16px;color:#806440;margin-top:9px;line-height:1.5}
+.campaign-game .pc-wage-notes summary{cursor:pointer}
+.campaign-game .pc-player-line{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:15px 0 21px;padding:8px 12px;border-left:5px solid #a3492e;border-radius:3px;background:#b8b97944;font-size:21px;line-height:1.5;color:#663d23}
+.campaign-game .pc-player-line>b{font-size:27px;color:#4f6338}
+.campaign-game .pc-reveal{margin-top:25px;border-top:1px dashed #b69054;border-bottom:1px solid #b690544d;padding:12px 0}
+.campaign-game .pc-reveal>summary{display:flex;align-items:center;gap:13px;color:#633e24;font-size:21px;line-height:1.5;cursor:pointer}
+.campaign-game .pc-reveal>summary:before{content:'';flex:none;width:65px;height:55px;background:url('../images/reference-documents/archive-icon.png') center/contain no-repeat;mix-blend-mode:multiply}
+.campaign-game .restore-gate{padding:6px 8px;margin:10px 0;border:1px solid #b99b6266;border-radius:3px;background:#f2dfb14d;display:flex;align-items:center;flex-wrap:wrap;gap:5px}
+.campaign-game .restore-gate>b{font-size:14px;font-weight:400;color:#7e6848}
+.campaign-game .restore-gate button{font-size:16px;min-height:28px;padding:3px 7px;color:#65492e;border:1px solid #bba16a;border-radius:3px;background:#f5e4bb}
+.campaign-game .pc-delivery-mini,.campaign-game .pc-delivery ol{font-size:18px;line-height:1.65}
+.campaign-game[data-art-task="ballot"] .pc-modal[aria-label$=" · 回响"] .pc-task-title{font-size:31px;padding-left:0;min-height:61px}
+.campaign-game[data-art-task="ballot"] .pc-modal[aria-label$=" · 回响"] .pc-task-title:before,.campaign-game[data-art-task="ballot"] .pc-modal[aria-label$=" · 回响"] .pc-task-title:after{display:none}
+/* Screen 37: compact target strip stays connected to the real engine walkTo action. */
+.campaign-game .explore-hud{display:flex;align-items:center;gap:13px;width:auto;max-width:calc(100% - 350px);min-height:49px;padding:4px 12px 4px 8px;bottom:26px;left:20px;border:1px solid #b0954c;border-radius:10px;background:#354b3de8;box-shadow:inset 0 0 0 2px #8a763766;color:#ffedbf}
+.campaign-game .explore-task-icon{width:47px;height:48px;object-fit:contain;filter:drop-shadow(0 2px 2px #18231966);margin-top:-9px}
+.campaign-game .explore-current-label{font-size:21px;letter-spacing:.06em;color:#e8b957;white-space:nowrap}
+.campaign-game .explore-hud .explore-goal{font-size:21px;line-height:1.3;color:#ffefc5;font-weight:400;white-space:nowrap;margin-right:10px}
+.campaign-game .explore-goal small{font-size:12px;color:#d6c794;display:inline;margin-left:8px}
+.campaign-game .explore-hud button{font-size:18px;min-height:34px;margin-left:0;border:0;border-left:1px solid #a58642;padding:2px 13px 2px 17px;background:#f3d392 url('../images/reference-ui/button.png') center/100% 100%;border-radius:7px;white-space:nowrap;box-shadow:0 2px 3px #16291f77}
+@media(max-width:900px){.campaign-game .pc-modal.pc-with-speaker{gap:0}.campaign-game .pc-task-title{font-size:28px}.campaign-game .pc-speech p{font-size:19px}.campaign-game .pc-scene-line{font-size:18px}.campaign-game .explore-hud{max-width:calc(100% - 30px);gap:8px;left:15px;bottom:63px}.campaign-game .explore-current-label,.campaign-game .explore-hud .explore-goal{font-size:17px}.campaign-game .explore-task-icon{width:35px;height:39px}.campaign-game .explore-hud button{font-size:16px;padding:3px 9px}.campaign-game .explore-goal small{display:none}}
+@media(max-width:520px){.campaign-game .explore-hud{gap:5px;padding:4px 7px}.campaign-game .explore-current-label{font-size:15px}.campaign-game .explore-hud .explore-goal{font-size:15px;margin-right:1px;max-width:130px;overflow:hidden;text-overflow:ellipsis}.campaign-game .explore-task-icon{width:29px}.campaign-game .explore-hud button{font-size:14px;padding:3px 6px}}

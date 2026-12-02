@@ -1,0 +1,95 @@
+/* Approved references: harbour blue, cream masonry, gold paper. Live controls. */
+.campaign-game{--ink:#263d42;--paper:#f4e9cd;--muted:#7b705a}
+.campaign-shade{background:linear-gradient(90deg,#123e5848,transparent 37%),linear-gradient(0deg,#123e5822,transparent 25%)}
+.campaign-game[data-campaign-phase="chapter"] .campaign-shade,.campaign-game[data-campaign-phase="feedback"] .campaign-shade,.campaign-game[data-campaign-phase="explore"] .campaign-shade{opacity:0}
+.campaign-modal.pc-modal{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+.campaign-map-intro{top:12.8vh;left:4vw}
+.campaign-map-intro h1{font-size:clamp(34px,3.8vw,64px);margin:17px 0;line-height:1.22}
+.campaign-map-intro p{font-size:14px;line-height:1.8}
+.campaign-total{margin-top:16px}.campaign-total span{font-size:40px}
+.campaign-panorama{position:absolute;z-index:36;bottom:7px;left:50%;transform:translateX(-50%);padding:7px 18px;border:1px solid #c6a466;border-radius:3px;background:#f1e3bf;color:#394a43;font:13px 'Songti SC',serif;cursor:pointer}
+.campaign-game[data-scene-only="true"] .campaign-map-intro,.campaign-game[data-scene-only="true"] .campaign-map-pins,.campaign-game[data-scene-only="true"] .campaign-chapter-list,.campaign-game[data-scene-only="true"] .campaign-header{display:none}
+.campaign-game[data-scene-only="true"] .campaign-shade{opacity:0}
+.campaign-chapter-list{left:3.3vw;right:3.3vw;bottom:4.2vh;gap:10px}
+.chapter-card{min-height:0}.chapter-card>img{height:76px;filter:saturate(.92)}
+.chapter-card>div{padding:9px 12px 13px}.chapter-card h2{font-size:20px;margin:4px 0 6px}
+.chapter-card p{min-height:0;font-size:13px;margin-bottom:10px}.chapter-card small{font-size:12px}
+.chapter-card.locked{background:#21465bc7;border-color:#bbc9c860}.chapter-card.locked img{filter:saturate(.5) brightness(.65)}
+.campaign-map-pins .campaign-map-pin.locked{visibility:hidden}
+.pc-modal.pc-with-speaker{gap:20px}.pc-portrait{width:min(208px,19vw)}
+.pc-portrait>img{height:min(53vh,500px);border:3px solid #cfb278;box-shadow:0 7px 25px #182b3940}
+.pc-portrait>b{font-size:23px;margin-top:10px}.pc-portrait>span{color:#f5e6ba;text-shadow:0 1px 5px #1d3448}
+.pc-modal .pc-title{font-size:calc(23px / var(--pc-scale));letter-spacing:.08em}
+.pc-modal .pc-stage{--pc-copy:16px}.pc-modal .pc-speech p{line-height:1.72}
+.pc-modal .pc-scene-line{font-size:calc(12px / var(--pc-scale))}
+.pc-modal .pc-close{width:78px;height:78px;left:576px;top:9px}
+.pc-close img{width:78px;height:78px}.pc-continue span{color:#553e20;text-shadow:none}
+.figma-ballot-overlay{background:transparent;backdrop-filter:none}
+.figma-ballot-submit>span{color:#553e20;text-shadow:none}
+.pc-modal .pc-choices button{background:#f5e7c633}.pc-modal .pc-choices button.on{background:#e7c98c42}
+.pc-modal .pc-wage{background:#fff6df35;border-color:#b29a6c88}
+.campaign-modal:not(.pc-modal){background:#16344920;backdrop-filter:none}
+.campaign-modal[data-notes]>article{background:#f4e7c8;color:#304144;border:5px double #ae8f58;box-shadow:0 10px 45px #162f4660}
+.campaign-modal[data-notes]:not(.concept-modal)>article{width:min(625px,95vw);padding:28px 40px 22px;background-color:#eee0bc;background-image:linear-gradient(#f7ebd9cf,#f7ebd9cf),url('../images/letter-paper-handpainted.png');background-size:100% 100%;border:8px ridge #b39153;border-radius:12px;box-shadow:inset 0 0 0 3px #e5ce98,inset 0 0 25px #ae7d2850,4px 8px 0 #443c2c,0 10px 35px #162f4660}
+.campaign-modal[data-notes]:not(.concept-modal)>article h2{font-family:'Songti SC',serif;margin:0;font-size:32px;line-height:1.4}
+.campaign-modal[data-notes]:not(.concept-modal)>article>.campaign-eyebrow{display:block;font-size:11px;letter-spacing:.2em}
+.campaign-modal[data-notes]:not(.concept-modal)>article>p{margin:0 0 11px;font:14px/1.65 'Songti SC',serif}
+.campaign-modal[data-notes]:not(.concept-modal)>article>details{border-bottom:1px solid #8d795c66;padding:8px 3px;font:15px/1.6 'Songti SC',serif}
+.campaign-modal[data-notes]:not(.concept-modal)>article>.campaign-close{background:#2b4743;border:3px double #d4b56c;padding:7px 14px;color:#f5e6bd;font:17px 'Songti SC',serif}
+.journal-help{text-align:center;margin:14px 0 0!important;font-size:13px!important}
+.journal-credits{margin-top:15px;font-size:11px;color:#726650}
+.journal-credits>summary{cursor:pointer;text-align:center}
+.journal-decisions{font-size:13px;padding-left:22px}.journal-decisions b,.journal-decisions span{display:block}.journal-decisions li{margin:8px 0}
+.hud-full-map{backdrop-filter:none;background:#122d414d}.hud-full-map .map-note{box-shadow:0 18px 45px #102d4955}
+.task-journal{border:0;border-bottom:1px solid #ac9469;background:transparent;color:#5a604b;padding:5px 0;font:14px 'Songti SC',serif;cursor:pointer}
+.campaign-game .explore-hud button{display:inline-block;pointer-events:auto;margin-left:14px;padding:4px 10px;background:#263e3ee6;border:1px solid #d6bc80;color:#f5e6bd;font-size:12px;text-shadow:none}
+@media(min-width:1001px){.game-hud{transform:scale(.8);transform-origin:top right}}
+@media(max-width:1000px){.chapter-card>img{height:auto;width:55px}.campaign-map-intro{top:13vh}.campaign-chapter-list{bottom:4vh}.chapter-card>div{padding:8px}.chapter-card h2{font-size:16px}.chapter-card p{font-size:11px}.chapter-card small{font-size:10px}}
+@media(max-width:640px){.campaign-map-intro p{font-size:12px}.campaign-map-intro h1{font-size:31px}.campaign-chapter-list{bottom:4vh}.chapter-card h2{font-size:13px}.pc-modal .pc-stage{--pc-copy:16px}.campaign-modal[data-notes]:not(.concept-modal)>article{padding:22px 20px}}
+
+/* Pass 4: match the approved portrait and paper proportions at desktop size. */
+@media(min-width:1001px){
+ .pc-modal.pc-with-speaker{gap:26px}
+ .pc-portrait{width:220px;flex-shrink:0;transform:translateY(17px)}
+ .pc-portrait>img{height:min(49vh,462px);object-position:50% 32%;border:4px solid #d3b67e}
+ .pc-portrait>b{font-size:28px;line-height:1.25;margin-top:0;padding-top:8px;align-self:stretch;text-align:center;background:#18323bd9}
+ .pc-portrait>span{font-size:16px;margin-top:0;padding-bottom:9px;align-self:stretch;text-align:center;background:#18323bd9}
+ .pc-modal .pc-paper{left:-12px;width:670px;height:900px}
+ .pc-modal .pc-paper img{width:670px;height:900px;object-fit:fill}
+ .pc-modal .pc-body{top:94px;width:510px}
+ .pc-modal .pc-close{left:606px}
+ .pc-modal .pc-title{margin-bottom:10px}
+ .pc-modal .pc-scene-line{margin-bottom:calc(14px / var(--pc-scale))}
+ .pc-modal .pc-speech{margin-bottom:calc(12px / var(--pc-scale))}
+ .pc-modal .pc-speech p{line-height:1.66}
+ .pc-modal .pc-speech header>b{font-size:calc(17px / var(--pc-scale))}
+ .pc-modal .pc-continue{left:72px;top:874px}
+ .pc-modal .pc-continue span{font-size:calc(20px / var(--pc-scale))}
+}
+.pc-wage input[type="range"]{appearance:none;-webkit-appearance:none;display:block;height:28px;cursor:ew-resize;background:transparent;margin:5px 0 7px}
+.pc-wage input[type="range"]::-webkit-slider-runnable-track{height:8px;border-radius:5px;border:1px solid #bcbab5;background:linear-gradient(to right,#a34829 0 var(--wage-progress),#f2f0e9 var(--wage-progress) 100%)}
+.pc-wage input[type="range"]::-webkit-slider-thumb{-webkit-appearance:none;width:19px;height:19px;border-radius:50%;margin-top:-6px;background:#a34829;border:1px solid #853d28;box-shadow:0 1px 1px #573b2333}
+.pc-wage input[type="range"]::-moz-range-track{height:7px;border-radius:5px;background:#f2f0e9;border:1px solid #bcbab5}
+.pc-wage input[type="range"]::-moz-range-progress{height:7px;border-radius:5px;background:#a34829}
+.pc-wage input[type="range"]::-moz-range-thumb{width:18px;height:18px;border:1px solid #853d28;border-radius:50%;background:#a34829}
+.pc-modal .pc-wage strong{font-size:calc(30px / var(--pc-scale));font-weight:500}
+.pc-modal .pc-wage p{padding:0;border-bottom-style:solid;border-bottom-color:#c7b48b55}
+.pc-modal .pc-wage p b{font-weight:400}
+.pc-modal .pc-wage p.sum{letter-spacing:.08em}
+.campaign-modal[data-notes]>article.journal-sheet{width:min(650px,calc(100vw - 28px));padding:0;position:relative;isolation:isolate;overflow:visible;background:none;border:0;border-radius:0;box-shadow:none;color:#263d42}
+.journal-sheet::before{content:"";position:absolute;inset:-12px -8px -10px;z-index:-1;background:url('../images/reference-pass4/journal-panel-v4.png') center/100% 100% no-repeat;filter:drop-shadow(0 9px 15px #152a3660);pointer-events:none}
+.journal-scroll{max-height:78vh;overflow:auto;overscroll-behavior:contain;padding:42px 58px 38px;scrollbar-width:thin;scrollbar-color:#9b805f66 transparent}
+.journal-scroll>.campaign-eyebrow{font-size:11px;letter-spacing:.22em;color:#6f684e}
+.campaign-modal[data-notes] .journal-scroll>h2{font:400 34px/1.35 'Songti SC',serif;margin:2px 0 0}
+.journal-scroll>p{font:14px/1.65 'Songti SC',serif;margin:0 0 11px}
+.journal-scroll>details:not(.journal-credits){padding:8px 3px;border-bottom:1px solid #9b88634f;font:15px/1.6 'Songti SC',serif}
+.journal-scroll>.campaign-close{float:right;background:#2b4743;border:3px double #d4b56c;padding:7px 14px;color:#f5e6bd;font:17px 'Songti SC',serif;min-height:44px}
+.journal-scroll>.journal-help{position:relative;text-align:center;border-top:1px solid #b79e73;margin:18px 0 0!important;padding-top:15px;font-size:13px!important}
+.journal-help::before{content:'✦';position:absolute;top:-12px;left:calc(50% - 15px);width:30px;background:#f3e8ce;color:#997440;font-size:15px}
+.journal-scroll>.journal-credits{font-size:11px;margin-top:12px;border:0;padding:0;color:#75694f}
+.journal-scroll>.journal-credits>summary{text-align:center;font-size:11px}
+.journal-scroll>.journal-credits:not([open]){position:absolute;bottom:14px;right:58px;font-size:10px}
+.journal-scroll>.journal-credits:not([open])>summary{font-size:10px}
+.campaign-modal[data-notes]>article.journal-sheet{transform:translateY(-15px)}
+.journal-scroll .journal-decisions{font-size:14px;line-height:1.8}
+@media(max-width:640px){.journal-scroll{padding:38px 27px 30px}.campaign-modal[data-notes] .journal-scroll>h2{font-size:28px}.journal-scroll>.campaign-close{font-size:14px;padding:6px 10px}.journal-sheet::before{inset:-9px -5px}.pc-wage input[type="range"]{height:44px}.journal-scroll>.journal-credits:not([open]){right:27px}}

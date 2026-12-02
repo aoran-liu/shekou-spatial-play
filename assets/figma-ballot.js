@@ -31,20 +31,21 @@ export function FigmaBallot({ react: React, candidates, choice, casting, onChoos
   const policy = active === null ? null : POLICY_ART[active];
   return h('section', {
     className: `figma-ballot-overlay${casting ? ' is-casting' : ''}`,
-    'aria-label': '职工代表选举', 'aria-busy': casting,
+    'aria-label': '管委会直选', 'aria-busy': casting,
   }, h('div', { className: 'figma-ballot-layout', style: { width: 683 * layout.scale, height: 1040 * layout.scale } },
     h('div', { className: 'figma-ballot-stage', style: { transform: `scale(${layout.scale})` } }, [
       h('div', { key: 'paper', className: 'figma-ballot-paper' }, img('sheet-4.svg', 639, 799)),
-      h('h1', { key: 'title', className: 'figma-ballot-sr' }, '职工代表选举'),
+      h('h1', { key: 'title', className: 'reference-ballot-title' }, '管委会直选'),
+      h('p', { key: 'instruction', className: 'reference-ballot-instruction' }, '1985年4月 · 模拟职工直选'),
       h('fieldset', { key: 'choices', className: 'figma-ballot-choices', role: 'radiogroup', disabled: casting }, [
-        h('legend', { key: 'legend', className: 'figma-ballot-sr' }, '请选择你认为合适的候选人'),
+        h('legend', { key: 'legend', className: 'figma-ballot-sr' }, '1985年4月 · 模拟职工直选'),
         ...candidates.map((candidate, index) => h('button', {
           key: candidate.id, type: 'button', role: 'radio',
           className: 'figma-ballot-candidate', style: { top: ROWS[index] + 20 },
           'aria-label': `${candidate.name}，${candidate.policy}`,
           'aria-checked': selected === index,
           'aria-describedby': active === index ? 'figma-ballot-policy' : undefined,
-          onClick: () => onChoose(candidate),
+          onClick: () => { setHovered(null); setFocused(null); onChoose(candidate); },
           onMouseLeave: () => setHovered(null),
           onFocus: event => setFocused(event.currentTarget.matches(':focus-visible') ? index : null),
           onBlur: () => setFocused(null),
@@ -53,7 +54,7 @@ export function FigmaBallot({ react: React, candidates, choice, casting, onChoos
           className: 'figma-ballot-name-hover', 'aria-hidden': true,
           onMouseEnter: () => setHovered(index),
           onMouseLeave: () => setHovered(null),
-        }))),
+        }), h('span', { className: 'reference-candidate-number' }, String(index + 1).padStart(2, '0')), h('span', { className: 'reference-candidate-copy' }, h('strong', null, candidate.name), h('small', null, ['效率与机会','生活与保障','规则与责任'][index])), h('span', { className: 'reference-candidate-box', 'aria-hidden': true }, selected === index ? '✓' : ''))),
       ]),
       // A viewport onto the original checked SVG reuses its red ink mark.
       // The source SVG and its paths are unchanged.

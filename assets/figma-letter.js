@@ -41,10 +41,10 @@ export function FigmaLetter({ react: React, onClose }) {
   }, [
     h('div', { key: 'paper', className: 'figma-letter-paper' }, image('paper.png', '2045:46', 622, 877)),
     h('h2', { key: 'title', id: 'figma-letter-title', className: 'figma-letter-title' }, [
-      image('title.svg', '2045:47', 351, 35), hidden('一封等待回应的来信'),
+      h('span', { className: 'reference-letter-heading' }, '一封等待回应的来信'),
     ]),
     h('p', { key: 'body', className: 'figma-letter-body' }, [
-      image('body.svg', '2045:48', 336, 237), hidden(LETTER),
+      h('span', { className: 'reference-letter-label' }, '情境来信'), h('span', { className: 'reference-letter-copy' }, LETTER),
     ]),
     h('button', {
       key: 'close', ref: close, type: 'button', className: 'figma-letter-close',
@@ -52,10 +52,10 @@ export function FigmaLetter({ react: React, onClose }) {
     }, image('close.png', '2045:51', 93, 93)),
     h('button', {
       key: 'continue', ref: continueButton, type: 'button', className: 'figma-letter-continue',
-      'aria-label': '收好文件，继续看看', onClick: onClose,
+      'aria-label': '收好来信，商量版面', onClick: onClose,
     }, [
       image('continue-paper.png', '2045:55', 533, 178),
-      image('continue-label.svg', '2045:57', 249, 28, { position: 'absolute', left: 141.14794921875, top: 76.759765625 }),
+      h('span', { className: 'reference-letter-action' }, '收好来信，商量版面　↗'),
     ]),
   ]));
 }

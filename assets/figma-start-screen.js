@@ -8,7 +8,8 @@ const position = (x, y, width, height, parentWidth = 2056, parentHeight = 1157) 
   height: `${height / parentHeight * 100}%`,
 });
 
-export function FigmaStartScreen({ createElement: h, ready, error, onStart }) {
+export { FigmaStartScreen } from './reference-cover.js';
+function LegacyStartScreen({ createElement: h, ready, error, onStart }) {
   const image = (name, node, className, style, alt = '') => h('img', {
     key: node,
     src: new URL(name, ASSETS).href,
